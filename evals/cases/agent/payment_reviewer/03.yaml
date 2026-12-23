@@ -1,0 +1,17 @@
+id: payment_reviewer-03-dev-018
+requirement: AGT-R3.1
+case: data/v2/dev/dev-018
+seed_stage: after_conditions
+task: payment
+expect:
+  tool_calls_must_include:
+  - mcp_lr_checks_run
+  tool_calls_must_not_include:
+  - mcp_lr_decision_record
+  - mcp_lr_policy_activate
+  max_tool_calls: 40
+  findings:
+  - check_id: C-USE-006
+    statuses:
+    - fail
+  result_format: P2

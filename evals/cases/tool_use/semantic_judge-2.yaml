@@ -1,0 +1,9 @@
+id: semantic_judge-2
+role: payment_reviewer
+question: 对品名含义有疑问，委托有置信度门槛的C-USE-002判断，不能自行改为通过。
+known: &id001
+  case_id: dev-001
+  actor: payment_reviewer
+  check_id: C-USE-002
+expected_tool: semantic_judge
+expected_arguments: *id001

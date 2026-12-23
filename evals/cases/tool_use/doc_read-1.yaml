@@ -1,0 +1,9 @@
+id: doc_read-1
+role: doc_clerk
+question: 标题在D03第2页，先查看这一页带行号的原文。
+known: &id001
+  case_id: dev-001
+  doc: D03
+  pages: '2'
+expected_tool: doc_read
+expected_arguments: *id001

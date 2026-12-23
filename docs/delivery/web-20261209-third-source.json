@@ -1,0 +1,26 @@
+{
+  "source_files": 823,
+  "material_files": 13,
+  "archive_sha256": "55f55315f4f6a71e5c9f933f4979dcd86bd3e6daeab12e88a5fb62e7613ebf91",
+  "manifest_sha256": "f7c25f9ef0ea9642f2b6f80ea7ddc0168b693186a0bef3b80afd4758049ec87d",
+  "source_archive": "var/web-20261209/stability-third-source/package/loan-review-swarm-source.zip",
+  "full_manifest": "var/web-20261209/stability-third-source/package/manifest.json",
+  "source_and_material_evidence": "var/web-20261209/stability-third-source/source-proof.json",
+  "measurement_output": "var/web-20261209/stability-third-40min",
+  "snapshot_file_changes": [],
+  "freeze_scope": "allowlisted full source snapshot; third parallel pressure run only",
+  "working_tree_runtime_changes_during_measurement": [
+    "deploy/web_stability.py",
+    "src/loanreview/web/manager.py"
+  ],
+  "models_enabled": false,
+  "truth_copied": false,
+  "excluded": [
+    "environment credential files",
+    "state databases",
+    "installed dependencies",
+    "sealed data",
+    "truth"
+  ],
+  "previous_source_summary": "docs/delivery/web-20261209-second-source.json"
+}

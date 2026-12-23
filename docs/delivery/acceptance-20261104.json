@@ -1,0 +1,102 @@
+{
+  "profile": "local_offline_acceptance",
+  "generated_at": "2026-11-04T01:15:30.725801+00:00",
+  "status": "local_checks_passed",
+  "model_requests_enabled": false,
+  "quality_acceptance": "not_certified_by_local_checks",
+  "lock_sha256": "22639d0f126df9b4aeaa1482641da3e5b26ad335041ba6c9f2531163eb075182",
+  "steps": [
+    {
+      "name": "ruff",
+      "exit_code": 0,
+      "seconds": 0.073,
+      "log": "ruff.log"
+    },
+    {
+      "name": "mypy",
+      "exit_code": 0,
+      "seconds": 0.319,
+      "log": "mypy.log"
+    },
+    {
+      "name": "pytest",
+      "exit_code": 0,
+      "seconds": 93.932,
+      "log": "pytest.log"
+    },
+    {
+      "name": "v2-generation",
+      "exit_code": 0,
+      "seconds": 0.128,
+      "log": "v2-generation.log"
+    },
+    {
+      "name": "static-graders",
+      "exit_code": 0,
+      "seconds": 0.826,
+      "log": "static-graders.log"
+    },
+    {
+      "name": "team-skill",
+      "exit_code": 0,
+      "seconds": 0.098,
+      "log": "team-skill.log"
+    },
+    {
+      "name": "skills",
+      "exit_code": 0,
+      "seconds": 0.104,
+      "log": "skills.log"
+    },
+    {
+      "name": "mcp-config",
+      "exit_code": 0,
+      "seconds": 0.165,
+      "log": "mcp-config.log"
+    },
+    {
+      "name": "real-tools",
+      "exit_code": 0,
+      "seconds": 5.445,
+      "log": "real-tools.log"
+    },
+    {
+      "name": "dev-baseline",
+      "exit_code": 0,
+      "seconds": 4.155,
+      "log": "dev-baseline.log"
+    },
+    {
+      "name": "oss",
+      "exit_code": 0,
+      "seconds": 0.027,
+      "log": "oss.log"
+    },
+    {
+      "name": "loc",
+      "exit_code": 0,
+      "seconds": 0.152,
+      "log": "loc.log"
+    },
+    {
+      "name": "workswarm-probe",
+      "exit_code": 0,
+      "seconds": 0.047,
+      "log": "workswarm-probe.log"
+    }
+  ],
+  "pytest": {
+    "tests": 680,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 91.772
+  },
+  "unverified": [
+    "真实模型质量与预算",
+    "WorkSwarm桌面宿主确认",
+    "本地私有禁用词名单扫描",
+    "公司许可/参赛申报/原创占比人工声明",
+    "视频彩排与发布CI"
+  ]
+}

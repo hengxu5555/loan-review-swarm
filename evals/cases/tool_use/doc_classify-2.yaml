@@ -1,0 +1,14 @@
+id: doc_classify-2
+role: doc_clerk
+question: 已经读到D03标题行和版本行，请保存其类型和签署版身份。
+known: &id001
+  case_id: dev-001
+  actor: doc_clerk
+  doc: D03
+  doc_type: loan_contract
+  version: signed
+  evidence:
+  - D03:L1.1
+  - D03:L1.2
+expected_tool: doc_classify
+expected_arguments: *id001

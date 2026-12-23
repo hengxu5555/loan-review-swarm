@@ -1,0 +1,70 @@
+--- a/openjiuwen/harness/tools/skills/skill_tool.py
++++ b/openjiuwen/harness/tools/skills/skill_tool.py
+@@ -338,18 +338,21 @@
+ 
+     def __init__(
+         self,
+-        operation: SysOperation,
++        operation: Optional[SysOperation],
+         get_skills: Callable[..., List[Skill]],
+         language: str = "cn",
+         agent_id: Optional[str] = None,
+         multimodal_skill_mode: str = "hint",
+         enable_read_image_multimodal: bool | Callable[[], bool] = True,
++        readonly_skill_contents: Optional[Dict[str, str]] = None,
+     ):
+         """Initialize SkillTool.
+ 
+         Args:
+             operation: SysOperation for file system operations to read files
+             get_skills: Callable that returns current enabled skills.
++            readonly_skill_contents: Explicit host snapshots of enabled SKILL.md bodies.
++                Used only without SysOperation; no file or directory reads are performed.
+             multimodal_skill_mode: ``hint`` (default), ``attach``, or ``branch``.
+             enable_read_image_multimodal: When True, image hints recommend read_file;
+                 when False, image hints recommend vision tools instead.
+@@ -359,6 +362,7 @@
+         )
+         self.operation = operation
+         self.get_skills = get_skills
++        self._readonly_skill_contents = dict(readonly_skill_contents or {})
+         self.language = language
+         self.multimodal_skill_mode = multimodal_skill_mode
+         self._enable_read_image_multimodal = enable_read_image_multimodal
+@@ -399,15 +403,18 @@
+                     error=f"Skill not found: {skill_name}"
+                 )
+             
+-            file_path = str(Path(skill.directory) / relative_file_path)
+-            read_file_result = await self.operation.fs().read_file(file_path)
+-            if read_file_result.code != 0:
+-                return ToolOutput(
+-                    success=False,
+-                    error=read_file_result.message
+-                )
+-
+-            skill_file_content = read_file_result.data.content
++            if self.operation is None:
++                if relative_file_path != "SKILL.md":
++                    return ToolOutput(success=False, error="Read-only skill snapshots only expose SKILL.md")
++                skill_file_content = self._readonly_skill_contents.get(skill.name)
++                if not isinstance(skill_file_content, str):
++                    return ToolOutput(success=False, error="No explicit read-only snapshot for this enabled skill")
++            else:
++                file_path = str(Path(skill.directory) / relative_file_path)
++                read_file_result = await self.operation.fs().read_file(file_path)
++                if read_file_result.code != 0:
++                    return ToolOutput(success=False, error=read_file_result.message)
++                skill_file_content = read_file_result.data.content
+ 
+             # Activate only after the skill file is loaded successfully so later
+             # bash/read_file rails can attribute calls to this skill.
+@@ -434,7 +441,7 @@
+                 )
+ 
+             # Local pathlib walks; offload so large skill trees do not block the event loop.
+-            layout = await asyncio.to_thread(
++            layout = {} if self.operation is None else await asyncio.to_thread(
+                 _skill_layout_metadata,
+                 Path(str(skill.directory)),
+             )

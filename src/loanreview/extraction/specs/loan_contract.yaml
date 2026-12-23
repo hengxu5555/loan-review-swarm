@@ -1,0 +1,154 @@
+{
+  "doc_type": "loan_contract",
+  "version": 2,
+  "fields": [
+    {
+      "key": "contract_no",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "合同编号"
+      ]
+    },
+    {
+      "key": "borrower_name",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "借款人"
+      ]
+    },
+    {
+      "key": "borrower_uscc",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "借款人统一社会信用代码"
+      ]
+    },
+    {
+      "key": "lender_name",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "贷款人"
+      ]
+    },
+    {
+      "key": "product",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "贷款品种"
+      ]
+    },
+    {
+      "key": "amount",
+      "type": "decimal",
+      "required": true,
+      "hints": [
+        "借款金额"
+      ]
+    },
+    {
+      "key": "currency",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "币种"
+      ]
+    },
+    {
+      "key": "rate",
+      "type": "decimal",
+      "required": true,
+      "hints": [
+        "年利率"
+      ]
+    },
+    {
+      "key": "term_months",
+      "type": "int",
+      "required": true,
+      "hints": [
+        "借款期限月数"
+      ]
+    },
+    {
+      "key": "purpose",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "借款用途"
+      ]
+    },
+    {
+      "key": "repayment_method",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "还款方式"
+      ]
+    },
+    {
+      "key": "drawdown_period_end",
+      "type": "date",
+      "required": true,
+      "hints": [
+        "提款截止日"
+      ]
+    },
+    {
+      "key": "signed_date",
+      "type": "date",
+      "required": true,
+      "hints": [
+        "签订日期"
+      ]
+    },
+    {
+      "key": "key_clauses.第一条",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "第一条约定"
+      ]
+    },
+    {
+      "key": "key_clauses.第二条",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "第二条约定"
+      ]
+    },
+    {
+      "key": "seals.borrower_seal",
+      "type": "bool",
+      "required": true,
+      "hints": [],
+      "extractor": "vision"
+    },
+    {
+      "key": "seals.legal_rep_signature",
+      "type": "bool",
+      "required": true,
+      "hints": [],
+      "extractor": "vision"
+    },
+    {
+      "key": "seals.counterparty_seal",
+      "type": "bool",
+      "required": true,
+      "hints": [],
+      "extractor": "vision"
+    }
+  ],
+  "repeating_fields": [
+    {
+      "key_pattern": "key_clauses.{label}",
+      "type": "str",
+      "label_pattern": "(?P<label>第[0-9一二三四五六七八九十百]+条)(?:约定)?"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+"""Evidence-anchored structured extraction."""

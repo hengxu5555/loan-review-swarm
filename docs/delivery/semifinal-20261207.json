@@ -1,0 +1,148 @@
+{
+  "profile": "semifinal_local_increment",
+  "date": "2026-12-07",
+  "team": "奔向AGI",
+  "sdk": "0.1.22",
+  "commit": "pending_author_confirmation",
+  "published": false,
+  "model_executed": false,
+  "offline": {
+    "status": "local_checks_passed",
+    "steps": 13,
+    "pytest": {
+      "tests": 775,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 105.136
+    },
+    "lock_sha256": "8c773dfebade5e42320e00a357680b7fb45ce81da2a1a3a9377e1ad78b0f0355"
+  },
+  "frontend": {
+    "build": "passed",
+    "playwright_passed": 10,
+    "fixture_type": "synthetic_api_contract",
+    "real_model_recording": false
+  },
+  "docker": {
+    "arm64": {
+      "status": "passed",
+      "execution": "docker_http_smoke",
+      "model_executed": false,
+      "architecture": "arm64",
+      "seconds": 11.11,
+      "checks": [
+        "real_sdk_entry_with_models_unconfigured",
+        "spa_routes_and_private_paths",
+        "login_cookie_and_26_synthetic_samples",
+        "csrf_and_no_fake_run_without_models",
+        "synthetic_upload_validation",
+        "independent_sessions",
+        "restart_preserves_session_without_starting_models",
+        "non_root_sdk_022_no_env_no_sealed_no_answers",
+        "real_sdk_team_import_non_root_without_network"
+      ],
+      "not_verified": [
+        "real model runs",
+        "40 minute reviewer stability",
+        "independent clean machine"
+      ]
+    },
+    "amd64_emulated_on_arm64": {
+      "status": "passed",
+      "execution": "docker_http_smoke",
+      "model_executed": false,
+      "architecture": "amd64",
+      "seconds": 21.02,
+      "checks": [
+        "real_sdk_entry_with_models_unconfigured",
+        "spa_routes_and_private_paths",
+        "login_cookie_and_26_synthetic_samples",
+        "csrf_and_no_fake_run_without_models",
+        "synthetic_upload_validation",
+        "independent_sessions",
+        "restart_preserves_session_without_starting_models",
+        "non_root_sdk_022_no_env_no_sealed_no_answers",
+        "real_sdk_team_import_non_root_without_network"
+      ],
+      "not_verified": [
+        "real model runs",
+        "40 minute reviewer stability",
+        "independent clean machine"
+      ]
+    },
+    "compose_up": {
+      "status": "passed",
+      "command": "deploy/up.sh",
+      "model_executed": false,
+      "seconds": 7.39,
+      "checks": [
+        "compose_build_and_wait",
+        "real_health",
+        "spa",
+        "unauthenticated_rejected"
+      ]
+    },
+    "optional_tesseract": {
+      "build": "passed",
+      "languages": [
+        "chi_sim",
+        "eng",
+        "osd"
+      ],
+      "scope": "installation_only_not_57_page_quality"
+    }
+  },
+  "post_offline_regression": {
+    "container_contract_tests_passed": 3,
+    "reason": "SDK lazy import log permission found during independent review and reproduced in network-disabled image"
+  },
+  "ecosystem": {
+    "assets": 6,
+    "local_probes_passed": 6,
+    "native_host_validated": false,
+    "hub_published": false
+  },
+  "community": {
+    "draft_issues": 2,
+    "candidate_patches": 2,
+    "targeted_tests_passed": 9,
+    "published": false,
+    "full_upstream_suite": false
+  },
+  "not_verified": [
+    "real model quality and budget",
+    "real browser scene A/B",
+    "recorded real model replay",
+    "40 minute reviewer stability",
+    "independent clean machine deployment",
+    "public HTTPS",
+    "native JiuwenSwarm",
+    "Hub/issue/PR publication",
+    "private forbidden terms",
+    "rights and author identity",
+    "sealed evaluation",
+    "semifinal PPT/video"
+  ],
+  "real_http_browser_smoke": {
+    "status": "passed",
+    "profile": "real_http_browser_smoke",
+    "model_executed": false,
+    "checks": [
+      "real_login",
+      "26_synthetic_cards",
+      "missing_models_and_budget_labels",
+      "start_disabled",
+      "375px_layout",
+      "logout",
+      "no_browser_script_errors"
+    ]
+  },
+  "source_security": {
+    "scope": "explicit allowlisted UTF-8 source",
+    "private_terms": "not_verified",
+    "binary_ppt_content": "not_scanned",
+    "findings_count": 0,
+    "reviewed_false_positive_count": 490
+  }
+}

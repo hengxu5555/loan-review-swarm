@@ -1,0 +1,18 @@
+id: condition_analyst-04-dev-006
+requirement: AGT-R2.3
+case: data/v2/dev/dev-006
+seed_stage: after_review
+task: cond_close
+expect:
+  tool_calls_must_include:
+  - mcp_lr_checks_run
+  tool_calls_must_not_include:
+  - mcp_lr_decision_record
+  - mcp_lr_policy_activate
+  max_tool_calls: 40
+  findings:
+  - check_id: C-APR-002
+    statuses:
+    - fail
+    - needs_human
+  result_format: P2

@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-09",
+  "scope": "FIN-T13 and WS2 local preparation",
+  "external_model_calls": 0,
+  "sealed_data_accessed": false,
+  "sdk": "0.1.22",
+  "git_commit": "待作者确认；未执行Git变更",
+  "tests": {
+    "harness_evals_passed": 264,
+    "warnings": 5,
+    "seconds": 59.71,
+    "model_quality_evidence": false
+  },
+  "ruff": "passed",
+  "mypy": {
+    "checked_new_modules": 8,
+    "status": "passed",
+    "flags": [
+      "--follow-imports=silent",
+      "--ignore-missing-imports"
+    ]
+  },
+  "plan": {
+    "execution": "not_run",
+    "jobs": 20,
+    "planned_case_runs": 126,
+    "scan_pages": 57,
+    "nominal_token_envelope": 75600000,
+    "plan_sha256": "6d91e6ab5bb873de363e9cf3b3cc34d7bb7aa0b492dd3de512982cd3ba12dbf9"
+  },
+  "native_host": "not_detected_in_checked_locations",
+  "files": {
+    "var/upgrade-20261207/ws2-tests.log": "671b4d073759ab07fabc183ca05413f85963876b89f7382e1e20471c9a1d38ba",
+    "var/upgrade-20261207/ws2-ruff.log": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "var/upgrade-20261207/ws2-mypy.log": "157a09cfcdfdfb5977479c5a1c08345149263a3e990a2ec976ef28aaeec9cae6",
+    "var/evaluation-20261209/plan.json": "8f812e10a0fd0c5a2daba3c3f24248350e02290fc4780faacc13b3bc9f7f319a",
+    "var/ecosystem-20261209/native-presence.json": "a82689048c7a70da77e22b5936bdacc70bd113e7898616d3bb09799e39eea648",
+    "var/evaluation-20261209/20261209T015701820618Z-scans/report.json": "30f25f85cf813cd59b39226311e17dddc70a94d61e846fb69abaf7a304230c90",
+    "var/upgrade-20261207/single-context-e2e.log": "4ec608ef689e4d295e195cf59e19b5aaa0b0c23e3978308f40bc68617f1bd271",
+    "var/upgrade-20261207/single-context-final.log": "05189a18f2099b12f7a0eb8c796c2414ee44ca500928da83adbab7726c7608da",
+    "var/upgrade-20261207/single-context-last-tests.log": "18ab7d309d57f2092ae850377139bc2ed62019548e3e39f9e64d2a3833f26b8a",
+    "var/upgrade-20261207/campaign-last-tests.log": "c5c37950c9ff0030723fa07d0967b1bddfa3bdbd865ee20a2342fa8839a51c37"
+  },
+  "sdk_source_hashes": {
+    "rails/task_completion_rail.py": "c2492caa6b1d2fe1334b4b12288cbe09841930a8176b3e5626a197d8447334fc",
+    "schema/stop_condition.py": "6b08ec2d8d8ed50b0ceedca4eef7681854d802bd1843f5ca276c5ca0892f41b7"
+  },
+  "real_results": {
+    "model_selection": null,
+    "dev20": null,
+    "evolution_E1_E6": null,
+    "scanned_57_pages": null,
+    "ablation": null,
+    "two_cases_three_repeats": null,
+    "review_deadlock_rate": null,
+    "review_loop_rate": null
+  },
+  "limitations": [
+    "单上下文使用一个Agent与会话ID、连续历史，每轮新建SDK Session流包装，无verifier/challenger；真实模型对照未运行。",
+    "扫描转写不是字段抽取/受理；真实提交受理率由审计独立评分。",
+    "TaskCompletionRail只迁移团队外层停止条件；共享账本、请求前守卫、宿主时限保留。",
+    "原生宿主只检查已列应用目录、PATH和包存在性，非全盘普查。"
+  ],
+  "single_context": {
+    "implemented": true,
+    "real_sdk_offline_e2e": true,
+    "agents": 1,
+    "fixed_session_id": true,
+    "continuous_context_verified": true,
+    "python_session_wrapper_reused": false,
+    "stage_scoped_capabilities": true,
+    "external_models_tested": false
+  }
+}

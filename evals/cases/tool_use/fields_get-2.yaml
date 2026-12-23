@@ -1,0 +1,10 @@
+id: fields_get-2
+role: payment_reviewer
+question: 调查收款账号差异前，先查看已有录入值，避免从摘要猜账号。
+known: &id001
+  case_id: dev-001
+  doc: D06
+  keys:
+  - payee_account
+expected_tool: fields_get
+expected_arguments: *id001

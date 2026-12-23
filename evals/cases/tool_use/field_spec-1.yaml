@@ -1,0 +1,7 @@
+id: field_spec-1
+role: doc_clerk
+question: 要录入发票，但不清楚明细的字段键名和必填约束，先查看标准。
+known: &id001
+  doc_type: invoice
+expected_tool: field_spec
+expected_arguments: *id001

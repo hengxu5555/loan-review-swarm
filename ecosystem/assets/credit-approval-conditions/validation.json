@@ -1,0 +1,48 @@
+{
+  "schema": "local-ecosystem-validation-v1",
+  "sdk": "0.1.22",
+  "status": "local_review_candidate",
+  "hub_published": false,
+  "hub_cli_validated": false,
+  "native_host_validated": false,
+  "real_model_validated": false,
+  "asset": "credit-approval-conditions",
+  "version": "0.1.1",
+  "previous_independent_version": "0.1.0",
+  "offline_test": {
+    "timestamp_utc": "2026-12-23T08:51:04+00:00",
+    "python": "3.11.15",
+    "mode": "synthetic_local_standard_library_only",
+    "sdk_used": false,
+    "model_calls": 0,
+    "unit_test_command": "python3 -B -I -S -m unittest discover -s tests -v",
+    "unit_tests_run": 11,
+    "unit_tests_passed": 11,
+    "unit_tests_failed": 0,
+    "passed_cases": [
+      "test_ambiguous_page_counts_remain_visible",
+      "test_another_fraction_after_a_complete_footer_is_not_a_split_page_count",
+      "test_cross_page_continuation_ignores_footer_and_retains_other_fractions",
+      "test_empty_or_missing_pages_cannot_confirm_a_number",
+      "test_empty_requires_reading_whole_approval",
+      "test_footers_cannot_bypass_input_validation",
+      "test_preserve_cross_page_composite",
+      "test_same_line_footer_and_multiple_documents_have_separate_counts",
+      "test_similar_prefix_must_not_hide_an_obligation",
+      "test_split_footer_does_not_change_text_refs_or_confidence",
+      "test_tampering_with_text_or_refs_is_rejected"
+    ],
+    "self_test_command": "python3 -B -I -S scripts/conditions.py --self-test",
+    "self_test": "passed",
+    "readme_example": "passed",
+    "limitations": [
+      "No model evaluation",
+      "No recall measurement",
+      "Source page completeness must be checked by a reviewer"
+    ],
+    "sha256": {
+      "scripts/conditions.py": "fd1cd512c27d7d8c7dc8dcd2d7d93f1939eaa3403d2666fc889911fb84b55efc",
+      "tests/test_conditions.py": "6320f993bfb1c822a81d0b311d5ce5190c155180d1856e98bafb1a146e6ea71a"
+    }
+  }
+}

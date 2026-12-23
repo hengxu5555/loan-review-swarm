@@ -1,0 +1,37 @@
+{
+  "version": "0.1.0",
+  "package_type": "agent_template",
+  "name": "payment-reviewer",
+  "description": "你是放款审核团队的用途与受托支付审查员。",
+  "persona": {
+    "dir": "persona"
+  },
+  "skills": [
+    {
+      "dir": "skills/lr-payment",
+      "mode": "all"
+    }
+  ],
+  "metadata": {
+    "loanreview_role": "payment_reviewer",
+    "capability_tags": [
+      "case_overview",
+      "doc_read",
+      "doc_search",
+      "fields_get",
+      "checks_list",
+      "checks_run",
+      "semantic_judge",
+      "findings_list",
+      "finding_detail",
+      "finding_annotate",
+      "finding_escalate",
+      "policy_search"
+    ]
+  },
+  "mcps": [
+    {
+      "dir": "connectors/lr"
+    }
+  ]
+}

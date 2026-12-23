@@ -1,0 +1,8 @@
+id: report_render-2
+role: chief_reviewer
+question: 审核员需要阅读当前版本的意见书，请导出展示文件但先不定稿。
+known: &id001
+  case_id: dev-001
+  actor: chief_reviewer
+expected_tool: report_render
+expected_arguments: *id001

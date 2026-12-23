@@ -1,0 +1,9 @@
+id: report_draft-1
+role: chief_reviewer
+question: 全部结果已齐，写入摘要并让系统按固定规则推导意见书结论。
+known: &id001
+  case_id: dev-001
+  actor: chief_reviewer
+  summary: 已完成本案逐项审核，详见当前结论及证据。
+expected_tool: report_draft
+expected_arguments: *id001

@@ -1,0 +1,7 @@
+id: field_spec-2
+role: doc_clerk
+question: 遇到发票价税合计的大小写差异，先确认该类型字段的选值规则。
+known: &id001
+  doc_type: invoice
+expected_tool: field_spec
+expected_arguments: *id001

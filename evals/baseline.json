@@ -1,0 +1,37 @@
+{
+  "source_report": "evals/reports/20261022T142253225188Z-dev-pipeline-full.json",
+  "scope": "synthetic-digital-local-pipeline",
+  "summary": {
+    "case_count": 20,
+    "classification_total": 218,
+    "classification_correct": 218,
+    "digital_field_total": 1927,
+    "digital_field_correct": 1927,
+    "expected_failure_checks": 28,
+    "detected_failure_checks": 28,
+    "predicted_failure_checks": 23,
+    "evidence_trials": 24,
+    "evidence_hits": 24,
+    "mean_needs_human_checks": 1.25,
+    "visual_fields_unmeasured": 180,
+    "classification_accuracy": 1.0,
+    "digital_field_accuracy": 1.0,
+    "scanned_field_accuracy": null,
+    "check_recall": 1.0,
+    "check_precision": 1.0,
+    "blocker_false_releases": 0,
+    "uncovered_expected_checks": 0,
+    "evidence_page_hit_rate": 1.0,
+    "verdict_accuracy": 0.0,
+    "mean_needs_human": 9.25,
+    "total_seconds": 1.5155666274949908,
+    "tokens_in": 0,
+    "tokens_out": 0
+  },
+  "limitations": [
+    "All fixture pages are digital PDF; OCR accuracy is unmeasured.",
+    "Visual seals and unresolved semantics require human review; verdict accuracy is reported without rewriting truth.",
+    "Two synthetic layouts, one page per document; this is not representative production accuracy.",
+    "Evolution fixtures exist but policy learning and improvement have not been evaluated."
+  ]
+}

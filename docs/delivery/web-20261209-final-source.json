@@ -1,0 +1,29 @@
+{
+  "source_files": 825,
+  "material_files": 13,
+  "archive_sha256": "69d1161d2f18f59368ea2c2a2027bd6894b9bef602a8c4a420bf2a8756a1e7bc",
+  "manifest_sha256": "9139f535e4277df2a48c797558a49bf12a7b34ca92e2a7a08289a1f8d4dfe9d9",
+  "source_archive": "var/web-20261209/stability-round-robin-source/package/loan-review-swarm-source.zip",
+  "full_manifest": "var/web-20261209/stability-round-robin-source/package/manifest.json",
+  "source_and_material_evidence": "var/web-20261209/stability-round-robin-source/source-proof.json",
+  "measurement_output": "var/web-20261209/stability-round-robin-40min",
+  "source_snapshot_changes": [],
+  "runtime_files_checked": 288,
+  "runtime_changes": [],
+  "material_changes": [],
+  "models_enabled": false,
+  "real_mcp_started": false,
+  "truth_copied": false,
+  "schedule": "round-robin",
+  "status": "passed",
+  "requested_seconds": 2400,
+  "observed_seconds": 2400.001,
+  "excluded": [
+    "environment credential files",
+    "state databases",
+    "installed dependencies",
+    "sealed data",
+    "truth"
+  ],
+  "previous_source_summary": "docs/delivery/web-20261209-third-source.json"
+}

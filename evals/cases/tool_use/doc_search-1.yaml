@@ -1,0 +1,8 @@
+id: doc_search-1
+role: completeness_reviewer
+question: 清单没找到股东会决议，先在全案材料中定位这个词以排除夹带附件。
+known: &id001
+  case_id: dev-001
+  query: 股东会决议
+expected_tool: doc_search
+expected_arguments: *id001

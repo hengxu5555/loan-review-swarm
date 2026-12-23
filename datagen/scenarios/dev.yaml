@@ -1,0 +1,143 @@
+{
+  "seed": 20261115,
+  "cases": [
+    {
+      "id": "dev-001",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": []
+    },
+    {
+      "id": "dev-002",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": []
+    },
+    {
+      "id": "dev-003",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": []
+    },
+    {
+      "id": "dev-004",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": []
+    },
+    {
+      "id": "dev-005",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": [
+        "approval_expired"
+      ]
+    },
+    {
+      "id": "dev-006",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": [
+        "condition_unmet"
+      ]
+    },
+    {
+      "id": "dev-007",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": [
+        "over_limit"
+      ]
+    },
+    {
+      "id": "dev-008",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": [
+        "doc_missing:invoice"
+      ]
+    },
+    {
+      "id": "dev-009",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": [
+        "extra_doc_missing",
+        "license_expired"
+      ]
+    },
+    {
+      "id": "dev-010",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": [
+        "contract_amount_mismatch",
+        "rate_out_of_range"
+      ]
+    },
+    {
+      "id": "dev-011",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": [
+        "term_too_long",
+        "guarantee_principal_mismatch"
+      ]
+    },
+    {
+      "id": "dev-012",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": [
+        "borrower_name_variant"
+      ]
+    },
+    {
+      "id": "dev-013",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": [
+        "contract_clause_tampered",
+        "seal_missing"
+      ]
+    },
+    {
+      "id": "dev-014",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": [
+        "purpose_drift",
+        "invoice_item_mismatch"
+      ]
+    },
+    {
+      "id": "dev-015",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": [
+        "invoice_amount_short"
+      ]
+    },
+    {
+      "id": "dev-016",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": [
+        "payee_mismatch"
+      ]
+    },
+    {
+      "id": "dev-017",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": [
+        "scope_mismatch"
+      ]
+    },
+    {
+      "id": "dev-018",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": [
+        "invoice_reused"
+      ]
+    },
+    {
+      "id": "dev-019",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": [
+        "self_payment_over_threshold"
+      ]
+    },
+    {
+      "id": "dev-020",
+      "template": "liquidity_entrusted_guarantee",
+      "defects": [
+        "invoice_date_before_contract",
+        "date_order_broken"
+      ]
+    }
+  ]
+}

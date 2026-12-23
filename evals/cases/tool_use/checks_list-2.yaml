@@ -1,0 +1,7 @@
+id: checks_list-2
+role: payment_reviewer
+question: 不确定C-USE系列哪些归自己，请先查看责任和依赖清单。
+known: &id001
+  owner: payment_reviewer
+expected_tool: checks_list
+expected_arguments: *id001

@@ -1,0 +1,389 @@
+{
+  "captured_at": "2026-12-09T02:27:57.545231+00:00",
+  "scope": "local_scripted_web_no_models",
+  "external_model_calls": 0,
+  "backend_tests": {
+    "passed": 75,
+    "failures": 0,
+    "errors": 0,
+    "included_in_total": 857,
+    "evidence": "var/acceptance-20261209-ready/pytest.xml",
+    "scope": "tests.web.*; not a separate additional 75 tests"
+  },
+  "frontend_contract_tests": {
+    "passed": 14,
+    "seconds": 5.3,
+    "http_intercepted": true
+  },
+  "backend_browser_tests": {
+    "passed": 1,
+    "seconds": 34.3,
+    "http_intercepted": false,
+    "executor": "explicit_scripted_digital_page_reader",
+    "browser_errors": 0
+  },
+  "isolated_source_browser_tests": {
+    "passed": 1,
+    "seconds": 49.3,
+    "same_machine": true,
+    "models_executed": false
+  },
+  "source_manifest_files": 808,
+  "source_manifest_verified": true,
+  "offline_python_install": "missing_cached_sdk_wheel",
+  "locked_network_python_install": "passed_204_packages",
+  "offline_npm_install": "passed_127_packages",
+  "isolated_production_startup": {
+    "health": {
+      "runtime": "real_sdk",
+      "models_configured": false
+    },
+    "spa_http": 200,
+    "asset_http": 200,
+    "sample_count": 20,
+    "model_request_http": 503,
+    "model_executed": false,
+    "independent_environment": true,
+    "independent_machine": false
+  },
+  "web_strict_mypy": {
+    "status": "failed",
+    "web_only": {
+      "errors": 162,
+      "files": 10,
+      "command": "mypy --strict --follow-imports=silent src/loanreview/web",
+      "evidence": "var/web-20261209/ready-strict-web-only.txt"
+    },
+    "with_imports": {
+      "errors": 352,
+      "files": 47,
+      "web_errors": 162,
+      "evidence": "var/web-20261209/ready-strict-with-imports.txt"
+    },
+    "scope_summary": "var/web-20261209/ready-strict-scopes.json"
+  },
+  "artifacts": [
+    {
+      "path": "var/web-20261209/screenshots/a-01-case-selection.png",
+      "sha256": "8eb2f980225c79c1317dec7d7a8c21b3a3d76f10620fec70cb10d72af236895c",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "path": "var/web-20261209/screenshots/a-02-rejection-correction.png",
+      "sha256": "c73048e790112bb837df7f8e8093de7503e734e438b02439c5c28bda3cfd7c16",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "path": "var/web-20261209/screenshots/a-03-source-evidence.png",
+      "sha256": "ba0d880d97c37d0ecafaa23e803ce839f669d64037c4b8f1321eb0d12731241b",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "path": "var/web-20261209/screenshots/a-04-human-confirmation.png",
+      "sha256": "f120641f91651b0579e4ead9331161adf6049e5f0dc30066857b7b2c7ebdee52",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "path": "var/web-20261209/screenshots/a-05-report-draft.png",
+      "sha256": "6e59f72646718daf9837a096f1151548c4a588178c83e357b4f6560164177853",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "path": "var/web-20261209/screenshots/a-06-report-finalized.png",
+      "sha256": "f440c2fbc966e9624e0b20b80b7539b55102b6fa0e959a08b6c5dcf1bf9ef01e",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "path": "var/web-20261209/screenshots/b-01-policy-source-decision.png",
+      "sha256": "39a3484af93bf5f6815541b681b6e49387a5dd13c7be59d593c2829b89fb6fb0",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "path": "var/web-20261209/screenshots/b-02-policy-preview.png",
+      "sha256": "795782336b9c861a155c7852db3483a7bf8c9846de13ca9ff677a5a1df30d480",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "path": "var/web-20261209/screenshots/b-03-policy-approved.png",
+      "sha256": "be134f32c837a0aa3b071eaafc08808b8de210b00d9270d32923990d4fd6297a",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "path": "var/web-20261209/screenshots/b-04-next-case-policy-hit.png",
+      "sha256": "9570225a0cd5d7b49c527db73351a5dd6ed3a192a0daf6b8ade84edda6a25461",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "path": "var/web-20261209/screenshots/evaluations-comparison.png",
+      "sha256": "f39021dc57e2088d2783725daa99d0c7c489962d2b0f095afec31b97aed6cf78",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "path": "var/web-20261209/screenshots/evaluations-evolution.png",
+      "sha256": "a08937c2640f91d56cc749de1274bbf8aef95744a617298cbdade06efbc44d92",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "path": "var/web-20261209/screenshots/evaluations-overview.png",
+      "sha256": "227f8e042e079f5648967eb063b5a5c99f58ade2113472e24cbee03a651db13d",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "limitations": [
+    "No real model or native WorkSwarm execution",
+    "C-USE-002 intentionally escalated by script for policy protocol validation",
+    "Source startup used this machine Chromium/cache and network Python dependencies",
+    "Long-running process uses its startup code snapshot; subsequent fixes have separate regressions"
+  ],
+  "stability_scope": "Final FIN-T42 round-robin scripted flow passed; prior simultaneous three-case pressure failures retained separately; no real MCP process or model",
+  "stability_history": [
+    {
+      "profile": "scripted_real_backend_http",
+      "status": "passed",
+      "started_at": "2026-12-09T01:47:57.402245+00:00",
+      "ended_at": "2026-12-09T02:27:57.398559+00:00",
+      "duration_seconds": 2400.001,
+      "requested_seconds": 2400.0,
+      "sessions": 3,
+      "cycles": 93,
+      "failures": [],
+      "model_executed": false,
+      "max_rss_kib": 600464,
+      "limitations": [
+        "HTTP脚本会话不是三位真人。",
+        "模型未运行；不替代真实模型稳定性验收。"
+      ],
+      "per_session": {
+        "1": 31,
+        "2": 31,
+        "3": 31
+      },
+      "scripted_decisions": 1023,
+      "event_records_received": 21005,
+      "resource_samples": 31,
+      "initial_rss_kib": 437712,
+      "final_rss_kib": 600464,
+      "max_rss_mib": 586.39,
+      "owned_server_shutdown_requested": true,
+      "owned_server_stopped": true
+    },
+    {
+      "status": "incomplete_failed",
+      "requested_seconds": 2400,
+      "observed_to_last_batch_seconds": 1860.6742420000955,
+      "stopped_at": "2026-12-09T03:35:19.732084+00:00",
+      "cycles_recorded": 66,
+      "failures": [
+        {
+          "at": "2026-12-09T03:30:16.776864+00:00",
+          "session": 3,
+          "iteration": 20,
+          "error_type": "TimeoutError",
+          "message": "run did not reach a reviewable state"
+        },
+        {
+          "at": "2026-12-09T03:34:18.456296+00:00",
+          "session": 3,
+          "iteration": 22,
+          "error_type": "TimeoutError",
+          "message": "run did not reach a reviewable state"
+        }
+      ],
+      "last_resource_sample": {
+        "at": "2026-12-09T03:34:18.456463+00:00",
+        "observed": true,
+        "pid": 63943,
+        "rss_kib": 646752,
+        "cpu_percent": 25.4
+      },
+      "resources_history": "not_available_in_persisted_interim_output",
+      "remaining_runs_after_graceful_shutdown": [
+        {
+          "id": "b25a08a63dc2466cae539dc93c9b2b67",
+          "status": "awaiting_human",
+          "finished_at": "2026-12-09T03:34:18.082049+00:00"
+        },
+        {
+          "id": "90a960ae48584ceda8abf6ff749834b4",
+          "status": "cancelled",
+          "finished_at": "2026-12-09T03:34:36.925158+00:00"
+        }
+      ],
+      "owned_service_stopped": true,
+      "model_executed": false,
+      "reason": "Cycle exceeded unchanged 90-second limit; controlled shutdown cancels its waiting task before isolated retest",
+      "clock_observation": "../stability-final-clock-observation.json",
+      "raw_files_unchanged": [
+        "requests.jsonl",
+        "progress.json"
+      ]
+    },
+    {
+      "profile": "scripted_real_backend_http",
+      "status": "failed",
+      "started_at": "2026-12-09T03:49:24.099376+00:00",
+      "ended_at": "2026-12-09T04:43:55.324318+00:00",
+      "duration_seconds": 2400.002,
+      "requested_seconds": 2400.0,
+      "cycle_timeout_seconds": 90,
+      "sessions": 3,
+      "cycles": 63,
+      "failures": [
+        {
+          "at": "2026-12-09T04:10:18.792074+00:00",
+          "session": 3,
+          "iteration": 11,
+          "error_type": "TimeoutError",
+          "message": "run did not reach a reviewable state",
+          "run_id": "18fdeed23e4b4b46bcdc3c3ca8cef6a2",
+          "cleanup": {
+            "attempted": true,
+            "ok": true,
+            "execution_stopped": true,
+            "reset": true,
+            "errors": []
+          }
+        },
+        {
+          "at": "2026-12-09T04:15:14.152515+00:00",
+          "session": 3,
+          "iteration": 13,
+          "error_type": "TimeoutError",
+          "message": "run did not reach a reviewable state",
+          "run_id": "7877e1de0bc2412dbf7b65dc87334302",
+          "cleanup": {
+            "attempted": true,
+            "ok": true,
+            "execution_stopped": true,
+            "reset": true,
+            "errors": []
+          }
+        }
+      ],
+      "model_executed": false,
+      "max_rss_kib": 713376,
+      "wall_seconds": 3271.225,
+      "wall_minus_monotonic_seconds": 871.223,
+      "per_session": {
+        "1": 21,
+        "2": 21,
+        "3": 21
+      },
+      "scripted_decisions": 732,
+      "event_records_received": 22570,
+      "resource_samples": 21,
+      "initial_rss_kib": 422560,
+      "final_rss_kib": 713376,
+      "min_rss_mib": 412.66,
+      "max_rss_mib": 696.66,
+      "mean_cycle_seconds": 45.555,
+      "max_cycle_seconds": 89.904,
+      "source_files": 823,
+      "source_archive_sha256": "55f55315f4f6a71e5c9f933f4979dcd86bd3e6daeab12e88a5fb62e7613ebf91",
+      "source_manifest_sha256": "f7c25f9ef0ea9642f2b6f80ea7ddc0168b693186a0bef3b80afd4758049ec87d",
+      "source_snapshot_changes": [],
+      "runtime_files_checked": 288,
+      "runtime_changes_in_working_tree": [
+        "deploy/web_stability.py",
+        "src/loanreview/web/manager.py"
+      ],
+      "raw_evidence_directory": "/private/tmp/loanreview-final-validation-20261209-r455qqy5/results",
+      "owned_server_stopped": true,
+      "schedule": "parallel",
+      "scope": "Three simultaneous scripted cases, two executor slots; additional pressure test, not the specified round-robin FIN-T42 schedule.",
+      "latency_statistics_scope": "Successful cycles only; two >90-second polling deadlines have separate failure records.",
+      "clock_anomaly": "wall minus monotonic 871.223 seconds; cause unknown; no uninterrupted wall-clock SLA asserted",
+      "runtime_changes_explanation": "Snapshot remained byte-identical. Authorized working-tree fixes to confirmation threading and explicit schedules happened during the immutable-snapshot measurement; require a fresh validation snapshot."
+    }
+  ],
+  "stability": {
+    "profile": "scripted_real_backend_http",
+    "schedule": "round-robin",
+    "started_at": "2026-12-09T04:59:51.318720+00:00",
+    "ended_at": "2026-12-09T05:39:51.235209+00:00",
+    "duration_seconds": 2400.001,
+    "requested_seconds": 2400.0,
+    "cycle_timeout_seconds": 90,
+    "sessions": 3,
+    "cycles": 87,
+    "failures": [],
+    "status": "passed",
+    "model_executed": false,
+    "max_rss_kib": 572928,
+    "limitations": [
+      "HTTP脚本会话不是三位真人。",
+      "模型未运行；不替代真实模型稳定性验收。",
+      "round-robin为三独立会话逐案轮流完整操作；parallel为三会话同时提交的并发压测。",
+      "cycle_timeout_seconds是建案返回后的轮询截止预算，包含排队；单次HTTP请求或已进入的人审/导出分支可能跨过预算，不是严格硬中断。"
+    ],
+    "wall_seconds": 2399.916,
+    "wall_minus_monotonic_seconds": -0.085,
+    "per_session": {
+      "1": 29,
+      "2": 29,
+      "3": 29
+    },
+    "scripted_decisions": 1044,
+    "event_records_received": 32190,
+    "resource_samples": 29,
+    "initial_rss_kib": 444944,
+    "final_rss_kib": 518400,
+    "mean_cycle_seconds": 8.058,
+    "max_cycle_seconds": 30.675,
+    "source_files": 825,
+    "source_archive_sha256": "69d1161d2f18f59368ea2c2a2027bd6894b9bef602a8c4a420bf2a8756a1e7bc",
+    "source_manifest_sha256": "9139f535e4277df2a48c797558a49bf12a7b34ca92e2a7a08289a1f8d4dfe9d9",
+    "source_snapshot_changes": [],
+    "runtime_files_checked": 288,
+    "runtime_changes_in_working_tree": [],
+    "raw_evidence_directory": "/private/tmp/loanreview-fin42-round-robin-20261209-clqhl_f9/results",
+    "owned_server_stopped": true,
+    "finished_verification_at": "2026-12-09T05:39:54.332860+00:00",
+    "scope": "FIN-T42 round-robin scripted local HTTP acceptance; repeated legacy dev-001, actual Repository and business tools; no real MCP subprocess or model execution",
+    "mcp_processes_started": 0,
+    "external_model_calls": 0,
+    "unique_material_cases": 1,
+    "material_case_id": "legacy/dev-001",
+    "cycle_budget_semantics": "90-second polling deadline after creation including queueing, not a strict hard interrupt",
+    "evidence_directory": "var/web-20261209/stability-round-robin-40min",
+    "clock_and_cleanup": "var/web-20261209/stability-round-robin-40min/clock-and-cleanup.json"
+  },
+  "confirmation_responsiveness_regression": {
+    "before": "2 failed: another session read blocked behind synchronous decision_record/report_finalize dispatch",
+    "after": "9 passed / 9.69 s, Ruff passed",
+    "tests": "tests/web/test_confirmations.py",
+    "fix": "nonce issuance and dispatch run in owned_thread while retaining operation_lock, one-use confirmation, and cancellation drain"
+  },
+  "web_strict_mypy_history": {
+    "status": "failed",
+    "errors": 169,
+    "scope": "additional_web_directory_check"
+  },
+  "backend_tests_history": {
+    "passed": 66,
+    "seconds": 26.5
+  },
+  "final_backend_browser_tests": {
+    "passed": 1,
+    "seconds": 45.7,
+    "evidence": "var/web-20261209/ready-browser-isolated/summary.json",
+    "log": "var/web-20261209/ready-browser-isolated/browser.log",
+    "previous_failed_initial_30_second_poll": "var/web-20261209/ready-browser.log",
+    "model_executed": false,
+    "historical_video_is_not_this_run": true
+  },
+  "finalized_at": "2026-12-09T05:39:54.332860+00:00"
+}

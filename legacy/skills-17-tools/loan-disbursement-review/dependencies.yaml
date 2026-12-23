@@ -1,0 +1,20 @@
+skills:
+  - name: lr-chief
+    required: true
+    purpose: 主审的编排与升级细则
+  - name: lr-condition-analyst
+    required: true
+    purpose: 批复条件拆分与分类细则
+  - name: lr-completeness
+    required: true
+    purpose: 材料齐全与有效性审查细则
+  - name: lr-contract
+    required: true
+    purpose: 合同一致性、版本比对与签章审查细则
+  - name: lr-payment
+    required: true
+    purpose: 用途、发票与受托支付审查细则
+tools:
+  - name: loan-review
+    required: true
+    purpose: MCP 服务，提供案件读取、规则引擎、语义判断、结论标注与意见书工具（见仓库 docs/05-tools.md）

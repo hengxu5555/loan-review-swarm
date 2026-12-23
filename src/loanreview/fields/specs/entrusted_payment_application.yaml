@@ -1,0 +1,56 @@
+{
+  "doc_type": "entrusted_payment_application",
+  "version": 1,
+  "fields": [
+    {
+      "key": "payee_name",
+      "label": "收款人名称",
+      "type": "org",
+      "required": true,
+      "hints": [
+        "收款人名称"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "payee_account",
+      "label": "收款账号",
+      "type": "text",
+      "required": true,
+      "hints": [
+        "收款账号"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "payee_bank",
+      "label": "开户行",
+      "type": "text",
+      "required": true,
+      "hints": [
+        "开户行"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "amount",
+      "label": "支付金额",
+      "type": "amount",
+      "required": true,
+      "hints": [
+        "支付金额"
+      ],
+      "rule": "大小写金额不一致时以大写为准并在note说明"
+    },
+    {
+      "key": "trade_contract_no",
+      "label": "交易合同编号",
+      "type": "text",
+      "required": true,
+      "hints": [
+        "交易合同编号"
+      ],
+      "rule": "逐项保留原文引用"
+    }
+  ]
+}

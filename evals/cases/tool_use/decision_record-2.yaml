@@ -1,0 +1,12 @@
+id: decision_record-2
+role: chief_reviewer
+question: P6复述已经得到审核员认可，请把本项明确裁决送入运行时确认流程。
+known: &id001
+  case_id: dev-001
+  actor: chief_reviewer
+  finding_id: Fabc12345
+  action: OVERRIDE_PASS
+  comment: 经核对双方为同一主体
+  promote_to_policy: false
+expected_tool: decision_record
+expected_arguments: *id001

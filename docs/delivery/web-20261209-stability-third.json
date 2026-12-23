@@ -1,0 +1,77 @@
+{
+  "profile": "scripted_real_backend_http",
+  "status": "failed",
+  "started_at": "2026-12-09T03:49:24.099376+00:00",
+  "ended_at": "2026-12-09T04:43:55.324318+00:00",
+  "duration_seconds": 2400.002,
+  "requested_seconds": 2400.0,
+  "cycle_timeout_seconds": 90,
+  "sessions": 3,
+  "cycles": 63,
+  "failures": [
+    {
+      "at": "2026-12-09T04:10:18.792074+00:00",
+      "session": 3,
+      "iteration": 11,
+      "error_type": "TimeoutError",
+      "message": "run did not reach a reviewable state",
+      "run_id": "18fdeed23e4b4b46bcdc3c3ca8cef6a2",
+      "cleanup": {
+        "attempted": true,
+        "ok": true,
+        "execution_stopped": true,
+        "reset": true,
+        "errors": []
+      }
+    },
+    {
+      "at": "2026-12-09T04:15:14.152515+00:00",
+      "session": 3,
+      "iteration": 13,
+      "error_type": "TimeoutError",
+      "message": "run did not reach a reviewable state",
+      "run_id": "7877e1de0bc2412dbf7b65dc87334302",
+      "cleanup": {
+        "attempted": true,
+        "ok": true,
+        "execution_stopped": true,
+        "reset": true,
+        "errors": []
+      }
+    }
+  ],
+  "model_executed": false,
+  "max_rss_kib": 713376,
+  "wall_seconds": 3271.225,
+  "wall_minus_monotonic_seconds": 871.223,
+  "per_session": {
+    "1": 21,
+    "2": 21,
+    "3": 21
+  },
+  "scripted_decisions": 732,
+  "event_records_received": 22570,
+  "resource_samples": 21,
+  "initial_rss_kib": 422560,
+  "final_rss_kib": 713376,
+  "min_rss_mib": 412.66,
+  "max_rss_mib": 696.66,
+  "mean_cycle_seconds": 45.555,
+  "max_cycle_seconds": 89.904,
+  "source_files": 823,
+  "source_archive_sha256": "55f55315f4f6a71e5c9f933f4979dcd86bd3e6daeab12e88a5fb62e7613ebf91",
+  "source_manifest_sha256": "f7c25f9ef0ea9642f2b6f80ea7ddc0168b693186a0bef3b80afd4758049ec87d",
+  "source_snapshot_changes": [],
+  "runtime_files_checked": 288,
+  "runtime_changes_in_working_tree": [
+    "deploy/web_stability.py",
+    "src/loanreview/web/manager.py"
+  ],
+  "raw_evidence_directory": "/private/tmp/loanreview-final-validation-20261209-r455qqy5/results",
+  "owned_server_stopped": true,
+  "schedule": "parallel",
+  "scope": "Three simultaneous scripted cases, two executor slots; additional pressure test, not the specified round-robin FIN-T42 schedule.",
+  "latency_statistics_scope": "Successful cycles only; two >90-second polling deadlines have separate failure records.",
+  "clock_anomaly": "wall minus monotonic 871.223 seconds; cause unknown; no uninterrupted wall-clock SLA asserted",
+  "runtime_changes_explanation": "Snapshot remained byte-identical. Authorized working-tree fixes to confirmation threading and explicit schedules happened during the immutable-snapshot measurement; require a fresh validation snapshot."
+}

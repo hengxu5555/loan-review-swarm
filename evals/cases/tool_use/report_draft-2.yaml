@@ -1,0 +1,9 @@
+id: report_draft-2
+role: chief_reviewer
+question: 人工裁决已更新，需要重新生成反映当前结论的意见书草稿。
+known: &id001
+  case_id: dev-001
+  actor: chief_reviewer
+  summary: 已完成本案逐项审核，详见当前结论及证据。
+expected_tool: report_draft
+expected_arguments: *id001

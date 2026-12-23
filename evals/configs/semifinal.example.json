@@ -1,0 +1,75 @@
+{
+  "candidates": [
+    {
+      "id": "candidate_a",
+      "aliases": {
+        "main": {
+          "provider": "OpenAI",
+          "api_base": "https://provider.invalid/v1",
+          "model": "OWNER_SET_MAIN",
+          "api_key_env": "LR_CANDIDATE_A_MAIN_KEY",
+          "temperature": 0.1
+        },
+        "reader": {
+          "provider": "OpenAI",
+          "api_base": "https://provider.invalid/v1",
+          "model": "OWNER_SET_READER",
+          "api_key_env": "LR_CANDIDATE_A_READER_KEY",
+          "temperature": 0.1
+        },
+        "judge": {
+          "provider": "OpenAI",
+          "api_base": "https://provider.invalid/v1",
+          "model": "OWNER_SET_JUDGE",
+          "api_key_env": "LR_CANDIDATE_A_JUDGE_KEY",
+          "temperature": 0.1
+        },
+        "vlm": {
+          "provider": "OpenAI",
+          "api_base": "https://provider.invalid/v1",
+          "model": "OWNER_SET_VLM",
+          "api_key_env": "LR_CANDIDATE_A_VLM_KEY",
+          "temperature": 0.1
+        }
+      }
+    },
+    {
+      "id": "candidate_b",
+      "aliases": {
+        "main": {
+          "provider": "OpenAI",
+          "api_base": "https://provider.invalid/v1",
+          "model": "OWNER_SET_MAIN",
+          "api_key_env": "LR_CANDIDATE_B_MAIN_KEY",
+          "temperature": 0.1
+        },
+        "reader": {
+          "provider": "OpenAI",
+          "api_base": "https://provider.invalid/v1",
+          "model": "OWNER_SET_READER",
+          "api_key_env": "LR_CANDIDATE_B_READER_KEY",
+          "temperature": 0.1
+        },
+        "judge": {
+          "provider": "OpenAI",
+          "api_base": "https://provider.invalid/v1",
+          "model": "OWNER_SET_JUDGE",
+          "api_key_env": "LR_CANDIDATE_B_JUDGE_KEY",
+          "temperature": 0.1
+        },
+        "vlm": {
+          "provider": "OpenAI",
+          "api_base": "https://provider.invalid/v1",
+          "model": "OWNER_SET_VLM",
+          "api_key_env": "LR_CANDIDATE_B_VLM_KEY",
+          "temperature": 0.1
+        }
+      }
+    }
+  ],
+  "selected": null,
+  "token_budget": 600000,
+  "case_timeout_s": 900,
+  "tool_models_enabled": true,
+  "ocr_backend": "vlm"
+}

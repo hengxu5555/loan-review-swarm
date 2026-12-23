@@ -1,0 +1,10 @@
+id: finding_escalate-2
+role: contract_reviewer
+question: 证据不足以判断Fabc12345，保留结论并把该问题加入人工待办。
+known: &id001
+  case_id: dev-001
+  actor: contract_reviewer
+  finding_id: Fabc12345
+  question: 该条款差异是否影响本次放款？
+expected_tool: finding_escalate
+expected_arguments: *id001

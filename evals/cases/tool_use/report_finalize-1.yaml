@@ -1,0 +1,8 @@
+id: report_finalize-1
+role: chief_reviewer
+question: 审核员已看完现有草稿并明确同意定稿，请进入最后一次确认并关闭案件。
+known: &id001
+  case_id: dev-001
+  actor: chief_reviewer
+expected_tool: report_finalize
+expected_arguments: *id001

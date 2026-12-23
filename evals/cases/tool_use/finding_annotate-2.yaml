@@ -1,0 +1,11 @@
+id: finding_annotate-2
+role: payment_reviewer
+question: 发现Fabc12345可能录错收款人，记录疑点并标记疑似录入错误。
+known: &id001
+  case_id: dev-001
+  actor: payment_reviewer
+  finding_id: Fabc12345
+  note: 收款人与卖方名称不一致，需核对付款申请原文。
+  suspect_extraction: true
+expected_tool: finding_annotate
+expected_arguments: *id001

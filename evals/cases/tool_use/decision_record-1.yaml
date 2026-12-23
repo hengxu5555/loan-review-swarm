@@ -1,0 +1,12 @@
+id: decision_record-1
+role: chief_reviewer
+question: 审核员已明确回复Fabc12345改判通过，原话“经核对双方为同一主体”，现在请求逐次确认后记录。
+known: &id001
+  case_id: dev-001
+  actor: chief_reviewer
+  finding_id: Fabc12345
+  action: OVERRIDE_PASS
+  comment: 经核对双方为同一主体
+  promote_to_policy: false
+expected_tool: decision_record
+expected_arguments: *id001

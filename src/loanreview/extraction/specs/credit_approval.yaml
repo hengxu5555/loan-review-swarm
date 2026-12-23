@@ -1,0 +1,141 @@
+{
+  "doc_type": "credit_approval",
+  "version": 2,
+  "fields": [
+    {
+      "key": "approval_no",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "批复编号"
+      ]
+    },
+    {
+      "key": "borrower_name",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "借款人"
+      ]
+    },
+    {
+      "key": "borrower_uscc",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "借款人统一社会信用代码"
+      ]
+    },
+    {
+      "key": "product",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "贷款品种"
+      ]
+    },
+    {
+      "key": "credit_limit",
+      "type": "decimal",
+      "required": true,
+      "hints": [
+        "授信额度"
+      ]
+    },
+    {
+      "key": "used_amount",
+      "type": "decimal",
+      "required": true,
+      "hints": [
+        "已用额度"
+      ]
+    },
+    {
+      "key": "purpose",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "批准用途"
+      ]
+    },
+    {
+      "key": "rate_min",
+      "type": "decimal",
+      "required": true,
+      "hints": [
+        "利率下限"
+      ]
+    },
+    {
+      "key": "rate_max",
+      "type": "decimal",
+      "required": true,
+      "hints": [
+        "利率上限"
+      ]
+    },
+    {
+      "key": "term_months_max",
+      "type": "int",
+      "required": true,
+      "hints": [
+        "最长期限月数"
+      ]
+    },
+    {
+      "key": "guarantee_types",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "担保方式"
+      ]
+    },
+    {
+      "key": "guarantor_names",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "担保人名单"
+      ]
+    },
+    {
+      "key": "valid_from",
+      "type": "date",
+      "required": true,
+      "hints": [
+        "有效期起日"
+      ]
+    },
+    {
+      "key": "valid_to",
+      "type": "date",
+      "required": true,
+      "hints": [
+        "有效期止日"
+      ]
+    },
+    {
+      "key": "approved_date",
+      "type": "date",
+      "required": true,
+      "hints": [
+        "批复日期"
+      ]
+    },
+    {
+      "key": "conditions_text.0",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "放款前提条件"
+      ]
+    }
+  ],
+  "repeating_fields": [
+    {
+      "key_pattern": "conditions_text.{index}",
+      "type": "str",
+      "label_pattern": "放款前提条件(?P<index>[0-9一二三四五六七八九十百]+)?"
+    }
+  ]
+}

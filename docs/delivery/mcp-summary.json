@@ -1,0 +1,56 @@
+{
+  "configuration": {
+    "ok": true,
+    "checks": {
+      "state_directory_writable": true,
+      "allowed_roots_exist": true,
+      "tool_contracts_25": true,
+      "role_cards_6": true
+    },
+    "models": {
+      "judge_configured": false,
+      "model_requests_enabled": false,
+      "status": "尚未进行真实模型联调"
+    },
+    "scope": "本地25工具与六角色契约检查，不调用模型"
+  },
+  "scripted_real_tools": {
+    "profile": "scripted_roles_real_tools",
+    "synthetic": true,
+    "case_id": "A20261103-efeaff414d9d",
+    "run_id": "b52659270f2c400495b2cd6da10e35a7",
+    "policy_id": "P-0001",
+    "model_calls": 0,
+    "tools_exercised": 25,
+    "roles": [
+      "chief_reviewer",
+      "completeness_reviewer",
+      "condition_analyst",
+      "contract_reviewer",
+      "doc_clerk",
+      "payment_reviewer"
+    ],
+    "materials": {
+      "documents": 11,
+      "accepted_fields": 90,
+      "null_fields": 1
+    },
+    "pending_before_scripted_officer": 12,
+    "scripted_decisions": 12,
+    "scripted_confirmations": 14,
+    "status": "decided",
+    "report": {
+      "verdict": "approve_after_docs",
+      "exported_formats": [
+        "markdown",
+        "html"
+      ],
+      "originals_bundled": false
+    },
+    "limitations": [
+      "脚本模拟角色与审核员，业务工具/数据库/报告真实执行；不是模型准确率评测。",
+      "仅支持有明确标签的 dev 数字页；不读标准答案，不测试扫描识别质量。",
+      "未知签章要求补证；未将人工测试批准宣称为真实业务审核或自动零人工。"
+    ]
+  }
+}

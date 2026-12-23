@@ -1,0 +1,86 @@
+{
+  "doc_type": "mortgage_contract",
+  "version": 1,
+  "fields": [
+    {
+      "key": "contract_no",
+      "label": "合同编号",
+      "type": "text",
+      "required": true,
+      "hints": [
+        "合同编号"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "guarantor_name",
+      "label": "保证人/抵押人",
+      "type": "org",
+      "required": true,
+      "hints": [
+        "保证人/抵押人"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "guarantee_type",
+      "label": "担保方式",
+      "type": "text",
+      "required": true,
+      "hints": [
+        "担保方式"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "principal_contract_no",
+      "label": "主合同编号",
+      "type": "text",
+      "required": true,
+      "hints": [
+        "主合同编号"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "principal_amount",
+      "label": "被担保主债权金额",
+      "type": "amount",
+      "required": true,
+      "hints": [
+        "被担保主债权金额"
+      ],
+      "rule": "大小写金额不一致时以大写为准并在note说明"
+    },
+    {
+      "key": "signed_date",
+      "label": "签订日期",
+      "type": "date",
+      "required": true,
+      "hints": [
+        "签订日期"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "borrower_name",
+      "label": "借款人",
+      "type": "org",
+      "required": false,
+      "hints": [
+        "借款人"
+      ],
+      "rule": "兼容已有检查输入的可选补充；仅提交原文明确值与引用，缺失不得推断"
+    },
+    {
+      "key": "borrower_uscc",
+      "label": "借款人统一社会信用代码",
+      "type": "text",
+      "required": false,
+      "hints": [
+        "借款人统一社会信用代码"
+      ],
+      "rule": "兼容已有检查输入的可选补充；仅提交原文明确值与引用，缺失不得推断"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+id: conditions_submit-1
+role: condition_analyst
+question: 已从D01:L1.9拆出“提交股东会决议”，需要保存为材料要求及引用。
+known: &id001
+  case_id: dev-001
+  actor: condition_analyst
+  conditions:
+  - text: 提交股东会决议
+    category: documents
+    required_doc_types:
+    - board_resolution
+    bound_check_id: C-DOC-002
+    refs:
+    - D01:L1.9
+    confidence: 1.0
+expected_tool: conditions_submit
+expected_arguments: *id001

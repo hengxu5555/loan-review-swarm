@@ -1,0 +1,7 @@
+id: policy_search-2
+role: payment_reviewer
+question: 遇到相似品名表述，读取当前C-USE-002适用口径，不起草新规则。
+known: &id001
+  check_id: C-USE-002
+expected_tool: policy_search
+expected_arguments: *id001

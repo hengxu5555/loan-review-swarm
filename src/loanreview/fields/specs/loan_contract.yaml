@@ -1,0 +1,138 @@
+{
+  "doc_type": "loan_contract",
+  "version": 1,
+  "fields": [
+    {
+      "key": "contract_no",
+      "label": "合同编号",
+      "type": "text",
+      "required": true,
+      "hints": [
+        "合同编号"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "borrower_name",
+      "label": "借款人",
+      "type": "org",
+      "required": true,
+      "hints": [
+        "借款人"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "borrower_uscc",
+      "label": "借款人统一社会信用代码",
+      "type": "text",
+      "required": true,
+      "hints": [
+        "借款人统一社会信用代码"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "lender_name",
+      "label": "贷款人",
+      "type": "org",
+      "required": true,
+      "hints": [
+        "贷款人"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "amount",
+      "label": "借款金额",
+      "type": "amount",
+      "required": true,
+      "hints": [
+        "借款金额",
+        "人民币（大写）",
+        "小写"
+      ],
+      "rule": "大小写金额不一致时以大写为准并在note说明"
+    },
+    {
+      "key": "currency",
+      "label": "币种",
+      "type": "text",
+      "required": true,
+      "hints": [
+        "币种"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "rate",
+      "label": "执行年利率",
+      "type": "rate",
+      "required": true,
+      "hints": [
+        "执行年利率"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "term_months",
+      "label": "借款期限",
+      "type": "months",
+      "required": true,
+      "hints": [
+        "借款期限"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "purpose",
+      "label": "借款用途",
+      "type": "text",
+      "required": true,
+      "hints": [
+        "借款用途"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "repayment_method",
+      "label": "还款方式",
+      "type": "text",
+      "required": false,
+      "hints": [
+        "还款方式"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "drawdown_period_end",
+      "label": "提款期截止日",
+      "type": "date",
+      "required": false,
+      "hints": [
+        "提款期截止日"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "signed_date",
+      "label": "签订日期",
+      "type": "date",
+      "required": true,
+      "hints": [
+        "签订日期"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "product",
+      "label": "业务品种",
+      "type": "text",
+      "required": false,
+      "hints": [
+        "业务品种"
+      ],
+      "rule": "兼容已有检查输入的可选补充；仅提交原文明确值与引用，缺失不得推断"
+    }
+  ]
+}

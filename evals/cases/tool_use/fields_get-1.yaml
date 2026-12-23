@@ -1,0 +1,10 @@
+id: fields_get-1
+role: payment_reviewer
+question: 需要核对系统已接受的收款账号及其原文引用，暂不修改。
+known: &id001
+  case_id: dev-001
+  doc: D06
+  keys:
+  - payee_account
+expected_tool: fields_get
+expected_arguments: *id001

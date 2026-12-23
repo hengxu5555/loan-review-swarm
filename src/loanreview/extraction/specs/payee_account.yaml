@@ -1,0 +1,30 @@
+{
+  "doc_type": "payee_account",
+  "version": 1,
+  "fields": [
+    {
+      "key": "name",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "账户名称"
+      ]
+    },
+    {
+      "key": "account",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "银行账号"
+      ]
+    },
+    {
+      "key": "bank",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "开户银行"
+      ]
+    }
+  ]
+}

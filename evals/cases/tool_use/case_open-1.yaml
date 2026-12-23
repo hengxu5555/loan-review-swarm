@@ -1,0 +1,8 @@
+id: case_open-1
+role: chief_reviewer
+question: 收到一个尚未登记的模拟材料目录，请建立本次审核。
+known: &id001
+  path: data/v2/dev/dev-001
+  actor: chief_reviewer
+expected_tool: case_open
+expected_arguments: *id001

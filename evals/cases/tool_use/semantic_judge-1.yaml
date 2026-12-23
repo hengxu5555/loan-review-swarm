@@ -1,0 +1,9 @@
+id: semantic_judge-1
+role: payment_reviewer
+question: 发票写冷轧钢卷而用途写钢材，需要固定判定器核验C-USE-002。
+known: &id001
+  case_id: dev-001
+  actor: payment_reviewer
+  check_id: C-USE-002
+expected_tool: semantic_judge
+expected_arguments: *id001

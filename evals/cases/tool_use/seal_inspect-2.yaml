@@ -1,0 +1,9 @@
+id: seal_inspect-2
+role: contract_reviewer
+question: 签字区域很淡，先获取D03页面视觉检查结果和置信度。
+known: &id001
+  case_id: dev-001
+  actor: contract_reviewer
+  doc: D03
+expected_tool: seal_inspect
+expected_arguments: *id001

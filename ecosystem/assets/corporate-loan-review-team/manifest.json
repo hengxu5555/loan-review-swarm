@@ -1,0 +1,21 @@
+{
+  "version": "0.1.0",
+  "package_type": "agent_group",
+  "name": "corporate-loan-review-team",
+  "description": "主审与五名成员的对公贷款审核专家团；宿主接线待验证",
+  "instruction": "主审协调录入→条件拆解→三路审查→条件收尾→人审→意见书草稿；原文有据才入账。六成员须由可信宿主绑定同一case/run的独立角色凭据；未建立共享运行时停止，不并起六个stdio冒充团队。decision_record/policy_activate/report_finalize必须经逐次人审。",
+  "agents": [
+    "leader",
+    "doc-clerk",
+    "condition-analyst",
+    "completeness-reviewer",
+    "contract-reviewer",
+    "payment-reviewer"
+  ],
+  "skills": [],
+  "tags": [
+    "finance",
+    "evidence",
+    "human-review"
+  ]
+}

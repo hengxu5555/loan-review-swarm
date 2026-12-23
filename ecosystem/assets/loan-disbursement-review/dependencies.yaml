@@ -1,0 +1,23 @@
+skills:
+  - name: lr-chief
+    required: true
+    purpose: 主审的任务图、复核配置、待裁决清单、裁决记录与意见书细则
+  - name: lr-doc-clerk
+    required: true
+    purpose: 单据分类与字段录入细则
+  - name: lr-condition
+    required: true
+    purpose: 批复条件拆解与 G1 检查细则
+  - name: lr-completeness
+    required: true
+    purpose: 材料齐全与有效性审查细则
+  - name: lr-contract
+    required: true
+    purpose: 合同一致性、版本比对与签章审查细则
+  - name: lr-payment
+    required: true
+    purpose: 用途、发票与受托支付审查细则
+tools:
+  - name: lr
+    required: true
+    purpose: MCP 服务，提供立案、读单据、字段校验、规则与语义检查、结论标注、人工裁决、口径与意见书共 25 个工具

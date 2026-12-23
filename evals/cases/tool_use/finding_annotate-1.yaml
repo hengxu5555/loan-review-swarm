@@ -1,0 +1,11 @@
+id: finding_annotate-1
+role: payment_reviewer
+question: 已查明Fabc12345收款人与卖方不同，请补充调查说明但保持原结论。
+known: &id001
+  case_id: dev-001
+  actor: payment_reviewer
+  finding_id: Fabc12345
+  note: 收款人与卖方名称不一致，需核对付款申请原文。
+  suspect_extraction: true
+expected_tool: finding_annotate
+expected_arguments: *id001

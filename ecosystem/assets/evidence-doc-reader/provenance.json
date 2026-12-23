@@ -1,0 +1,36 @@
+{
+  "license": "Apache-2.0",
+  "transform": "local imports and generic schemas only",
+  "files": [
+    {
+      "source": "src/loanreview/parsing/limits.py",
+      "source_sha256": "c3790280ef7754381c17b37c17c6d58ce341cb4dd92ceacf479a3b3a9c8c27c6",
+      "generated": "scripts/evidence_core/limits.py",
+      "generated_sha256": "c3790280ef7754381c17b37c17c6d58ce341cb4dd92ceacf479a3b3a9c8c27c6"
+    },
+    {
+      "source": "src/loanreview/parsing/render.py",
+      "source_sha256": "98dcb44b783d37d7e7d0bb8b145645e33cb171eb93faab4820444ddea8f2c119",
+      "generated": "scripts/evidence_core/render.py",
+      "generated_sha256": "98dcb44b783d37d7e7d0bb8b145645e33cb171eb93faab4820444ddea8f2c119"
+    },
+    {
+      "source": "src/loanreview/parsing/ocr.py",
+      "source_sha256": "f45875620898b2fe2e97696e9921dc72aa0834ec7ababfb6ec5f0a1c036cad9d",
+      "generated": "scripts/evidence_core/ocr.py",
+      "generated_sha256": "66fead1df6f8ba986ea3d7be0169a9eaceec2dc23ce4114c2858ee3b80aaf8dc"
+    },
+    {
+      "source": "src/loanreview/parsing/pdfium_runtime.py",
+      "source_sha256": "4790e595d488a900efe3daaec6c03156033c869b561898a64492034dcfdfbaf3",
+      "generated": "scripts/evidence_core/pdfium_runtime.py",
+      "generated_sha256": "4790e595d488a900efe3daaec6c03156033c869b561898a64492034dcfdfbaf3"
+    },
+    {
+      "source": "src/loanreview/docs/lines.py",
+      "source_sha256": "7506727565d7ed7bfe4b027d62f3bbe3a67f7be59843e76545c000e3428da5f2",
+      "generated": "scripts/evidence_core/lines.py",
+      "generated_sha256": "8d44624c4f0694c32a05f486afb22ed8b490cbba3d6b2386ebe62266cd2f9153"
+    }
+  ]
+}

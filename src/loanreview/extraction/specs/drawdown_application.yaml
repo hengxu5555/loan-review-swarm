@@ -1,0 +1,70 @@
+{
+  "doc_type": "drawdown_application",
+  "version": 1,
+  "fields": [
+    {
+      "key": "application_date",
+      "type": "date",
+      "required": true,
+      "hints": [
+        "申请日期"
+      ]
+    },
+    {
+      "key": "borrower_name",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "借款人"
+      ]
+    },
+    {
+      "key": "borrower_uscc",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "借款人统一社会信用代码"
+      ]
+    },
+    {
+      "key": "amount",
+      "type": "decimal",
+      "required": true,
+      "hints": [
+        "提款金额"
+      ]
+    },
+    {
+      "key": "purpose",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "提款用途"
+      ]
+    },
+    {
+      "key": "planned_date",
+      "type": "date",
+      "required": true,
+      "hints": [
+        "计划提款日期"
+      ]
+    },
+    {
+      "key": "loan_contract_no",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "借款合同编号"
+      ]
+    },
+    {
+      "key": "payment_method",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "支付方式"
+      ]
+    }
+  ]
+}

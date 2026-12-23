@@ -1,0 +1,72 @@
+[project]
+name = "loanreview"
+version = "0.1.0"
+description = "放款审核蜂群：基于 openJiuwen 的对公贷款放款审核多智能体系统"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "openjiuwen[sqlite]==0.1.22", # agent_teams opens its async SQLite engine at stream startup
+  "opentelemetry-exporter-otlp>=1.25", # FIN-T12: 0.1.22 agent_teams 导入仍需要，见 docs/20
+  "pydantic>=2.7",
+  "pydantic-settings>=2.3",
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "sse-starlette>=2.1",
+  "pypdfium2>=4.30",
+  "reportlab>=4.2",
+  "faker>=26",
+  "pillow>=10.4",
+  "jinja2>=3.1",
+  "fastmcp>=3,<4",
+  "pdfplumber>=0.11",
+  "sqlmodel>=0.0.22",
+  "loguru>=0.7",
+  "pyyaml>=6",
+  "python-multipart>=0.0.18",
+  "httpx>=0.27",
+  "json-repair>=0.25",
+  # 以下已由 openjiuwen 间接引入，显式列出便于第三方声明：
+  # fastmcp, pdfplumber, sqlmodel, json-repair, loguru, openpyxl, pyyaml
+  "pypdf>=6,<7",
+  "jsonschema>=4",
+  "filelock==3.32.7", # 跨 Web 宿主/MCP 子进程串行同案工具，保留一次性确认边界
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8",
+  "pytest-asyncio>=0.23",
+  "hypothesis>=6.100",
+  "ruff>=0.6",
+  "mypy>=1.11",
+  "detect-secrets>=1.5",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/loanreview"]
+
+[tool.pytest.ini_options]
+addopts = "--import-mode=importlib"
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]  # 中文全角标点不是问题
+
+[tool.mypy]
+python_version = "3.11"
+plugins = ["pydantic.mypy"]
+[[tool.mypy.overrides]]
+module = ["loanreview.schemas.*", "loanreview.rules.*", "loanreview.policy.*"]
+strict = true

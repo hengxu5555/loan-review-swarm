@@ -1,0 +1,7 @@
+id: conditions_candidates-1
+role: condition_analyst
+question: 开始解析授信批复，先定位可能包含放款前提的原文段落。
+known: &id001
+  case_id: dev-001
+expected_tool: conditions_candidates
+expected_arguments: *id001

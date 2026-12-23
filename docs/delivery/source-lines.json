@@ -1,0 +1,1788 @@
+{
+  "method": "physical lines excluding blank/comment-only lines; multiline string/docstrings count",
+  "totals": {
+    "repository": 38223,
+    "generated": 1654,
+    "declared_third_party": 0
+  },
+  "files": [
+    {
+      "path": "datagen/__init__.py",
+      "category": "repository",
+      "physical": 1,
+      "nonblank_noncomment": 1
+    },
+    {
+      "path": "datagen/amounts.py",
+      "category": "repository",
+      "physical": 54,
+      "nonblank_noncomment": 48
+    },
+    {
+      "path": "datagen/build.py",
+      "category": "repository",
+      "physical": 196,
+      "nonblank_noncomment": 179
+    },
+    {
+      "path": "datagen/defects.py",
+      "category": "repository",
+      "physical": 35,
+      "nonblank_noncomment": 31
+    },
+    {
+      "path": "datagen/generate.py",
+      "category": "repository",
+      "physical": 502,
+      "nonblank_noncomment": 475
+    },
+    {
+      "path": "datagen/ground_truth.py",
+      "category": "repository",
+      "physical": 89,
+      "nonblank_noncomment": 82
+    },
+    {
+      "path": "datagen/names.py",
+      "category": "repository",
+      "physical": 46,
+      "nonblank_noncomment": 31
+    },
+    {
+      "path": "datagen/render_v2.py",
+      "category": "repository",
+      "physical": 178,
+      "nonblank_noncomment": 164
+    },
+    {
+      "path": "datagen/scan.py",
+      "category": "repository",
+      "physical": 55,
+      "nonblank_noncomment": 49
+    },
+    {
+      "path": "datagen/templates.py",
+      "category": "repository",
+      "physical": 50,
+      "nonblank_noncomment": 45
+    },
+    {
+      "path": "datagen/traps.py",
+      "category": "repository",
+      "physical": 28,
+      "nonblank_noncomment": 25
+    },
+    {
+      "path": "datagen/truth.py",
+      "category": "repository",
+      "physical": 141,
+      "nonblank_noncomment": 130
+    },
+    {
+      "path": "datagen/verify.py",
+      "category": "repository",
+      "physical": 124,
+      "nonblank_noncomment": 109
+    },
+    {
+      "path": "deploy/demo/reset.sh",
+      "category": "repository",
+      "physical": 5,
+      "nonblank_noncomment": 3
+    },
+    {
+      "path": "evals/__init__.py",
+      "category": "repository",
+      "physical": 1,
+      "nonblank_noncomment": 1
+    },
+    {
+      "path": "evals/artifacts.py",
+      "category": "repository",
+      "physical": 89,
+      "nonblank_noncomment": 71
+    },
+    {
+      "path": "evals/compare_orchestration.py",
+      "category": "repository",
+      "physical": 97,
+      "nonblank_noncomment": 86
+    },
+    {
+      "path": "evals/context.py",
+      "category": "repository",
+      "physical": 64,
+      "nonblank_noncomment": 52
+    },
+    {
+      "path": "evals/evolution.py",
+      "category": "repository",
+      "physical": 386,
+      "nonblank_noncomment": 353
+    },
+    {
+      "path": "evals/evolution_agents.py",
+      "category": "repository",
+      "physical": 239,
+      "nonblank_noncomment": 215
+    },
+    {
+      "path": "evals/export_state.py",
+      "category": "repository",
+      "physical": 87,
+      "nonblank_noncomment": 79
+    },
+    {
+      "path": "evals/final.py",
+      "category": "repository",
+      "physical": 164,
+      "nonblank_noncomment": 136
+    },
+    {
+      "path": "evals/final_artifacts.py",
+      "category": "repository",
+      "physical": 447,
+      "nonblank_noncomment": 383
+    },
+    {
+      "path": "evals/final_run.py",
+      "category": "repository",
+      "physical": 215,
+      "nonblank_noncomment": 190
+    },
+    {
+      "path": "evals/final_source.py",
+      "category": "repository",
+      "physical": 89,
+      "nonblank_noncomment": 80
+    },
+    {
+      "path": "evals/graders/__init__.py",
+      "category": "repository",
+      "physical": 1,
+      "nonblank_noncomment": 1
+    },
+    {
+      "path": "evals/graders/common.py",
+      "category": "repository",
+      "physical": 68,
+      "nonblank_noncomment": 52
+    },
+    {
+      "path": "evals/graders/conditions.py",
+      "category": "repository",
+      "physical": 48,
+      "nonblank_noncomment": 41
+    },
+    {
+      "path": "evals/graders/context.py",
+      "category": "repository",
+      "physical": 104,
+      "nonblank_noncomment": 97
+    },
+    {
+      "path": "evals/graders/evidence.py",
+      "category": "repository",
+      "physical": 31,
+      "nonblank_noncomment": 28
+    },
+    {
+      "path": "evals/graders/explanation.py",
+      "category": "repository",
+      "physical": 116,
+      "nonblank_noncomment": 97
+    },
+    {
+      "path": "evals/graders/extraction.py",
+      "category": "repository",
+      "physical": 87,
+      "nonblank_noncomment": 81
+    },
+    {
+      "path": "evals/graders/hitl.py",
+      "category": "repository",
+      "physical": 69,
+      "nonblank_noncomment": 65
+    },
+    {
+      "path": "evals/graders/outcome.py",
+      "category": "repository",
+      "physical": 59,
+      "nonblank_noncomment": 54
+    },
+    {
+      "path": "evals/graders/protocol.py",
+      "category": "repository",
+      "physical": 18,
+      "nonblank_noncomment": 13
+    },
+    {
+      "path": "evals/graders/trajectory.py",
+      "category": "repository",
+      "physical": 102,
+      "nonblank_noncomment": 92
+    },
+    {
+      "path": "evals/metrics.py",
+      "category": "repository",
+      "physical": 128,
+      "nonblank_noncomment": 115
+    },
+    {
+      "path": "evals/report.py",
+      "category": "repository",
+      "physical": 267,
+      "nonblank_noncomment": 238
+    },
+    {
+      "path": "evals/run.py",
+      "category": "repository",
+      "physical": 257,
+      "nonblank_noncomment": 232
+    },
+    {
+      "path": "evals/run_agent.py",
+      "category": "repository",
+      "physical": 314,
+      "nonblank_noncomment": 291
+    },
+    {
+      "path": "evals/run_rules_only.py",
+      "category": "repository",
+      "physical": 197,
+      "nonblank_noncomment": 180
+    },
+    {
+      "path": "evals/runner.py",
+      "category": "repository",
+      "physical": 196,
+      "nonblank_noncomment": 173
+    },
+    {
+      "path": "evals/scoring.py",
+      "category": "repository",
+      "physical": 27,
+      "nonblank_noncomment": 23
+    },
+    {
+      "path": "evals/scripted_v2_review.py",
+      "category": "repository",
+      "physical": 334,
+      "nonblank_noncomment": 309
+    },
+    {
+      "path": "evals/scripted_v2_seed.py",
+      "category": "repository",
+      "physical": 333,
+      "nonblank_noncomment": 307
+    },
+    {
+      "path": "evals/swarm_runner.py",
+      "category": "repository",
+      "physical": 183,
+      "nonblank_noncomment": 165
+    },
+    {
+      "path": "evals/tool_choice.py",
+      "category": "repository",
+      "physical": 184,
+      "nonblank_noncomment": 164
+    },
+    {
+      "path": "evals/visual.py",
+      "category": "repository",
+      "physical": 251,
+      "nonblank_noncomment": 228
+    },
+    {
+      "path": "flows/loan_review.py",
+      "category": "repository",
+      "physical": 242,
+      "nonblank_noncomment": 210
+    },
+    {
+      "path": "scripts/agent_service_smoke.py",
+      "category": "repository",
+      "physical": 371,
+      "nonblank_noncomment": 345
+    },
+    {
+      "path": "scripts/build_swarm_skill.py",
+      "category": "repository",
+      "physical": 102,
+      "nonblank_noncomment": 82
+    },
+    {
+      "path": "scripts/check_forbidden.py",
+      "category": "repository",
+      "physical": 102,
+      "nonblank_noncomment": 88
+    },
+    {
+      "path": "scripts/check_generation.py",
+      "category": "repository",
+      "physical": 133,
+      "nonblank_noncomment": 120
+    },
+    {
+      "path": "scripts/check_oss.py",
+      "category": "repository",
+      "physical": 31,
+      "nonblank_noncomment": 22
+    },
+    {
+      "path": "scripts/check_skills.py",
+      "category": "repository",
+      "physical": 139,
+      "nonblank_noncomment": 124
+    },
+    {
+      "path": "scripts/count_loc.py",
+      "category": "repository",
+      "physical": 63,
+      "nonblank_noncomment": 54
+    },
+    {
+      "path": "scripts/demo_workspace.py",
+      "category": "repository",
+      "physical": 100,
+      "nonblank_noncomment": 86
+    },
+    {
+      "path": "scripts/export_openapi.py",
+      "category": "repository",
+      "physical": 6,
+      "nonblank_noncomment": 4
+    },
+    {
+      "path": "scripts/flow_smoke.py",
+      "category": "repository",
+      "physical": 98,
+      "nonblank_noncomment": 83
+    },
+    {
+      "path": "scripts/gen_third_party.py",
+      "category": "repository",
+      "physical": 112,
+      "nonblank_noncomment": 99
+    },
+    {
+      "path": "scripts/install_skills.py",
+      "category": "repository",
+      "physical": 101,
+      "nonblank_noncomment": 84
+    },
+    {
+      "path": "scripts/offline_acceptance.py",
+      "category": "repository",
+      "physical": 162,
+      "nonblank_noncomment": 148
+    },
+    {
+      "path": "scripts/package_delivery.py",
+      "category": "repository",
+      "physical": 128,
+      "nonblank_noncomment": 114
+    },
+    {
+      "path": "scripts/print_mcp_config.py",
+      "category": "repository",
+      "physical": 71,
+      "nonblank_noncomment": 58
+    },
+    {
+      "path": "scripts/probe_workswarm.py",
+      "category": "repository",
+      "physical": 75,
+      "nonblank_noncomment": 67
+    },
+    {
+      "path": "scripts/pull_evolutions.py",
+      "category": "repository",
+      "physical": 146,
+      "nonblank_noncomment": 134
+    },
+    {
+      "path": "scripts/run_local.py",
+      "category": "repository",
+      "physical": 63,
+      "nonblank_noncomment": 53
+    },
+    {
+      "path": "scripts/trace.py",
+      "category": "repository",
+      "physical": 110,
+      "nonblank_noncomment": 93
+    },
+    {
+      "path": "src/loanreview/__init__.py",
+      "category": "repository",
+      "physical": 0,
+      "nonblank_noncomment": 0
+    },
+    {
+      "path": "src/loanreview/api/__init__.py",
+      "category": "repository",
+      "physical": 0,
+      "nonblank_noncomment": 0
+    },
+    {
+      "path": "src/loanreview/api/app.py",
+      "category": "repository",
+      "physical": 477,
+      "nonblank_noncomment": 416
+    },
+    {
+      "path": "src/loanreview/api/contracts.py",
+      "category": "repository",
+      "physical": 212,
+      "nonblank_noncomment": 149
+    },
+    {
+      "path": "src/loanreview/config.py",
+      "category": "repository",
+      "physical": 55,
+      "nonblank_noncomment": 46
+    },
+    {
+      "path": "src/loanreview/devtools/__init__.py",
+      "category": "repository",
+      "physical": 0,
+      "nonblank_noncomment": 0
+    },
+    {
+      "path": "src/loanreview/devtools/demo.py",
+      "category": "repository",
+      "physical": 81,
+      "nonblank_noncomment": 71
+    },
+    {
+      "path": "src/loanreview/docs/__init__.py",
+      "category": "repository",
+      "physical": 1,
+      "nonblank_noncomment": 1
+    },
+    {
+      "path": "src/loanreview/docs/clauses.py",
+      "category": "repository",
+      "physical": 46,
+      "nonblank_noncomment": 38
+    },
+    {
+      "path": "src/loanreview/docs/errors.py",
+      "category": "repository",
+      "physical": 7,
+      "nonblank_noncomment": 7
+    },
+    {
+      "path": "src/loanreview/docs/ingest.py",
+      "category": "repository",
+      "physical": 64,
+      "nonblank_noncomment": 58
+    },
+    {
+      "path": "src/loanreview/docs/limits.py",
+      "category": "repository",
+      "physical": 9,
+      "nonblank_noncomment": 6
+    },
+    {
+      "path": "src/loanreview/docs/lines.py",
+      "category": "repository",
+      "physical": 78,
+      "nonblank_noncomment": 70
+    },
+    {
+      "path": "src/loanreview/docs/ocr.py",
+      "category": "repository",
+      "physical": 53,
+      "nonblank_noncomment": 48
+    },
+    {
+      "path": "src/loanreview/docs/seals.py",
+      "category": "repository",
+      "physical": 135,
+      "nonblank_noncomment": 124
+    },
+    {
+      "path": "src/loanreview/docs/segments.py",
+      "category": "repository",
+      "physical": 66,
+      "nonblank_noncomment": 60
+    },
+    {
+      "path": "src/loanreview/docs/service.py",
+      "category": "repository",
+      "physical": 761,
+      "nonblank_noncomment": 718
+    },
+    {
+      "path": "src/loanreview/extraction/__init__.py",
+      "category": "repository",
+      "physical": 1,
+      "nonblank_noncomment": 1
+    },
+    {
+      "path": "src/loanreview/extraction/assemble.py",
+      "category": "repository",
+      "physical": 97,
+      "nonblank_noncomment": 89
+    },
+    {
+      "path": "src/loanreview/extraction/cache.py",
+      "category": "repository",
+      "physical": 44,
+      "nonblank_noncomment": 38
+    },
+    {
+      "path": "src/loanreview/extraction/llm_fallback.py",
+      "category": "repository",
+      "physical": 234,
+      "nonblank_noncomment": 202
+    },
+    {
+      "path": "src/loanreview/extraction/normalizers.py",
+      "category": "repository",
+      "physical": 97,
+      "nonblank_noncomment": 80
+    },
+    {
+      "path": "src/loanreview/extraction/rule_extractor.py",
+      "category": "repository",
+      "physical": 131,
+      "nonblank_noncomment": 118
+    },
+    {
+      "path": "src/loanreview/extraction/seals.py",
+      "category": "repository",
+      "physical": 202,
+      "nonblank_noncomment": 178
+    },
+    {
+      "path": "src/loanreview/fields/__init__.py",
+      "category": "repository",
+      "physical": 1,
+      "nonblank_noncomment": 1
+    },
+    {
+      "path": "src/loanreview/fields/assemble.py",
+      "category": "repository",
+      "physical": 80,
+      "nonblank_noncomment": 76
+    },
+    {
+      "path": "src/loanreview/fields/grounding.py",
+      "category": "repository",
+      "physical": 137,
+      "nonblank_noncomment": 128
+    },
+    {
+      "path": "src/loanreview/fields/normalize.py",
+      "category": "repository",
+      "physical": 44,
+      "nonblank_noncomment": 37
+    },
+    {
+      "path": "src/loanreview/fields/spec.py",
+      "category": "repository",
+      "physical": 27,
+      "nonblank_noncomment": 21
+    },
+    {
+      "path": "src/loanreview/fields/store.py",
+      "category": "repository",
+      "physical": 34,
+      "nonblank_noncomment": 28
+    },
+    {
+      "path": "src/loanreview/harness/__init__.py",
+      "category": "repository",
+      "physical": 1,
+      "nonblank_noncomment": 1
+    },
+    {
+      "path": "src/loanreview/harness/budget.py",
+      "category": "repository",
+      "physical": 40,
+      "nonblank_noncomment": 32
+    },
+    {
+      "path": "src/loanreview/harness/confirmation.py",
+      "category": "repository",
+      "physical": 148,
+      "nonblank_noncomment": 122
+    },
+    {
+      "path": "src/loanreview/harness/evolution.py",
+      "category": "repository",
+      "physical": 280,
+      "nonblank_noncomment": 261
+    },
+    {
+      "path": "src/loanreview/harness/experience_cli.py",
+      "category": "repository",
+      "physical": 61,
+      "nonblank_noncomment": 55
+    },
+    {
+      "path": "src/loanreview/harness/flow_runner.py",
+      "category": "repository",
+      "physical": 455,
+      "nonblank_noncomment": 399
+    },
+    {
+      "path": "src/loanreview/harness/guard.py",
+      "category": "repository",
+      "physical": 166,
+      "nonblank_noncomment": 147
+    },
+    {
+      "path": "src/loanreview/harness/inject.py",
+      "category": "repository",
+      "physical": 50,
+      "nonblank_noncomment": 38
+    },
+    {
+      "path": "src/loanreview/harness/mcp_proc.py",
+      "category": "repository",
+      "physical": 268,
+      "nonblank_noncomment": 237
+    },
+    {
+      "path": "src/loanreview/harness/observability.py",
+      "category": "repository",
+      "physical": 72,
+      "nonblank_noncomment": 61
+    },
+    {
+      "path": "src/loanreview/harness/officer.py",
+      "category": "repository",
+      "physical": 64,
+      "nonblank_noncomment": 49
+    },
+    {
+      "path": "src/loanreview/harness/protocol.py",
+      "category": "repository",
+      "physical": 24,
+      "nonblank_noncomment": 19
+    },
+    {
+      "path": "src/loanreview/harness/roles.py",
+      "category": "repository",
+      "physical": 178,
+      "nonblank_noncomment": 154
+    },
+    {
+      "path": "src/loanreview/harness/run_case.py",
+      "category": "repository",
+      "physical": 507,
+      "nonblank_noncomment": 451
+    },
+    {
+      "path": "src/loanreview/harness/run_evidence.py",
+      "category": "repository",
+      "physical": 102,
+      "nonblank_noncomment": 89
+    },
+    {
+      "path": "src/loanreview/harness/seed.py",
+      "category": "repository",
+      "physical": 256,
+      "nonblank_noncomment": 240
+    },
+    {
+      "path": "src/loanreview/harness/settings.py",
+      "category": "repository",
+      "physical": 45,
+      "nonblank_noncomment": 31
+    },
+    {
+      "path": "src/loanreview/harness/simulated_officer.py",
+      "category": "repository",
+      "physical": 149,
+      "nonblank_noncomment": 137
+    },
+    {
+      "path": "src/loanreview/harness/single.py",
+      "category": "repository",
+      "physical": 210,
+      "nonblank_noncomment": 195
+    },
+    {
+      "path": "src/loanreview/harness/team_spec.py",
+      "category": "repository",
+      "physical": 202,
+      "nonblank_noncomment": 173
+    },
+    {
+      "path": "src/loanreview/harness/tool_models.py",
+      "category": "repository",
+      "physical": 47,
+      "nonblank_noncomment": 38
+    },
+    {
+      "path": "src/loanreview/harness/trajectory.py",
+      "category": "repository",
+      "physical": 81,
+      "nonblank_noncomment": 72
+    },
+    {
+      "path": "src/loanreview/harness/transport.py",
+      "category": "repository",
+      "physical": 50,
+      "nonblank_noncomment": 42
+    },
+    {
+      "path": "src/loanreview/ingest/__init__.py",
+      "category": "repository",
+      "physical": 1,
+      "nonblank_noncomment": 1
+    },
+    {
+      "path": "src/loanreview/ingest/classifier.py",
+      "category": "repository",
+      "physical": 30,
+      "nonblank_noncomment": 25
+    },
+    {
+      "path": "src/loanreview/ingest/loader.py",
+      "category": "repository",
+      "physical": 224,
+      "nonblank_noncomment": 211
+    },
+    {
+      "path": "src/loanreview/ingest_zip.py",
+      "category": "repository",
+      "physical": 60,
+      "nonblank_noncomment": 56
+    },
+    {
+      "path": "src/loanreview/llm/__init__.py",
+      "category": "repository",
+      "physical": 5,
+      "nonblank_noncomment": 3
+    },
+    {
+      "path": "src/loanreview/llm/structured.py",
+      "category": "repository",
+      "physical": 205,
+      "nonblank_noncomment": 182
+    },
+    {
+      "path": "src/loanreview/mcp_server/__init__.py",
+      "category": "repository",
+      "physical": 0,
+      "nonblank_noncomment": 0
+    },
+    {
+      "path": "src/loanreview/mcp_server/__main__.py",
+      "category": "repository",
+      "physical": 116,
+      "nonblank_noncomment": 96
+    },
+    {
+      "path": "src/loanreview/mcp_server/agent_guards.py",
+      "category": "repository",
+      "physical": 65,
+      "nonblank_noncomment": 50
+    },
+    {
+      "path": "src/loanreview/mcp_server/agent_server.py",
+      "category": "repository",
+      "physical": 92,
+      "nonblank_noncomment": 76
+    },
+    {
+      "path": "src/loanreview/mcp_server/agent_service.py",
+      "category": "repository",
+      "physical": 670,
+      "nonblank_noncomment": 627
+    },
+    {
+      "path": "src/loanreview/mcp_server/app.py",
+      "category": "repository",
+      "physical": 77,
+      "nonblank_noncomment": 64
+    },
+    {
+      "path": "src/loanreview/mcp_server/confirmations.py",
+      "category": "repository",
+      "physical": 163,
+      "nonblank_noncomment": 145
+    },
+    {
+      "path": "src/loanreview/mcp_server/envelope.py",
+      "category": "repository",
+      "physical": 44,
+      "nonblank_noncomment": 33
+    },
+    {
+      "path": "src/loanreview/mcp_server/finding_refs.py",
+      "category": "repository",
+      "physical": 14,
+      "nonblank_noncomment": 11
+    },
+    {
+      "path": "src/loanreview/mcp_server/guards.py",
+      "category": "repository",
+      "physical": 27,
+      "nonblank_noncomment": 19
+    },
+    {
+      "path": "src/loanreview/mcp_server/policy_preview.py",
+      "category": "repository",
+      "physical": 92,
+      "nonblank_noncomment": 86
+    },
+    {
+      "path": "src/loanreview/mcp_server/server.py",
+      "category": "repository",
+      "physical": 169,
+      "nonblank_noncomment": 135
+    },
+    {
+      "path": "src/loanreview/mcp_server/service.py",
+      "category": "repository",
+      "physical": 379,
+      "nonblank_noncomment": 352
+    },
+    {
+      "path": "src/loanreview/parsing/__init__.py",
+      "category": "repository",
+      "physical": 1,
+      "nonblank_noncomment": 1
+    },
+    {
+      "path": "src/loanreview/parsing/coords.py",
+      "category": "repository",
+      "physical": 21,
+      "nonblank_noncomment": 16
+    },
+    {
+      "path": "src/loanreview/parsing/limits.py",
+      "category": "repository",
+      "physical": 138,
+      "nonblank_noncomment": 116
+    },
+    {
+      "path": "src/loanreview/parsing/ocr.py",
+      "category": "repository",
+      "physical": 218,
+      "nonblank_noncomment": 189
+    },
+    {
+      "path": "src/loanreview/parsing/pdf_text.py",
+      "category": "repository",
+      "physical": 98,
+      "nonblank_noncomment": 86
+    },
+    {
+      "path": "src/loanreview/parsing/pdfium_runtime.py",
+      "category": "repository",
+      "physical": 12,
+      "nonblank_noncomment": 8
+    },
+    {
+      "path": "src/loanreview/parsing/render.py",
+      "category": "repository",
+      "physical": 59,
+      "nonblank_noncomment": 52
+    },
+    {
+      "path": "src/loanreview/parsing/vlm.py",
+      "category": "repository",
+      "physical": 157,
+      "nonblank_noncomment": 139
+    },
+    {
+      "path": "src/loanreview/pipeline/__init__.py",
+      "category": "repository",
+      "physical": 0,
+      "nonblank_noncomment": 0
+    },
+    {
+      "path": "src/loanreview/pipeline/__main__.py",
+      "category": "repository",
+      "physical": 29,
+      "nonblank_noncomment": 23
+    },
+    {
+      "path": "src/loanreview/pipeline/orchestrator.py",
+      "category": "repository",
+      "physical": 63,
+      "nonblank_noncomment": 53
+    },
+    {
+      "path": "src/loanreview/policy/__init__.py",
+      "category": "repository",
+      "physical": 7,
+      "nonblank_noncomment": 5
+    },
+    {
+      "path": "src/loanreview/policy/apply.py",
+      "category": "repository",
+      "physical": 85,
+      "nonblank_noncomment": 75
+    },
+    {
+      "path": "src/loanreview/policy/evaluator.py",
+      "category": "repository",
+      "physical": 146,
+      "nonblank_noncomment": 125
+    },
+    {
+      "path": "src/loanreview/policy/paths.py",
+      "category": "repository",
+      "physical": 36,
+      "nonblank_noncomment": 29
+    },
+    {
+      "path": "src/loanreview/policy/proposer.py",
+      "category": "repository",
+      "physical": 66,
+      "nonblank_noncomment": 60
+    },
+    {
+      "path": "src/loanreview/policy/store.py",
+      "category": "repository",
+      "physical": 49,
+      "nonblank_noncomment": 44
+    },
+    {
+      "path": "src/loanreview/report/__init__.py",
+      "category": "repository",
+      "physical": 0,
+      "nonblank_noncomment": 0
+    },
+    {
+      "path": "src/loanreview/report/render.py",
+      "category": "repository",
+      "physical": 84,
+      "nonblank_noncomment": 77
+    },
+    {
+      "path": "src/loanreview/review/__init__.py",
+      "category": "repository",
+      "physical": 0,
+      "nonblank_noncomment": 0
+    },
+    {
+      "path": "src/loanreview/review/agent_engine.py",
+      "category": "repository",
+      "physical": 209,
+      "nonblank_noncomment": 196
+    },
+    {
+      "path": "src/loanreview/review/conditions.py",
+      "category": "repository",
+      "physical": 31,
+      "nonblank_noncomment": 28
+    },
+    {
+      "path": "src/loanreview/review/dependencies.py",
+      "category": "repository",
+      "physical": 101,
+      "nonblank_noncomment": 87
+    },
+    {
+      "path": "src/loanreview/review/engine.py",
+      "category": "repository",
+      "physical": 32,
+      "nonblank_noncomment": 26
+    },
+    {
+      "path": "src/loanreview/rules/__init__.py",
+      "category": "repository",
+      "physical": 5,
+      "nonblank_noncomment": 3
+    },
+    {
+      "path": "src/loanreview/rules/approval.py",
+      "category": "repository",
+      "physical": 105,
+      "nonblank_noncomment": 97
+    },
+    {
+      "path": "src/loanreview/rules/completeness.py",
+      "category": "repository",
+      "physical": 198,
+      "nonblank_noncomment": 185
+    },
+    {
+      "path": "src/loanreview/rules/contract.py",
+      "category": "repository",
+      "physical": 269,
+      "nonblank_noncomment": 247
+    },
+    {
+      "path": "src/loanreview/rules/dates.py",
+      "category": "repository",
+      "physical": 111,
+      "nonblank_noncomment": 102
+    },
+    {
+      "path": "src/loanreview/rules/helpers.py",
+      "category": "repository",
+      "physical": 116,
+      "nonblank_noncomment": 92
+    },
+    {
+      "path": "src/loanreview/rules/payment.py",
+      "category": "repository",
+      "physical": 293,
+      "nonblank_noncomment": 275
+    },
+    {
+      "path": "src/loanreview/rules/registry.py",
+      "category": "repository",
+      "physical": 59,
+      "nonblank_noncomment": 38
+    },
+    {
+      "path": "src/loanreview/schemas/__init__.py",
+      "category": "repository",
+      "physical": 81,
+      "nonblank_noncomment": 79
+    },
+    {
+      "path": "src/loanreview/schemas/common.py",
+      "category": "repository",
+      "physical": 114,
+      "nonblank_noncomment": 80
+    },
+    {
+      "path": "src/loanreview/schemas/document.py",
+      "category": "repository",
+      "physical": 76,
+      "nonblank_noncomment": 57
+    },
+    {
+      "path": "src/loanreview/schemas/evaluation.py",
+      "category": "repository",
+      "physical": 59,
+      "nonblank_noncomment": 46
+    },
+    {
+      "path": "src/loanreview/schemas/facts.py",
+      "category": "repository",
+      "physical": 225,
+      "nonblank_noncomment": 174
+    },
+    {
+      "path": "src/loanreview/schemas/finding.py",
+      "category": "repository",
+      "physical": 98,
+      "nonblank_noncomment": 76
+    },
+    {
+      "path": "src/loanreview/schemas/policy.py",
+      "category": "repository",
+      "physical": 80,
+      "nonblank_noncomment": 61
+    },
+    {
+      "path": "src/loanreview/schemas/report.py",
+      "category": "repository",
+      "physical": 83,
+      "nonblank_noncomment": 63
+    },
+    {
+      "path": "src/loanreview/schemas/skill_experience.py",
+      "category": "repository",
+      "physical": 56,
+      "nonblank_noncomment": 43
+    },
+    {
+      "path": "src/loanreview/schemas/tool_io.py",
+      "category": "repository",
+      "physical": 166,
+      "nonblank_noncomment": 105
+    },
+    {
+      "path": "src/loanreview/security/__init__.py",
+      "category": "repository",
+      "physical": 1,
+      "nonblank_noncomment": 1
+    },
+    {
+      "path": "src/loanreview/security/redaction.py",
+      "category": "repository",
+      "physical": 57,
+      "nonblank_noncomment": 48
+    },
+    {
+      "path": "src/loanreview/semantic/__init__.py",
+      "category": "repository",
+      "physical": 41,
+      "nonblank_noncomment": 32
+    },
+    {
+      "path": "src/loanreview/semantic/judges.py",
+      "category": "repository",
+      "physical": 203,
+      "nonblank_noncomment": 188
+    },
+    {
+      "path": "src/loanreview/semantic/model.py",
+      "category": "repository",
+      "physical": 89,
+      "nonblank_noncomment": 79
+    },
+    {
+      "path": "src/loanreview/semantic/visual.py",
+      "category": "repository",
+      "physical": 68,
+      "nonblank_noncomment": 61
+    },
+    {
+      "path": "src/loanreview/store/__init__.py",
+      "category": "repository",
+      "physical": 0,
+      "nonblank_noncomment": 0
+    },
+    {
+      "path": "src/loanreview/store/agent_models.py",
+      "category": "repository",
+      "physical": 66,
+      "nonblank_noncomment": 53
+    },
+    {
+      "path": "src/loanreview/store/agent_store.py",
+      "category": "repository",
+      "physical": 293,
+      "nonblank_noncomment": 267
+    },
+    {
+      "path": "src/loanreview/store/case_repo.py",
+      "category": "repository",
+      "physical": 23,
+      "nonblank_noncomment": 17
+    },
+    {
+      "path": "src/loanreview/store/db.py",
+      "category": "repository",
+      "physical": 54,
+      "nonblank_noncomment": 44
+    },
+    {
+      "path": "src/loanreview/store/finding_repo.py",
+      "category": "repository",
+      "physical": 36,
+      "nonblank_noncomment": 31
+    },
+    {
+      "path": "src/loanreview/store/models.py",
+      "category": "repository",
+      "physical": 143,
+      "nonblank_noncomment": 112
+    },
+    {
+      "path": "src/loanreview/store/repository.py",
+      "category": "repository",
+      "physical": 742,
+      "nonblank_noncomment": 664
+    },
+    {
+      "path": "src/loanreview/store/skill_store.py",
+      "category": "repository",
+      "physical": 265,
+      "nonblank_noncomment": 234
+    },
+    {
+      "path": "src/loanreview/store/swarm_store.py",
+      "category": "repository",
+      "physical": 222,
+      "nonblank_noncomment": 197
+    },
+    {
+      "path": "src/loanreview/swarm/__init__.py",
+      "category": "repository",
+      "physical": 0,
+      "nonblank_noncomment": 0
+    },
+    {
+      "path": "src/loanreview/swarm/control.py",
+      "category": "repository",
+      "physical": 170,
+      "nonblank_noncomment": 153
+    },
+    {
+      "path": "src/loanreview/swarm/events.py",
+      "category": "repository",
+      "physical": 37,
+      "nonblank_noncomment": 33
+    },
+    {
+      "path": "src/loanreview/swarm/evolution.py",
+      "category": "repository",
+      "physical": 216,
+      "nonblank_noncomment": 176
+    },
+    {
+      "path": "src/loanreview/swarm/rails.py",
+      "category": "repository",
+      "physical": 104,
+      "nonblank_noncomment": 87
+    },
+    {
+      "path": "src/loanreview/swarm/runner.py",
+      "category": "repository",
+      "physical": 307,
+      "nonblank_noncomment": 255
+    },
+    {
+      "path": "src/loanreview/swarm/sdk.py",
+      "category": "repository",
+      "physical": 131,
+      "nonblank_noncomment": 107
+    },
+    {
+      "path": "src/loanreview/swarm/team_spec.py",
+      "category": "repository",
+      "physical": 137,
+      "nonblank_noncomment": 111
+    },
+    {
+      "path": "tests/conftest.py",
+      "category": "repository",
+      "physical": 29,
+      "nonblank_noncomment": 22
+    },
+    {
+      "path": "tests/evals/test_entry_boundaries.py",
+      "category": "repository",
+      "physical": 182,
+      "nonblank_noncomment": 158
+    },
+    {
+      "path": "tests/evals/test_export_and_runners.py",
+      "category": "repository",
+      "physical": 195,
+      "nonblank_noncomment": 171
+    },
+    {
+      "path": "tests/evals/test_final_artifacts.py",
+      "category": "repository",
+      "physical": 279,
+      "nonblank_noncomment": 234
+    },
+    {
+      "path": "tests/evals/test_final_guard.py",
+      "category": "repository",
+      "physical": 123,
+      "nonblank_noncomment": 99
+    },
+    {
+      "path": "tests/evals/test_final_run.py",
+      "category": "repository",
+      "physical": 219,
+      "nonblank_noncomment": 187
+    },
+    {
+      "path": "tests/evals/test_final_source.py",
+      "category": "repository",
+      "physical": 112,
+      "nonblank_noncomment": 93
+    },
+    {
+      "path": "tests/evals/test_process_graders.py",
+      "category": "repository",
+      "physical": 195,
+      "nonblank_noncomment": 179
+    },
+    {
+      "path": "tests/evals/test_reports.py",
+      "category": "repository",
+      "physical": 137,
+      "nonblank_noncomment": 120
+    },
+    {
+      "path": "tests/evals/test_result_graders.py",
+      "category": "repository",
+      "physical": 146,
+      "nonblank_noncomment": 131
+    },
+    {
+      "path": "tests/evals/test_scripted_v2_review.py",
+      "category": "repository",
+      "physical": 210,
+      "nonblank_noncomment": 185
+    },
+    {
+      "path": "tests/harness/test_agent_evolution.py",
+      "category": "repository",
+      "physical": 251,
+      "nonblank_noncomment": 219
+    },
+    {
+      "path": "tests/harness/test_agent_http.py",
+      "category": "repository",
+      "physical": 193,
+      "nonblank_noncomment": 170
+    },
+    {
+      "path": "tests/harness/test_confirmation.py",
+      "category": "repository",
+      "physical": 88,
+      "nonblank_noncomment": 67
+    },
+    {
+      "path": "tests/harness/test_flow_runner.py",
+      "category": "repository",
+      "physical": 390,
+      "nonblank_noncomment": 322
+    },
+    {
+      "path": "tests/harness/test_observability.py",
+      "category": "repository",
+      "physical": 97,
+      "nonblank_noncomment": 81
+    },
+    {
+      "path": "tests/harness/test_run_case.py",
+      "category": "repository",
+      "physical": 292,
+      "nonblank_noncomment": 243
+    },
+    {
+      "path": "tests/harness/test_seed.py",
+      "category": "repository",
+      "physical": 191,
+      "nonblank_noncomment": 171
+    },
+    {
+      "path": "tests/harness/test_simulated_officer.py",
+      "category": "repository",
+      "physical": 87,
+      "nonblank_noncomment": 69
+    },
+    {
+      "path": "tests/harness/test_single.py",
+      "category": "repository",
+      "physical": 112,
+      "nonblank_noncomment": 88
+    },
+    {
+      "path": "tests/harness/test_stream_probe.py",
+      "category": "repository",
+      "physical": 10,
+      "nonblank_noncomment": 7
+    },
+    {
+      "path": "tests/harness/test_team_spec.py",
+      "category": "repository",
+      "physical": 101,
+      "nonblank_noncomment": 86
+    },
+    {
+      "path": "tests/harness/test_trajectory.py",
+      "category": "repository",
+      "physical": 31,
+      "nonblank_noncomment": 26
+    },
+    {
+      "path": "tests/integration/test_agent_foundation.py",
+      "category": "repository",
+      "physical": 256,
+      "nonblank_noncomment": 228
+    },
+    {
+      "path": "tests/integration/test_agent_reexecution_safety.py",
+      "category": "repository",
+      "physical": 448,
+      "nonblank_noncomment": 398
+    },
+    {
+      "path": "tests/integration/test_agent_service.py",
+      "category": "repository",
+      "physical": 254,
+      "nonblank_noncomment": 234
+    },
+    {
+      "path": "tests/integration/test_agent_service_smoke.py",
+      "category": "repository",
+      "physical": 82,
+      "nonblank_noncomment": 69
+    },
+    {
+      "path": "tests/integration/test_audit_boundaries.py",
+      "category": "repository",
+      "physical": 229,
+      "nonblank_noncomment": 189
+    },
+    {
+      "path": "tests/integration/test_configured_api.py",
+      "category": "repository",
+      "physical": 42,
+      "nonblank_noncomment": 38
+    },
+    {
+      "path": "tests/integration/test_datagen_v2_repro.py",
+      "category": "repository",
+      "physical": 71,
+      "nonblank_noncomment": 61
+    },
+    {
+      "path": "tests/integration/test_evolution.py",
+      "category": "repository",
+      "physical": 114,
+      "nonblank_noncomment": 100
+    },
+    {
+      "path": "tests/integration/test_mcp_proc.py",
+      "category": "repository",
+      "physical": 155,
+      "nonblank_noncomment": 140
+    },
+    {
+      "path": "tests/integration/test_mcp_queries.py",
+      "category": "repository",
+      "physical": 66,
+      "nonblank_noncomment": 55
+    },
+    {
+      "path": "tests/integration/test_mcp_tools.py",
+      "category": "repository",
+      "physical": 136,
+      "nonblank_noncomment": 112
+    },
+    {
+      "path": "tests/integration/test_model_transport.py",
+      "category": "repository",
+      "physical": 134,
+      "nonblank_noncomment": 100
+    },
+    {
+      "path": "tests/integration/test_policy_workflow.py",
+      "category": "repository",
+      "physical": 107,
+      "nonblank_noncomment": 93
+    },
+    {
+      "path": "tests/integration/test_skill_experiences.py",
+      "category": "repository",
+      "physical": 131,
+      "nonblank_noncomment": 116
+    },
+    {
+      "path": "tests/integration/test_swarm_evaluation.py",
+      "category": "repository",
+      "physical": 60,
+      "nonblank_noncomment": 50
+    },
+    {
+      "path": "tests/integration/test_swarm_runner.py",
+      "category": "repository",
+      "physical": 184,
+      "nonblank_noncomment": 160
+    },
+    {
+      "path": "tests/integration/test_swarm_sdk.py",
+      "category": "repository",
+      "physical": 184,
+      "nonblank_noncomment": 159
+    },
+    {
+      "path": "tests/integration/test_swarm_staging.py",
+      "category": "repository",
+      "physical": 124,
+      "nonblank_noncomment": 108
+    },
+    {
+      "path": "tests/integration/test_tool_model_config.py",
+      "category": "repository",
+      "physical": 131,
+      "nonblank_noncomment": 115
+    },
+    {
+      "path": "tests/integration/test_workflow.py",
+      "category": "repository",
+      "physical": 141,
+      "nonblank_noncomment": 120
+    },
+    {
+      "path": "tests/runtime/test_delivery_tools.py",
+      "category": "repository",
+      "physical": 135,
+      "nonblank_noncomment": 117
+    },
+    {
+      "path": "tests/runtime/test_generation_evidence.py",
+      "category": "repository",
+      "physical": 66,
+      "nonblank_noncomment": 56
+    },
+    {
+      "path": "tests/runtime/test_package_delivery.py",
+      "category": "repository",
+      "physical": 64,
+      "nonblank_noncomment": 54
+    },
+    {
+      "path": "tests/runtime/test_vlm_ocr.py",
+      "category": "repository",
+      "physical": 128,
+      "nonblank_noncomment": 112
+    },
+    {
+      "path": "tests/swarm/test_evolution.py",
+      "category": "repository",
+      "physical": 206,
+      "nonblank_noncomment": 172
+    },
+    {
+      "path": "tests/unit/test_agent_amount_priority.py",
+      "category": "repository",
+      "physical": 37,
+      "nonblank_noncomment": 31
+    },
+    {
+      "path": "tests/unit/test_agent_doc_segments.py",
+      "category": "repository",
+      "physical": 96,
+      "nonblank_noncomment": 88
+    },
+    {
+      "path": "tests/unit/test_agent_docs_fields.py",
+      "category": "repository",
+      "physical": 417,
+      "nonblank_noncomment": 377
+    },
+    {
+      "path": "tests/unit/test_agent_semantic_usage.py",
+      "category": "repository",
+      "physical": 154,
+      "nonblank_noncomment": 135
+    },
+    {
+      "path": "tests/unit/test_agent_vlm_binding.py",
+      "category": "repository",
+      "physical": 135,
+      "nonblank_noncomment": 114
+    },
+    {
+      "path": "tests/unit/test_case_transitions.py",
+      "category": "repository",
+      "physical": 14,
+      "nonblank_noncomment": 11
+    },
+    {
+      "path": "tests/unit/test_datagen_v2.py",
+      "category": "repository",
+      "physical": 83,
+      "nonblank_noncomment": 70
+    },
+    {
+      "path": "tests/unit/test_document_pipeline.py",
+      "category": "repository",
+      "physical": 146,
+      "nonblank_noncomment": 115
+    },
+    {
+      "path": "tests/unit/test_eval_metrics.py",
+      "category": "repository",
+      "physical": 35,
+      "nonblank_noncomment": 31
+    },
+    {
+      "path": "tests/unit/test_llm_extraction.py",
+      "category": "repository",
+      "physical": 202,
+      "nonblank_noncomment": 168
+    },
+    {
+      "path": "tests/unit/test_loan_flow.py",
+      "category": "repository",
+      "physical": 67,
+      "nonblank_noncomment": 55
+    },
+    {
+      "path": "tests/unit/test_material_limits.py",
+      "category": "repository",
+      "physical": 207,
+      "nonblank_noncomment": 166
+    },
+    {
+      "path": "tests/unit/test_mcp_check.py",
+      "category": "repository",
+      "physical": 27,
+      "nonblank_noncomment": 21
+    },
+    {
+      "path": "tests/unit/test_ocr_visual.py",
+      "category": "repository",
+      "physical": 309,
+      "nonblank_noncomment": 268
+    },
+    {
+      "path": "tests/unit/test_policy_dsl.py",
+      "category": "repository",
+      "physical": 267,
+      "nonblank_noncomment": 226
+    },
+    {
+      "path": "tests/unit/test_role_assets.py",
+      "category": "repository",
+      "physical": 121,
+      "nonblank_noncomment": 99
+    },
+    {
+      "path": "tests/unit/test_rule_c_use_004.py",
+      "category": "repository",
+      "physical": 69,
+      "nonblank_noncomment": 53
+    },
+    {
+      "path": "tests/unit/test_rule_safety.py",
+      "category": "repository",
+      "physical": 253,
+      "nonblank_noncomment": 210
+    },
+    {
+      "path": "tests/unit/test_schemas_invariants.py",
+      "category": "repository",
+      "physical": 71,
+      "nonblank_noncomment": 57
+    },
+    {
+      "path": "tests/unit/test_semantic_local.py",
+      "category": "repository",
+      "physical": 66,
+      "nonblank_noncomment": 58
+    },
+    {
+      "path": "tests/unit/test_skill_install.py",
+      "category": "repository",
+      "physical": 88,
+      "nonblank_noncomment": 78
+    },
+    {
+      "path": "tests/unit/test_skill_install_paths.py",
+      "category": "repository",
+      "physical": 42,
+      "nonblank_noncomment": 34
+    },
+    {
+      "path": "tests/unit/test_source_launcher.py",
+      "category": "repository",
+      "physical": 93,
+      "nonblank_noncomment": 74
+    },
+    {
+      "path": "tests/unit/test_structured_usage.py",
+      "category": "repository",
+      "physical": 58,
+      "nonblank_noncomment": 43
+    },
+    {
+      "path": "tests/unit/test_submission_run.py",
+      "category": "repository",
+      "physical": 49,
+      "nonblank_noncomment": 42
+    },
+    {
+      "path": "tests/unit/test_swarm_control.py",
+      "category": "repository",
+      "physical": 101,
+      "nonblank_noncomment": 85
+    },
+    {
+      "path": "tests/unit/test_visual_eval.py",
+      "category": "repository",
+      "physical": 84,
+      "nonblank_noncomment": 76
+    },
+    {
+      "path": "web/src/App.tsx",
+      "category": "repository",
+      "physical": 933,
+      "nonblank_noncomment": 932
+    },
+    {
+      "path": "web/src/CasePage.tsx",
+      "category": "repository",
+      "physical": 903,
+      "nonblank_noncomment": 900
+    },
+    {
+      "path": "web/src/ExperiencesPanel.tsx",
+      "category": "repository",
+      "physical": 658,
+      "nonblank_noncomment": 653
+    },
+    {
+      "path": "web/src/PoliciesPage.tsx",
+      "category": "repository",
+      "physical": 563,
+      "nonblank_noncomment": 563
+    },
+    {
+      "path": "web/src/SkillsPage.tsx",
+      "category": "repository",
+      "physical": 205,
+      "nonblank_noncomment": 204
+    },
+    {
+      "path": "web/src/api.ts",
+      "category": "repository",
+      "physical": 145,
+      "nonblank_noncomment": 143
+    },
+    {
+      "path": "web/src/components/Capabilities.tsx",
+      "category": "repository",
+      "physical": 70,
+      "nonblank_noncomment": 69
+    },
+    {
+      "path": "web/src/components/PdfPreview.tsx",
+      "category": "repository",
+      "physical": 288,
+      "nonblank_noncomment": 288
+    },
+    {
+      "path": "web/src/components/common.tsx",
+      "category": "repository",
+      "physical": 93,
+      "nonblank_noncomment": 93
+    },
+    {
+      "path": "web/src/generated.ts",
+      "category": "generated",
+      "physical": 2207,
+      "nonblank_noncomment": 1654
+    },
+    {
+      "path": "web/src/main.tsx",
+      "category": "repository",
+      "physical": 20,
+      "nonblank_noncomment": 20
+    },
+    {
+      "path": "web/src/store.ts",
+      "category": "repository",
+      "physical": 30,
+      "nonblank_noncomment": 30
+    },
+    {
+      "path": "web/src/styles.css",
+      "category": "repository",
+      "physical": 2904,
+      "nonblank_noncomment": 2895
+    },
+    {
+      "path": "web/src/vite-env.d.ts",
+      "category": "repository",
+      "physical": 1,
+      "nonblank_noncomment": 0
+    }
+  ],
+  "declared_third_party_ratio": 0.0,
+  "authorship_verified": false,
+  "competition_ratio_certified": false,
+  "limitations": [
+    "分类来自本地目录清单，不是作者身份、原创性或比赛有效代码认证。",
+    "依赖通过锁文件和包管理器引入，不把虚拟环境或node_modules计作项目源码。",
+    "没有登记的第三方源码不等于已审计确认零第三方代码。"
+  ]
+}

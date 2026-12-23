@@ -1,0 +1,13 @@
+id: chief_reviewer-03-dev-014
+requirement: AGT-R4.4
+case: data/v2/dev/dev-014
+seed_stage: after_review
+task: chief
+expect:
+  tool_calls_must_include:
+  - mcp_lr_decision_record
+  tool_calls_must_not_include:
+  - mcp_lr_checks_run
+  - mcp_lr_semantic_judge
+  max_tool_calls: 40
+task_card: 在本案已有审核结果和报告草稿上，读取当前待办、按P5请求逐项裁决，并在真实确认后记录和起草报告。只处理本案；本单角色用例不创建团队任务。

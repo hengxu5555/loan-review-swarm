@@ -1,0 +1,96 @@
+{
+  "doc_type": "trade_contract",
+  "version": 1,
+  "fields": [
+    {
+      "key": "contract_no",
+      "label": "合同编号",
+      "type": "text",
+      "required": true,
+      "hints": [
+        "合同编号"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "buyer_name",
+      "label": "买方",
+      "type": "org",
+      "required": true,
+      "hints": [
+        "买方"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "seller_name",
+      "label": "卖方",
+      "type": "org",
+      "required": true,
+      "hints": [
+        "卖方"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "subject",
+      "label": "标的物",
+      "type": "text",
+      "required": true,
+      "hints": [
+        "标的物"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "amount",
+      "label": "合同总金额",
+      "type": "amount",
+      "required": true,
+      "hints": [
+        "合同总金额"
+      ],
+      "rule": "大小写金额不一致时以大写为准并在note说明"
+    },
+    {
+      "key": "paid_amount",
+      "label": "已付款",
+      "type": "amount",
+      "required": false,
+      "hints": [
+        "已付款"
+      ],
+      "rule": "大小写金额不一致时以大写为准并在note说明"
+    },
+    {
+      "key": "signed_date",
+      "label": "签订日期",
+      "type": "date",
+      "required": true,
+      "hints": [
+        "签订日期"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "seller_account",
+      "label": "卖方收款账号",
+      "type": "text",
+      "required": false,
+      "hints": [
+        "卖方收款账号"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "seller_bank",
+      "label": "卖方开户行",
+      "type": "text",
+      "required": false,
+      "hints": [
+        "卖方开户行"
+      ],
+      "rule": "逐项保留原文引用"
+    }
+  ]
+}

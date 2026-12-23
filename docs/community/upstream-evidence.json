@@ -1,0 +1,77 @@
+{
+  "revision": "585bc7bc02f9cae1fe8b3819106ec8ed2b76b106",
+  "checked_at": "2026-12-07",
+  "github_revision": "585bc7bc02f9cae1fe8b3819106ec8ed2b76b106",
+  "atomgit_revision": "585bc7bc02f9cae1fe8b3819106ec8ed2b76b106",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "b22217e26549fa82ebf2d370793466d5236c09d4a27ea19298f6138c2f986995",
+      "url": "https://raw.githubusercontent.com/openJiuwen-ai/agent-core/585bc7bc02f9cae1fe8b3819106ec8ed2b76b106/AGENTS.md"
+    },
+    {
+      "path": "README.md",
+      "sha256": "e6a0f591c3bf06a0f876969c69016949c59bec0a8d078f240a7a8d47f00402f5",
+      "url": "https://raw.githubusercontent.com/openJiuwen-ai/agent-core/585bc7bc02f9cae1fe8b3819106ec8ed2b76b106/README.md"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "4fd982d8d918c698733d35f15656a11c04f969497bd52fcaa5b31ec5cbd6de2c",
+      "url": "https://raw.githubusercontent.com/openJiuwen-ai/agent-core/585bc7bc02f9cae1fe8b3819106ec8ed2b76b106/pyproject.toml"
+    },
+    {
+      "path": "openjiuwen/harness/tools/skills/skill_tool.py",
+      "sha256": "41f03cd2983c485153f5710eb3aec09f29f1a195ee667114d28f54886ad4688b",
+      "url": "https://raw.githubusercontent.com/openJiuwen-ai/agent-core/585bc7bc02f9cae1fe8b3819106ec8ed2b76b106/openjiuwen/harness/tools/skills/skill_tool.py"
+    },
+    {
+      "path": "openjiuwen/harness/rails/skills/skill_use_rail.py",
+      "sha256": "6516dc5658eb359f07e7c97f167526f2319100d35f5c156fc960c8ead717bd3f",
+      "url": "https://raw.githubusercontent.com/openJiuwen-ai/agent-core/585bc7bc02f9cae1fe8b3819106ec8ed2b76b106/openjiuwen/harness/rails/skills/skill_use_rail.py"
+    },
+    {
+      "path": "openjiuwen/extensions/observability/otlp_codec.py",
+      "sha256": "f71d20209ac15eb1a37ba52cc677c4340844c976da7674c3a3f40564d01fdf36",
+      "url": "https://raw.githubusercontent.com/openJiuwen-ai/agent-core/585bc7bc02f9cae1fe8b3819106ec8ed2b76b106/openjiuwen/extensions/observability/otlp_codec.py"
+    },
+    {
+      "path": "openjiuwen/agent_evolving/trajectory/processor.py",
+      "sha256": "58c5d5d38bb78c5f6aa6c4f1c759a613cc041ca3822766d8efe79a5f7ddc542c",
+      "url": "https://raw.githubusercontent.com/openJiuwen-ai/agent-core/585bc7bc02f9cae1fe8b3819106ec8ed2b76b106/openjiuwen/agent_evolving/trajectory/processor.py"
+    },
+    {
+      "path": "openjiuwen/harness/rails/__init__.py",
+      "sha256": "7a0aeae8f1a84efd2e0e42403075de40986ba507a67a3daf65bb2df08da58234",
+      "url": "https://raw.githubusercontent.com/openJiuwen-ai/agent-core/585bc7bc02f9cae1fe8b3819106ec8ed2b76b106/openjiuwen/harness/rails/__init__.py"
+    }
+  ],
+  "archive_sha256": "1c3b9efdc1ae6b646e24d1245c8ec906c8775ac21a67e70b28b9aafad2cf5913",
+  "published": false,
+  "model_calls": 0,
+  "validation": {
+    "sdk_distribution": "0.1.22",
+    "develop_source_revision": "585bc7bc02f9cae1fe8b3819106ec8ed2b76b106",
+    "skill_original_pypi": "discovered_then_failed_None.fs",
+    "skill_original_develop": "discovered_then_failed_None.fs",
+    "no_exporter_original_pypi": "ModuleNotFoundError: opentelemetry.exporter",
+    "no_exporter_original_develop": "ModuleNotFoundError: opentelemetry.exporter",
+    "no_exporter_candidate_pypi": "team_import_passes_encoding_requires_observability_extra",
+    "no_exporter_candidate_develop": "team_import_passes_encoding_requires_observability_extra",
+    "develop_candidate_tests": 8,
+    "pypi_role_example_tests": 1,
+    "develop_combined_tests": 9,
+    "full_upstream_suite_run": false,
+    "model_calls": 0,
+    "diffs_reproduced_from_archive": true
+  },
+  "patches": [
+    {
+      "path": "docs/community/patches/0001-readonly-skill-snapshot.patch",
+      "sha256": "1458fa3801560b73b04ce0d7f762986a0100f0176e206280c6f66612bea0adda"
+    },
+    {
+      "path": "docs/community/patches/0002-lazy-otlp-codec-import.patch",
+      "sha256": "062686b66c68c65e3b96feadaad86d598c0e184f22d77596a2ca690629b7b919"
+    }
+  ]
+}

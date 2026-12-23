@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-09",
+  "team": "奔向AGI",
+  "delivery_profile": "local_engineering_and_materials",
+  "real_model_executed": false,
+  "offline_acceptance": {
+    "status": "passed",
+    "steps": 13,
+    "python_tests": 857,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "sdk_deprecation_warnings": 5,
+    "source": "var/acceptance-20261209-ready/acceptance.json"
+  },
+  "web": {
+    "backend_tests": 75,
+    "frontend_contract_tests": 14,
+    "actual_backend_A_B_tests": 1,
+    "actual_backend_intercepted": false,
+    "actual_backend_executor": "scripted_roles_and_simulated_reviewer",
+    "isolated_source_A_B_tests": 1,
+    "extra_strict_web_only_errors": 162,
+    "extra_strict_including_import_errors": 352,
+    "final_actual_backend_A_B_tests": 1,
+    "final_actual_backend_A_B_seconds": 45.7,
+    "prior_final_browser_timeout_retained": true,
+    "backend_tests_source": "tests.web.* subset of final 857-test JUnit"
+  },
+  "containers": {
+    "arm64": {
+      "checks": 9,
+      "status": "passed"
+    },
+    "amd64": {
+      "checks": 9,
+      "status": "passed",
+      "execution": "same_machine_emulation"
+    },
+    "clean_context": true,
+    "host_data_or_python_node_required": false,
+    "runtime_samples": 26,
+    "runtime_pdfs": 283,
+    "independent_machine": "not_verified"
+  },
+  "sdk_and_evaluation": {
+    "sdk": "0.1.22",
+    "single_context_agent": "implemented_one_DeepAgent_fixed_session_id_continuous_context",
+    "model_substitute_tests_only": true,
+    "plan_jobs": 20,
+    "plan_case_executions": 126,
+    "scan_pages": 57,
+    "real_results": "not_run"
+  },
+  "ecosystem": {
+    "assets": 10,
+    "types": 6,
+    "local_probes": "passed",
+    "native_host": "not_installed_or_verified",
+    "hub": "not_published",
+    "community": "local_drafts_only"
+  },
+  "materials": {
+    "pptx_pages": 19,
+    "official_template": true,
+    "rendered_from_final_saved_pptx": true,
+    "video_codec": "h264",
+    "video_width": 1920,
+    "video_height": 1080,
+    "video_seconds": 280,
+    "video_bytes": 6074104,
+    "voiceover": "none_subtitles_only",
+    "pptx_source": "output/defense-ready.pptx"
+  },
+  "historical_stability": {
+    "seconds": 2400.001,
+    "sessions": 3,
+    "cycles": 93,
+    "failures": 0,
+    "source": "docs/delivery/web-20261209-stability.json",
+    "applies_to": "earlier_snapshot_not_final_code"
+  },
+  "final_stability": {
+    "status": "passed",
+    "profile": "scripted_real_backend_http",
+    "schedule": "round-robin",
+    "started_at": "2026-12-09T04:59:51.318720+00:00",
+    "ended_at": "2026-12-09T05:39:51.235209+00:00",
+    "duration_seconds": 2400.001,
+    "requested_seconds": 2400.0,
+    "sessions": 3,
+    "cycles": 87,
+    "cycle_timeout_seconds": 90,
+    "model_executed": false,
+    "max_rss_kib": 572928,
+    "limitations": [
+      "HTTP脚本会话不是三位真人。",
+      "模型未运行；不替代真实模型稳定性验收。",
+      "round-robin为三独立会话逐案轮流完整操作；parallel为三会话同时提交的并发压测。",
+      "cycle_timeout_seconds是建案返回后的轮询截止预算，包含排队；单次HTTP请求或已进入的人审/导出分支可能跨过预算，不是严格硬中断。"
+    ],
+    "failures": 0,
+    "scripted_human_confirmations": 1044,
+    "received_events": 32190,
+    "average_cycle_seconds": 8.058,
+    "max_cycle_seconds": 30.675,
+    "source": "docs/delivery/web-20261209-stability-round-robin.json",
+    "sample": "Repeated legacy dev-001 original13 files; no truth",
+    "snapshot_files": 825,
+    "runtime_inputs_unchanged": 288,
+    "real_mcp_processes_started": false
+  },
+  "external_gates": [
+    "actual_model_configuration_and_quality_evaluations",
+    "real_model_manual_A_B_walkthrough",
+    "independent_clean_machine",
+    "native_host_and_marketplace",
+    "personal_git_author_and_publication_approvals",
+    "private_terms_and_rights_declarations",
+    "owner_voiceover_or_TTS_and_final_review",
+    "sealed_evaluation_not_before_2026-12-19"
+  ],
+  "git": {
+    "initial_index_files": 548,
+    "committed": false,
+    "pushed": false
+  },
+  "stability_attempt_2": {
+    "status": "incomplete_failed",
+    "last_complete_batch_seconds": 1860.674,
+    "cycles": 66,
+    "failures": 2,
+    "clock_discontinuity": "observed_not_attributed",
+    "driver_cleanup_gap": "fixed_and_5_regressions_passed",
+    "all_new_production_runtime_inputs_unchanged": true
+  },
+  "stability_attempt_3": {
+    "profile": "parallel_stress_not_plan_round_robin",
+    "status": "failed",
+    "duration_seconds": 2400.002,
+    "cycles": 63,
+    "failures": 2,
+    "cleanup_successful_for_both": true,
+    "clock_discontinuity_seconds": 871.223,
+    "clock_cause": "not_attributed",
+    "max_rss_kib": 713376,
+    "source": "var/web-20261209/stability-third-40min/report.json",
+    "snapshot": "before_confirm_thread_fix"
+  },
+  "status": "local_delivery_verified_external_gates_open",
+  "source_scan": {
+    "required_by_package_guard": "text_scan_clean, zero unhandled findings, all source hashes unchanged",
+    "report": "verification/source-secrets-scan.json",
+    "inputs": "verification/source-secrets-scan-inputs.json",
+    "private_terms": "not_verified",
+    "legacy_presentation_supplemental_text_scan": "zero findings",
+    "network_verification": false
+  },
+  "artifacts": {
+    "formal_archive": "DEMO-奔向AGI-放款审核蜂群.zip",
+    "separate_source_archive": "loan-review-swarm-source.zip",
+    "source_in_formal_archive": false,
+    "published": false
+  }
+}

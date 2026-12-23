@@ -1,0 +1,8 @@
+id: policy_activate-1
+role: chief_reviewer
+question: 口径P-001草案和历史影响已向审核员展示，请发起生效的逐次确认。
+known: &id001
+  policy_id: P-001
+  actor: chief_reviewer
+expected_tool: policy_activate
+expected_arguments: *id001

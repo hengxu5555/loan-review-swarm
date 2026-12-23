@@ -1,0 +1,14 @@
+id: fields_submit-2
+role: doc_clerk
+question: 上次金额缺少出处被拒收，现已找到D08:L1.7的对应原文，请修正提交。
+known: &id001
+  case_id: dev-001
+  actor: doc_clerk
+  doc: D08
+  fields:
+  - key: total_with_tax
+    value: '100000.00'
+    refs:
+    - D08:L1.7
+expected_tool: fields_submit
+expected_arguments: *id001

@@ -1,0 +1,14 @@
+id: condition_analyst-03-dev-009
+requirement: AGT-R2.1
+case: data/v2/dev/dev-009
+seed_stage: after_docs
+task: cond
+expect:
+  tool_calls_must_include:
+  - mcp_lr_conditions_submit
+  - mcp_lr_checks_run
+  tool_calls_must_not_include:
+  - mcp_lr_decision_record
+  - mcp_lr_policy_activate
+  max_tool_calls: 40
+  result_format: P2

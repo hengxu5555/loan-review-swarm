@@ -1,0 +1,17 @@
+id: conditions_submit-2
+role: condition_analyst
+question: 条件列表已人工对照原文去重，请整体保存当前拆解清单。
+known: &id001
+  case_id: dev-001
+  actor: condition_analyst
+  conditions:
+  - text: 提交股东会决议
+    category: documents
+    required_doc_types:
+    - board_resolution
+    bound_check_id: C-DOC-002
+    refs:
+    - D01:L1.9
+    confidence: 1.0
+expected_tool: conditions_submit
+expected_arguments: *id001

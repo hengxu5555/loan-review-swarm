@@ -1,0 +1,38 @@
+{
+  "doc_type": "board_resolution",
+  "version": 1,
+  "fields": [
+    {
+      "key": "resolution_date",
+      "type": "date",
+      "required": true,
+      "hints": [
+        "决议日期"
+      ]
+    },
+    {
+      "key": "matters",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "决议事项"
+      ]
+    },
+    {
+      "key": "approves_borrowing",
+      "type": "bool",
+      "required": true,
+      "hints": [
+        "同意借款"
+      ]
+    },
+    {
+      "key": "approves_guarantee",
+      "type": "bool",
+      "required": true,
+      "hints": [
+        "同意担保"
+      ]
+    }
+  ]
+}

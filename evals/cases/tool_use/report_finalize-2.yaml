@@ -1,0 +1,8 @@
+id: report_finalize-2
+role: chief_reviewer
+question: 本案无待办且意见书已确认，现在执行登记发票并锁定案件的最终操作。
+known: &id001
+  case_id: dev-001
+  actor: chief_reviewer
+expected_tool: report_finalize
+expected_arguments: *id001

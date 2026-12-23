@@ -1,0 +1,130 @@
+{
+  "cases": 26,
+  "files": 283,
+  "pages": 307,
+  "scanned_pages": 57,
+  "digital_log_entries_checked": 2487,
+  "scan_fraction": 0.18566775244299674,
+  "layouts": {
+    "board_resolution": [
+      "a",
+      "b"
+    ],
+    "credit_approval": [
+      "a",
+      "b"
+    ],
+    "drawdown_application": [
+      "a",
+      "b"
+    ],
+    "entrusted_payment_application": [
+      "a",
+      "b"
+    ],
+    "guarantee_contract": [
+      "a",
+      "b"
+    ],
+    "invoice": [
+      "a",
+      "b"
+    ],
+    "loan_contract": [
+      "a",
+      "b"
+    ],
+    "mortgage_contract": [
+      "a",
+      "b"
+    ],
+    "payee_account": [
+      "a",
+      "b"
+    ],
+    "payee_license": [
+      "a",
+      "b"
+    ],
+    "trade_contract": [
+      "a",
+      "b"
+    ]
+  },
+  "covered_checks": [
+    "C-APR-001",
+    "C-APR-002",
+    "C-APR-003",
+    "C-CON-001",
+    "C-CON-002",
+    "C-CON-003",
+    "C-CON-004",
+    "C-CON-005",
+    "C-DATE-001",
+    "C-DATE-002",
+    "C-DOC-001",
+    "C-DOC-002",
+    "C-DOC-003",
+    "C-USE-001",
+    "C-USE-002",
+    "C-USE-003",
+    "C-USE-004",
+    "C-USE-005",
+    "C-USE-006",
+    "C-USE-007"
+  ],
+  "covered_defects": [
+    "approval_expired",
+    "borrower_name_variant",
+    "condition_unmet",
+    "contract_amount_mismatch",
+    "contract_clause_tampered",
+    "date_order_broken",
+    "doc_missing:invoice",
+    "extra_doc_missing",
+    "guarantee_principal_mismatch",
+    "invoice_amount_short",
+    "invoice_date_before_contract",
+    "invoice_item_mismatch",
+    "invoice_reused",
+    "license_expired",
+    "over_limit",
+    "payee_mismatch",
+    "purpose_drift",
+    "rate_out_of_range",
+    "scope_mismatch",
+    "seal_missing",
+    "self_payment_over_threshold",
+    "term_too_long"
+  ],
+  "covered_traps": [
+    "amount_case_conflict",
+    "faint_seal",
+    "long_contract",
+    "misfiled_doc",
+    "near_synonym_item",
+    "scan_typo"
+  ],
+  "all_six_traps": true,
+  "model_calls": 0,
+  "human_annotations": 0,
+  "reproducibility": {
+    "case_count": 26,
+    "artifact_count": 439,
+    "all_sha256_equal": true,
+    "split_selection": [
+      "dev",
+      "evolution"
+    ]
+  },
+  "verification_kind": "structural_generation_not_model_evaluation",
+  "visual_review": {
+    "samples": [
+      "dev-001/docs/01.pdf",
+      "dev-002/docs/03.pdf",
+      "dev-002/docs/04.pdf"
+    ],
+    "review_method": "PDFium rendering and direct image inspection",
+    "findings": "Chinese text, watermark and faint seal visible; no clipping or overlap"
+  }
+}

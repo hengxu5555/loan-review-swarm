@@ -1,0 +1,10 @@
+id: finding_escalate-1
+role: contract_reviewer
+question: Fabc12345条款差异是否实质无法确定，请交真实审核员回答具体问题。
+known: &id001
+  case_id: dev-001
+  actor: contract_reviewer
+  finding_id: Fabc12345
+  question: 该条款差异是否影响本次放款？
+expected_tool: finding_escalate
+expected_arguments: *id001

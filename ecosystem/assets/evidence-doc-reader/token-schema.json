@@ -1,0 +1,29 @@
+{
+  "title": "本地只读文档目录，无云凭据",
+  "fields": [
+    {
+      "key": "READER_PYTHON",
+      "label": "已安装requirements的Python",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "READER_PACKAGE",
+      "label": "连接器目录绝对路径",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "READER_DOCUMENTS",
+      "label": "授权材料目录绝对路径",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "READER_CACHE",
+      "label": "本地临时页图目录绝对路径",
+      "type": "text",
+      "required": true
+    }
+  ]
+}

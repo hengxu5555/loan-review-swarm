@@ -1,0 +1,9 @@
+{
+  "schema": "local-ecosystem-validation-v1",
+  "sdk": "0.1.22",
+  "status": "local_review_candidate",
+  "hub_published": false,
+  "hub_cli_validated": false,
+  "native_host_validated": false,
+  "real_model_validated": false
+}

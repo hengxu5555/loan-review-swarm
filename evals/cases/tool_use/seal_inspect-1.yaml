@@ -1,0 +1,9 @@
+id: seal_inspect-1
+role: contract_reviewer
+question: 合同字段已录入，下一步检查签署页三个签章区是否可见。
+known: &id001
+  case_id: dev-001
+  actor: contract_reviewer
+  doc: D03
+expected_tool: seal_inspect
+expected_arguments: *id001

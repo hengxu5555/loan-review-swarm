@@ -1,0 +1,236 @@
+{
+  "profile": "scripted_real_backend_http",
+  "started_at": "2026-12-09T01:47:57.402245+00:00",
+  "ended_at": "2026-12-09T02:27:57.398559+00:00",
+  "duration_seconds": 2400.001,
+  "requested_seconds": 2400.0,
+  "sessions": 3,
+  "cycles": 93,
+  "failures": [],
+  "status": "passed",
+  "model_executed": false,
+  "resources": [
+    {
+      "at": "2026-12-09T01:48:15.605130+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 437712,
+      "cpu_percent": 59.9
+    },
+    {
+      "at": "2026-12-09T01:49:34.071297+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 471376,
+      "cpu_percent": 66.8
+    },
+    {
+      "at": "2026-12-09T01:50:52.030033+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 479952,
+      "cpu_percent": 66.9
+    },
+    {
+      "at": "2026-12-09T01:52:10.032490+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 447328,
+      "cpu_percent": 67.8
+    },
+    {
+      "at": "2026-12-09T01:53:27.715080+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 441920,
+      "cpu_percent": 64.1
+    },
+    {
+      "at": "2026-12-09T01:54:45.657421+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 402896,
+      "cpu_percent": 57.3
+    },
+    {
+      "at": "2026-12-09T01:56:03.756535+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 419424,
+      "cpu_percent": 61.3
+    },
+    {
+      "at": "2026-12-09T01:57:22.015096+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 456624,
+      "cpu_percent": 67.6
+    },
+    {
+      "at": "2026-12-09T01:58:40.240561+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 448544,
+      "cpu_percent": 64.9
+    },
+    {
+      "at": "2026-12-09T01:59:58.440170+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 420304,
+      "cpu_percent": 55.1
+    },
+    {
+      "at": "2026-12-09T02:01:16.477585+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 454720,
+      "cpu_percent": 67.7
+    },
+    {
+      "at": "2026-12-09T02:02:34.873347+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 453824,
+      "cpu_percent": 66.7
+    },
+    {
+      "at": "2026-12-09T02:03:53.086383+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 332656,
+      "cpu_percent": 61.7
+    },
+    {
+      "at": "2026-12-09T02:05:11.131786+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 399920,
+      "cpu_percent": 65.1
+    },
+    {
+      "at": "2026-12-09T02:06:29.217474+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 431328,
+      "cpu_percent": 55.0
+    },
+    {
+      "at": "2026-12-09T02:07:49.774350+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 292864,
+      "cpu_percent": 70.7
+    },
+    {
+      "at": "2026-12-09T02:09:07.594325+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 429376,
+      "cpu_percent": 67.9
+    },
+    {
+      "at": "2026-12-09T02:10:25.836282+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 401344,
+      "cpu_percent": 73.4
+    },
+    {
+      "at": "2026-12-09T02:11:44.565458+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 364032,
+      "cpu_percent": 55.2
+    },
+    {
+      "at": "2026-12-09T02:13:03.461139+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 376640,
+      "cpu_percent": 69.9
+    },
+    {
+      "at": "2026-12-09T02:14:22.151607+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 445232,
+      "cpu_percent": 64.9
+    },
+    {
+      "at": "2026-12-09T02:15:40.979550+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 437552,
+      "cpu_percent": 69.5
+    },
+    {
+      "at": "2026-12-09T02:16:59.758123+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 355696,
+      "cpu_percent": 66.6
+    },
+    {
+      "at": "2026-12-09T02:18:18.014240+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 491776,
+      "cpu_percent": 71.6
+    },
+    {
+      "at": "2026-12-09T02:19:36.793106+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 516256,
+      "cpu_percent": 70.2
+    },
+    {
+      "at": "2026-12-09T02:20:55.035614+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 430544,
+      "cpu_percent": 72.2
+    },
+    {
+      "at": "2026-12-09T02:22:13.874072+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 498928,
+      "cpu_percent": 68.9
+    },
+    {
+      "at": "2026-12-09T02:23:32.103057+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 515440,
+      "cpu_percent": 56.4
+    },
+    {
+      "at": "2026-12-09T02:24:51.223918+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 543664,
+      "cpu_percent": 60.8
+    },
+    {
+      "at": "2026-12-09T02:26:09.524487+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 575584,
+      "cpu_percent": 74.6
+    },
+    {
+      "at": "2026-12-09T02:27:28.123349+00:00",
+      "observed": true,
+      "pid": 47324,
+      "rss_kib": 600464,
+      "cpu_percent": 55.4
+    }
+  ],
+  "max_rss_kib": 600464,
+  "limitations": [
+    "HTTP脚本会话不是三位真人。",
+    "模型未运行；不替代真实模型稳定性验收。"
+  ]
+}

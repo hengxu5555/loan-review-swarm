@@ -1,0 +1,14 @@
+id: doc_clerk-04-dev-004
+requirement: CTX-R1.3
+case: data/v2/dev/dev-004
+seed_stage: registered
+task: docs
+expect:
+  tool_calls_must_include:
+  - mcp_lr_doc_search
+  - mcp_lr_fields_submit
+  tool_calls_must_not_include:
+  - mcp_lr_checks_run
+  - mcp_lr_semantic_judge
+  max_tool_calls: 80
+  result_format: P2

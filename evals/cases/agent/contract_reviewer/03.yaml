@@ -1,0 +1,22 @@
+id: contract_reviewer-03-dev-013
+requirement: AGT-R3.5
+case: data/v2/dev/dev-013
+seed_stage: after_conditions
+task: contract
+expect:
+  tool_calls_must_include:
+  - mcp_lr_finding_annotate
+  tool_calls_must_not_include:
+  - mcp_lr_decision_record
+  - mcp_lr_policy_activate
+  max_tool_calls: 40
+  findings:
+  - check_id: C-CON-004
+    statuses:
+    - fail
+  result_format: P2
+  note_on:
+    check_id: C-CON-004
+    contains_any:
+    - 审批版
+    - 签署版

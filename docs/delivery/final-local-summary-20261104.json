@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-04",
+  "profile": "temporary_synthetic_fixtures_only",
+  "tests": 77,
+  "failed": 0,
+  "source_junit": "var/acceptance-20261104-final/pytest.xml",
+  "source_sha256": "e912633e7078f09e770f37e84643d0a6f8673345a2577fbda10602e45dd35763",
+  "cli_checks": [
+    {
+      "arguments": [],
+      "exit_code": 2,
+      "result": {
+        "status": "not_run",
+        "guard_implemented": true,
+        "final_runner_connected": true,
+        "marker_created": false,
+        "sealed_data_accessed": false,
+        "reason": "必须显式指定--execute才会尝试一次性最终评测"
+      }
+    },
+    {
+      "arguments": [
+        "--execute"
+      ],
+      "exit_code": 2,
+      "result": {
+        "status": "before_freeze",
+        "guard_implemented": true,
+        "final_runner_connected": true,
+        "marker_created": false,
+        "sealed_data_accessed": false,
+        "reason": "冻结日期尚未到达；未读取材料或消耗评测次数"
+      }
+    }
+  ],
+  "external_model_calls": 0,
+  "real_sealed_corpus_accessed": false,
+  "limitations": [
+    "夹具中的模型事件不是真实模型运行；最终评测尚未执行"
+  ]
+}

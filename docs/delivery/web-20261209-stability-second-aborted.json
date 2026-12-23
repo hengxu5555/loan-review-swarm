@@ -1,0 +1,51 @@
+{
+  "status": "incomplete_failed",
+  "requested_seconds": 2400,
+  "observed_to_last_batch_seconds": 1860.6742420000955,
+  "stopped_at": "2026-12-09T03:35:19.732084+00:00",
+  "cycles_recorded": 66,
+  "failures": [
+    {
+      "at": "2026-12-09T03:30:16.776864+00:00",
+      "session": 3,
+      "iteration": 20,
+      "error_type": "TimeoutError",
+      "message": "run did not reach a reviewable state"
+    },
+    {
+      "at": "2026-12-09T03:34:18.456296+00:00",
+      "session": 3,
+      "iteration": 22,
+      "error_type": "TimeoutError",
+      "message": "run did not reach a reviewable state"
+    }
+  ],
+  "last_resource_sample": {
+    "at": "2026-12-09T03:34:18.456463+00:00",
+    "observed": true,
+    "pid": 63943,
+    "rss_kib": 646752,
+    "cpu_percent": 25.4
+  },
+  "resources_history": "not_available_in_persisted_interim_output",
+  "remaining_runs_after_graceful_shutdown": [
+    {
+      "id": "b25a08a63dc2466cae539dc93c9b2b67",
+      "status": "awaiting_human",
+      "finished_at": "2026-12-09T03:34:18.082049+00:00"
+    },
+    {
+      "id": "90a960ae48584ceda8abf6ff749834b4",
+      "status": "cancelled",
+      "finished_at": "2026-12-09T03:34:36.925158+00:00"
+    }
+  ],
+  "owned_service_stopped": true,
+  "model_executed": false,
+  "reason": "Cycle exceeded unchanged 90-second limit; controlled shutdown cancels its waiting task before isolated retest",
+  "clock_observation": "../stability-final-clock-observation.json",
+  "raw_files_unchanged": [
+    "requests.jsonl",
+    "progress.json"
+  ]
+}

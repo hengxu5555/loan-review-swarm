@@ -1,0 +1,8 @@
+id: policy_propose-2
+role: chief_reviewer
+question: 需要把已记录的H-001变成窄条件口径提案，暂时不能生效。
+known: &id001
+  decision_id: H-001
+  actor: chief_reviewer
+expected_tool: policy_propose
+expected_arguments: *id001

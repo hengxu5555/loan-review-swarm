@@ -1,0 +1,29 @@
+{
+  "title": "已有运行的角色连接（本地模型工具关闭）",
+  "fields": [
+    {
+      "key": "LR_PYTHON",
+      "label": "SDK0.1.22项目环境Python",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "LR_REPO_ROOT",
+      "label": "完整项目源码根目录",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "LR_SESSION_DIR",
+      "label": "可信宿主prepare创建的session目录",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "LR_ROLE",
+      "label": "本连接器固定角色",
+      "type": "text",
+      "required": true
+    }
+  ]
+}

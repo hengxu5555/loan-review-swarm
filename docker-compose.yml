@@ -1,0 +1,40 @@
+name: loan-review-demo
+services:
+  workbench:
+    image: loan-review-demo:local
+    build:
+      context: .
+      args:
+        INSTALL_TESSERACT: ${LR_INSTALL_TESSERACT:-false}
+    env_file:
+      - ${LR_DEPLOY_ENV_FILE:-.local/demo.env}
+    environment:
+      LR_WEB_HOME: /app/var/web
+      LR_WEB_SAMPLES_DIR: /app/data/v2
+      LR_WEB_REPORTS_DIR: /app/var/evaluations
+      OPENJIUWEN_HOME: /app/var/openjiuwen
+    ports:
+      - "127.0.0.1:${LR_WEB_PORT:-8000}:8000"
+    volumes:
+      - lr_web_state:/app/var
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 45s
+    mem_limit: 4g
+    cpus: 2
+    pids_limit: 256
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v2/health', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 45s
+      retries: 3
+volumes:
+  lr_web_state:

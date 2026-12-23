@@ -1,0 +1,31 @@
+{
+  "captured_at": "2026-12-09T02:33:41.863161+00:00",
+  "source_files": 821,
+  "material_files": 13,
+  "archive_sha256": "bd8bd6971f7937aa11c80925c9b713f3340a43b4b669e6b453fd83151b641898",
+  "manifest_sha256": "bcf5ff550521168578a166b54b6324f84bb9e60f48bc6c8cc3870390af550ad9",
+  "freeze_scope": [
+    "src/loanreview",
+    "harness via source package",
+    "evals",
+    "tests",
+    "web",
+    "deploy",
+    "agents",
+    "skills",
+    "locked dependencies"
+  ],
+  "source_archive": "var/web-20261209/stability-final-source-package/loan-review-swarm-source.zip",
+  "full_manifest": "var/web-20261209/stability-final-source-package/manifest.json",
+  "source_and_material_evidence": "var/web-20261209/stability-final-source.json",
+  "measurement_output": "var/web-20261209/stability-final-40min",
+  "models_enabled": false,
+  "truth_copied": false,
+  "excluded": [
+    "environment credential files",
+    "state databases",
+    "installed dependencies",
+    "sealed data",
+    "truth"
+  ]
+}

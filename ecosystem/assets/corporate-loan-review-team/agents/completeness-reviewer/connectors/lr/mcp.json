@@ -1,0 +1,18 @@
+{
+  "command": "${LR_PYTHON}",
+  "args": [
+    "${LR_REPO_ROOT}/ecosystem/assets/loan-review-mcp/scripts/shared_runtime.py",
+    "serve",
+    "--role",
+    "completeness_reviewer",
+    "--grant-file",
+    "${LR_SESSION_DIR}/grants/completeness_reviewer.json"
+  ],
+  "env": {
+    "PYTHONPATH": "${LR_REPO_ROOT}/src",
+    "LR_MCP_EXPLICIT_CONFIG": "1",
+    "LLM_ENABLED": "false",
+    "OCR_BACKEND": "none",
+    "SKILL_EVOLUTION_ENABLED": "false"
+  }
+}

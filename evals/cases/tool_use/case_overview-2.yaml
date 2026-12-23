@@ -1,0 +1,7 @@
+id: case_overview-2
+role: contract_reviewer
+question: 上下文被压缩后，请恢复本案当前进度，不重新运行全部检查。
+known: &id001
+  case_id: dev-001
+expected_tool: case_overview
+expected_arguments: *id001

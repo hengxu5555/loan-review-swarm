@@ -1,0 +1,36 @@
+{
+  "doc_type": "payee_account",
+  "version": 1,
+  "fields": [
+    {
+      "key": "name",
+      "label": "账户名称",
+      "type": "org",
+      "required": false,
+      "hints": [
+        "账户名称"
+      ],
+      "rule": "兼容已有检查输入的可选补充；仅提交原文明确值与引用，缺失不得推断"
+    },
+    {
+      "key": "account",
+      "label": "收款账号",
+      "type": "text",
+      "required": false,
+      "hints": [
+        "收款账号"
+      ],
+      "rule": "兼容已有检查输入的可选补充；仅提交原文明确值与引用，缺失不得推断"
+    },
+    {
+      "key": "bank",
+      "label": "开户行",
+      "type": "text",
+      "required": false,
+      "hints": [
+        "开户行"
+      ],
+      "rule": "兼容已有检查输入的可选补充；仅提交原文明确值与引用，缺失不得推断"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# 演示材料清单；发票后补必须由 CaseFacts 中的显式配置快照允许。
+base: [credit_approval, loan_contract, drawdown_application]
+entrusted: [entrusted_payment_application, trade_contract, invoice, payee_license]
+guarantees:
+  保证: guarantee_contract
+  抵押: mortgage_contract

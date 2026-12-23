@@ -1,0 +1,59 @@
+{
+  "title": "本地lr配置（模型默认关闭）",
+  "fields": [
+    {
+      "key": "LR_PYTHON",
+      "label": "已安装项目依赖的Python绝对路径",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "LR_REPO_ROOT",
+      "label": "源码分发根目录绝对路径",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "LR_CASE_PATH",
+      "label": "合成dev材料包绝对路径",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "LR_ROLE",
+      "label": "固定角色，必须选六角色之一",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "LR_HOME",
+      "label": "本连接器独立状态目录",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "LR_ALLOWED_ROOTS",
+      "label": "授权合成材料根目录，以冒号分隔",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "LR_JUDGE_API_BASE",
+      "label": "可选OpenAI兼容判定模型地址",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "LR_JUDGE_API_KEY",
+      "label": "可选判定模型密钥，仅由负责人输入",
+      "type": "password",
+      "required": false
+    },
+    {
+      "key": "LR_JUDGE_MODEL",
+      "label": "可选判定模型ID",
+      "type": "text",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Loan Review Swarm
+
+This repository declares Apache License 2.0 in LICENSE and pyproject.toml.
+This notice does not establish ownership, employer consent, contest eligibility,
+or permission to distribute material that is not owned by the contributors.
+
+Third-party dependencies remain subject to their own licenses and notices.
+See THIRD_PARTY.md, uv.lock and web/package-lock.json. No third-party license
+or notice is superseded by this file. Generated synthetic documents are labeled
+as demonstrations and are not real customer records or loan approvals.
+
+The technical report retains unverified author/employer declarations as pending
+human statements; no signature, approval or submission is implied.

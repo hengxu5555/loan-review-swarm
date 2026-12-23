@@ -1,0 +1,9 @@
+id: doc_read-2
+role: doc_clerk
+question: 已知利率行在D03第2页，请连同附近原文读取后再录入。
+known: &id001
+  case_id: dev-001
+  doc: D03
+  pages: '2'
+expected_tool: doc_read
+expected_arguments: *id001

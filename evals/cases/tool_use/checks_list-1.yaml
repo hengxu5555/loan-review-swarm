@@ -1,0 +1,7 @@
+id: checks_list-1
+role: payment_reviewer
+question: 刚接到支付审核任务，请查看本角色负责哪些检查以及所需字段。
+known: &id001
+  owner: payment_reviewer
+expected_tool: checks_list
+expected_arguments: *id001

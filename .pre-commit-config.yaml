@@ -1,0 +1,20 @@
+repos:
+  - repo: local
+    hooks:
+      - id: ruff
+        name: Ruff (installed locked environment)
+        entry: .venv/bin/python -m ruff check
+        language: system
+        types: [python]
+      - id: detect-secrets
+        name: Detect credentials without printing values
+        entry: .venv/bin/python scripts/check_secrets.py
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: local-forbidden-terms
+        name: Local forbidden terms (missing list blocks)
+        entry: .venv/bin/python scripts/check_forbidden.py
+        language: system
+        pass_filenames: false
+        always_run: true

@@ -1,0 +1,63 @@
+{
+  "case_id": "evolution-003",
+  "files": [
+    {
+      "file": "01.pdf",
+      "pages": 1,
+      "sha256": "59df4d74818c745841003a38b3e9c9050b0bb7f5d5ef28889c09af5d7981ca6f"
+    },
+    {
+      "file": "02.pdf",
+      "pages": 1,
+      "sha256": "31fd284e5df3d72674bf844ba08c3ac1d494598a6fb7039be2a308c579c18cea"
+    },
+    {
+      "file": "03.pdf",
+      "pages": 1,
+      "sha256": "443dd7942e76d232d7a803b7ce3e57aeb92b28d9de24311ff7d0bca17647af5e"
+    },
+    {
+      "file": "04.pdf",
+      "pages": 1,
+      "sha256": "809ec8ff26511419a4679bb0b60b048438993b8ff19d7b26c5003c7d1ef4563f"
+    },
+    {
+      "file": "05.pdf",
+      "pages": 1,
+      "sha256": "ffb761eca267c2438d2690ca6985cfdb6e06243fe66ca72f3b99027946809b77"
+    },
+    {
+      "file": "06.pdf",
+      "pages": 1,
+      "sha256": "9ea57a2cc00a4642ee25d9ea8e1dbcf28882d18bedf037966d9fbe87ad9c8fe0"
+    },
+    {
+      "file": "07.pdf",
+      "pages": 1,
+      "sha256": "bee0a90d1297b4a309e77bec6b06c2cc14d4b8a90c03d0fe73483e9f1cbe4b59"
+    },
+    {
+      "file": "08.pdf",
+      "pages": 1,
+      "sha256": "6b16982305ff31d2f1c696aa4c2226e5e858567c35cd74d7e54af1ea64cedbdb"
+    },
+    {
+      "file": "09.pdf",
+      "pages": 1,
+      "sha256": "f18aaf17b3e73551cd32f9ce9abdb0b5887b05398ef1f74a3f47d557280263f2"
+    },
+    {
+      "file": "10.pdf",
+      "pages": 1,
+      "sha256": "102398b976155ea623b9e61565d90276e6906c5a0095248e9d6470ca1bb6cae5"
+    },
+    {
+      "file": "11.pdf",
+      "pages": 1,
+      "sha256": "f8b2cc04b5d22bd548a6ae099c600283b06acee80b22e187a2261219e419d5c7"
+    }
+  ],
+  "review_date": "2026-09-10",
+  "schema": "synthetic-web-sample-v1",
+  "synthetic": true
+}

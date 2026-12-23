@@ -1,0 +1,62 @@
+{
+  "status": "generation_artifacts_verified",
+  "verification_kind": "manifest_and_pdf_integrity_not_model_evaluation",
+  "cases": 26,
+  "files": 283,
+  "pages": 307,
+  "scanned_pages": 57,
+  "scan_fraction": 0.18566775244299674,
+  "hashes_checked": 309,
+  "layouts": {
+    "board_resolution": [
+      "a",
+      "b"
+    ],
+    "credit_approval": [
+      "a",
+      "b"
+    ],
+    "drawdown_application": [
+      "a",
+      "b"
+    ],
+    "entrusted_payment_application": [
+      "a",
+      "b"
+    ],
+    "guarantee_contract": [
+      "a",
+      "b"
+    ],
+    "invoice": [
+      "a",
+      "b"
+    ],
+    "loan_contract": [
+      "a",
+      "b"
+    ],
+    "mortgage_contract": [
+      "a",
+      "b"
+    ],
+    "payee_account": [
+      "a",
+      "b"
+    ],
+    "payee_license": [
+      "a",
+      "b"
+    ],
+    "trade_contract": [
+      "a",
+      "b"
+    ]
+  },
+  "answer_files_opened": false,
+  "model_calls": 0,
+  "limitations": [
+    "扫描页类型与渲染日志结构另见生成器回归；本命令仅核对材料、真实页数与证据摘要",
+    "不评估模型或规则质量"
+  ]
+}

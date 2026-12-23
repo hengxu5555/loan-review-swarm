@@ -1,0 +1,99 @@
+{
+  "doc_type": "trade_contract",
+  "version": 2,
+  "fields": [
+    {
+      "key": "contract_no",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "交易合同编号"
+      ]
+    },
+    {
+      "key": "buyer_name",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "买方名称"
+      ]
+    },
+    {
+      "key": "seller_name",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "卖方名称"
+      ]
+    },
+    {
+      "key": "subject",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "交易标的"
+      ]
+    },
+    {
+      "key": "amount",
+      "type": "decimal",
+      "required": true,
+      "hints": [
+        "交易金额"
+      ]
+    },
+    {
+      "key": "paid_amount",
+      "type": "decimal",
+      "required": true,
+      "hints": [
+        "已付金额"
+      ]
+    },
+    {
+      "key": "signed_date",
+      "type": "date",
+      "required": true,
+      "hints": [
+        "签订日期"
+      ]
+    },
+    {
+      "key": "seller_account",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "卖方账号"
+      ]
+    },
+    {
+      "key": "seller_bank",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "卖方开户行"
+      ]
+    },
+    {
+      "key": "seals.borrower_seal",
+      "type": "bool",
+      "required": true,
+      "hints": [],
+      "extractor": "vision"
+    },
+    {
+      "key": "seals.legal_rep_signature",
+      "type": "bool",
+      "required": true,
+      "hints": [],
+      "extractor": "vision"
+    },
+    {
+      "key": "seals.counterparty_seal",
+      "type": "bool",
+      "required": true,
+      "hints": [],
+      "extractor": "vision"
+    }
+  ]
+}

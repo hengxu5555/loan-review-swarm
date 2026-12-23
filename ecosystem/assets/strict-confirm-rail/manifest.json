@@ -1,0 +1,13 @@
+{
+  "version": "0.1.0",
+  "package_type": "plugin",
+  "id": "strict-confirm-rail",
+  "name": "严格一次性确认Rail",
+  "description": "可信宿主注入作用域、快照与确认账本；拒绝记住同意和重放",
+  "rails": [
+    {
+      "file": "scripts/strict_confirm.py",
+      "class": "StrictConfirmRail"
+    }
+  ]
+}

@@ -1,0 +1,924 @@
+{
+  "case_open": {
+    "additionalProperties": false,
+    "properties": {
+      "path": {
+        "title": "Path",
+        "type": "string"
+      },
+      "actor": {
+        "title": "Actor",
+        "type": "string"
+      },
+      "review_date": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Review Date"
+      }
+    },
+    "required": [
+      "path",
+      "actor"
+    ],
+    "title": "CaseOpenInput",
+    "type": "object"
+  },
+  "case_overview": {
+    "additionalProperties": false,
+    "properties": {
+      "offset": {
+        "default": 0,
+        "minimum": 0,
+        "title": "Offset",
+        "type": "integer"
+      },
+      "limit": {
+        "default": 50,
+        "maximum": 50,
+        "minimum": 1,
+        "title": "Limit",
+        "type": "integer"
+      },
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      }
+    },
+    "required": [
+      "case_id"
+    ],
+    "title": "OverviewInput",
+    "type": "object"
+  },
+  "doc_read": {
+    "additionalProperties": false,
+    "properties": {
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      },
+      "doc": {
+        "title": "Doc",
+        "type": "string"
+      },
+      "pages": {
+        "default": "1",
+        "title": "Pages",
+        "type": "string"
+      }
+    },
+    "required": [
+      "case_id",
+      "doc"
+    ],
+    "title": "DocReadInput",
+    "type": "object"
+  },
+  "doc_search": {
+    "additionalProperties": false,
+    "properties": {
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      },
+      "query": {
+        "maxLength": 200,
+        "minLength": 1,
+        "title": "Query",
+        "type": "string"
+      },
+      "docs": {
+        "anyOf": [
+          {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Docs"
+      },
+      "limit": {
+        "default": 20,
+        "maximum": 50,
+        "minimum": 1,
+        "title": "Limit",
+        "type": "integer"
+      }
+    },
+    "required": [
+      "case_id",
+      "query"
+    ],
+    "title": "DocSearchInput",
+    "type": "object"
+  },
+  "doc_classify": {
+    "$defs": {
+      "DocType": {
+        "enum": [
+          "credit_approval",
+          "loan_contract",
+          "guarantee_contract",
+          "mortgage_contract",
+          "drawdown_application",
+          "entrusted_payment_application",
+          "trade_contract",
+          "invoice",
+          "payee_account",
+          "payee_license",
+          "board_resolution",
+          "other"
+        ],
+        "title": "DocType",
+        "type": "string"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      },
+      "actor": {
+        "title": "Actor",
+        "type": "string"
+      },
+      "doc": {
+        "title": "Doc",
+        "type": "string"
+      },
+      "doc_type": {
+        "$ref": "#/$defs/DocType"
+      },
+      "version": {
+        "enum": [
+          "approved",
+          "signed",
+          "na"
+        ],
+        "title": "Version",
+        "type": "string"
+      },
+      "evidence": {
+        "items": {
+          "type": "string"
+        },
+        "maxItems": 20,
+        "minItems": 1,
+        "title": "Evidence",
+        "type": "array"
+      },
+      "pages": {
+        "anyOf": [
+          {
+            "items": {
+              "minimum": 1,
+              "type": "integer"
+            },
+            "maxItems": 200,
+            "minItems": 1,
+            "type": "array"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "description": "夹带其他类型附件时指定其原始页码，登记为独立逻辑单据并保留父材料。",
+        "title": "Pages"
+      }
+    },
+    "required": [
+      "case_id",
+      "actor",
+      "doc",
+      "doc_type",
+      "version",
+      "evidence"
+    ],
+    "title": "DocClassifyInput",
+    "type": "object"
+  },
+  "seal_inspect": {
+    "additionalProperties": false,
+    "properties": {
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      },
+      "actor": {
+        "title": "Actor",
+        "type": "string"
+      },
+      "doc": {
+        "title": "Doc",
+        "type": "string"
+      }
+    },
+    "required": [
+      "case_id",
+      "actor",
+      "doc"
+    ],
+    "title": "SealInput",
+    "type": "object"
+  },
+  "field_spec": {
+    "$defs": {
+      "DocType": {
+        "enum": [
+          "credit_approval",
+          "loan_contract",
+          "guarantee_contract",
+          "mortgage_contract",
+          "drawdown_application",
+          "entrusted_payment_application",
+          "trade_contract",
+          "invoice",
+          "payee_account",
+          "payee_license",
+          "board_resolution",
+          "other"
+        ],
+        "title": "DocType",
+        "type": "string"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "doc_type": {
+        "$ref": "#/$defs/DocType"
+      }
+    },
+    "required": [
+      "doc_type"
+    ],
+    "title": "FieldSpecInput",
+    "type": "object"
+  },
+  "fields_submit": {
+    "$defs": {
+      "FieldInput": {
+        "additionalProperties": false,
+        "properties": {
+          "key": {
+            "maxLength": 100,
+            "minLength": 1,
+            "title": "Key",
+            "type": "string"
+          },
+          "value": {
+            "title": "Value"
+          },
+          "refs": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 30,
+            "title": "Refs",
+            "type": "array"
+          },
+          "note": {
+            "default": "",
+            "maxLength": 1000,
+            "title": "Note",
+            "type": "string"
+          }
+        },
+        "required": [
+          "key",
+          "value"
+        ],
+        "title": "FieldInput",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      },
+      "actor": {
+        "title": "Actor",
+        "type": "string"
+      },
+      "doc": {
+        "title": "Doc",
+        "type": "string"
+      },
+      "fields": {
+        "items": {
+          "$ref": "#/$defs/FieldInput"
+        },
+        "maxItems": 30,
+        "minItems": 1,
+        "title": "Fields",
+        "type": "array"
+      }
+    },
+    "required": [
+      "case_id",
+      "actor",
+      "doc",
+      "fields"
+    ],
+    "title": "FieldsSubmitInput",
+    "type": "object"
+  },
+  "fields_get": {
+    "additionalProperties": false,
+    "properties": {
+      "offset": {
+        "default": 0,
+        "minimum": 0,
+        "title": "Offset",
+        "type": "integer"
+      },
+      "limit": {
+        "default": 50,
+        "maximum": 50,
+        "minimum": 1,
+        "title": "Limit",
+        "type": "integer"
+      },
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      },
+      "doc": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Doc"
+      },
+      "keys": {
+        "anyOf": [
+          {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Keys"
+      }
+    },
+    "required": [
+      "case_id"
+    ],
+    "title": "FieldsGetInput",
+    "type": "object"
+  },
+  "conditions_candidates": {
+    "additionalProperties": false,
+    "properties": {
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      }
+    },
+    "required": [
+      "case_id"
+    ],
+    "title": "CaseInput",
+    "type": "object"
+  },
+  "conditions_submit": {
+    "$defs": {
+      "ConditionInput": {
+        "additionalProperties": false,
+        "properties": {
+          "text": {
+            "maxLength": 1500,
+            "minLength": 1,
+            "title": "Text",
+            "type": "string"
+          },
+          "category": {
+            "enum": [
+              "pre_disbursement",
+              "purpose",
+              "guarantee",
+              "amount",
+              "documents",
+              "other"
+            ],
+            "title": "Category",
+            "type": "string"
+          },
+          "required_doc_types": {
+            "items": {
+              "$ref": "#/$defs/DocType"
+            },
+            "title": "Required Doc Types",
+            "type": "array"
+          },
+          "bound_check_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Bound Check Id"
+          },
+          "refs": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 20,
+            "minItems": 1,
+            "title": "Refs",
+            "type": "array"
+          },
+          "confidence": {
+            "maximum": 1,
+            "minimum": 0,
+            "title": "Confidence",
+            "type": "number"
+          }
+        },
+        "required": [
+          "text",
+          "category",
+          "refs",
+          "confidence"
+        ],
+        "title": "ConditionInput",
+        "type": "object"
+      },
+      "DocType": {
+        "enum": [
+          "credit_approval",
+          "loan_contract",
+          "guarantee_contract",
+          "mortgage_contract",
+          "drawdown_application",
+          "entrusted_payment_application",
+          "trade_contract",
+          "invoice",
+          "payee_account",
+          "payee_license",
+          "board_resolution",
+          "other"
+        ],
+        "title": "DocType",
+        "type": "string"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      },
+      "actor": {
+        "title": "Actor",
+        "type": "string"
+      },
+      "conditions": {
+        "items": {
+          "$ref": "#/$defs/ConditionInput"
+        },
+        "maxItems": 30,
+        "title": "Conditions",
+        "type": "array"
+      }
+    },
+    "required": [
+      "case_id",
+      "actor",
+      "conditions"
+    ],
+    "title": "ConditionsSubmitInput",
+    "type": "object"
+  },
+  "checks_list": {
+    "additionalProperties": false,
+    "properties": {
+      "offset": {
+        "default": 0,
+        "minimum": 0,
+        "title": "Offset",
+        "type": "integer"
+      },
+      "limit": {
+        "default": 50,
+        "maximum": 50,
+        "minimum": 1,
+        "title": "Limit",
+        "type": "integer"
+      },
+      "owner": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Owner"
+      }
+    },
+    "title": "ChecksListInput",
+    "type": "object"
+  },
+  "checks_run": {
+    "additionalProperties": false,
+    "properties": {
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      },
+      "actor": {
+        "title": "Actor",
+        "type": "string"
+      },
+      "check_ids": {
+        "items": {
+          "type": "string"
+        },
+        "maxItems": 20,
+        "minItems": 1,
+        "title": "Check Ids",
+        "type": "array"
+      }
+    },
+    "required": [
+      "case_id",
+      "actor",
+      "check_ids"
+    ],
+    "title": "ChecksRunInput",
+    "type": "object"
+  },
+  "semantic_judge": {
+    "additionalProperties": false,
+    "properties": {
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      },
+      "actor": {
+        "title": "Actor",
+        "type": "string"
+      },
+      "check_id": {
+        "title": "Check Id",
+        "type": "string"
+      }
+    },
+    "required": [
+      "case_id",
+      "actor",
+      "check_id"
+    ],
+    "title": "SemanticInput",
+    "type": "object"
+  },
+  "findings_list": {
+    "additionalProperties": false,
+    "properties": {
+      "offset": {
+        "default": 0,
+        "minimum": 0,
+        "title": "Offset",
+        "type": "integer"
+      },
+      "limit": {
+        "default": 50,
+        "maximum": 50,
+        "minimum": 1,
+        "title": "Limit",
+        "type": "integer"
+      },
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      },
+      "open_only": {
+        "default": false,
+        "title": "Open Only",
+        "type": "boolean"
+      },
+      "group": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Group"
+      },
+      "owner": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Owner"
+      }
+    },
+    "required": [
+      "case_id"
+    ],
+    "title": "FindingsInput",
+    "type": "object"
+  },
+  "finding_detail": {
+    "additionalProperties": false,
+    "properties": {
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      },
+      "finding_id": {
+        "title": "Finding Id",
+        "type": "string"
+      }
+    },
+    "required": [
+      "case_id",
+      "finding_id"
+    ],
+    "title": "FindingInput",
+    "type": "object"
+  },
+  "finding_annotate": {
+    "additionalProperties": false,
+    "properties": {
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      },
+      "finding_id": {
+        "title": "Finding Id",
+        "type": "string"
+      },
+      "actor": {
+        "title": "Actor",
+        "type": "string"
+      },
+      "note": {
+        "maxLength": 600,
+        "minLength": 1,
+        "title": "Note",
+        "type": "string"
+      },
+      "suspect_extraction": {
+        "default": false,
+        "title": "Suspect Extraction",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "case_id",
+      "finding_id",
+      "actor",
+      "note"
+    ],
+    "title": "AnnotateInput",
+    "type": "object"
+  },
+  "finding_escalate": {
+    "additionalProperties": false,
+    "properties": {
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      },
+      "finding_id": {
+        "title": "Finding Id",
+        "type": "string"
+      },
+      "actor": {
+        "title": "Actor",
+        "type": "string"
+      },
+      "question": {
+        "maxLength": 200,
+        "minLength": 2,
+        "title": "Question",
+        "type": "string"
+      }
+    },
+    "required": [
+      "case_id",
+      "finding_id",
+      "actor",
+      "question"
+    ],
+    "title": "EscalateInput",
+    "type": "object"
+  },
+  "decision_record": {
+    "additionalProperties": false,
+    "properties": {
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      },
+      "finding_id": {
+        "title": "Finding Id",
+        "type": "string"
+      },
+      "actor": {
+        "title": "Actor",
+        "type": "string"
+      },
+      "action": {
+        "enum": [
+          "CONFIRM",
+          "OVERRIDE_PASS",
+          "OVERRIDE_FAIL",
+          "REQUEST_DOCS"
+        ],
+        "title": "Action",
+        "type": "string"
+      },
+      "comment": {
+        "maxLength": 2000,
+        "minLength": 2,
+        "title": "Comment",
+        "type": "string"
+      },
+      "promote_to_policy": {
+        "default": false,
+        "title": "Promote To Policy",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "case_id",
+      "finding_id",
+      "actor",
+      "action",
+      "comment"
+    ],
+    "title": "DecisionInput",
+    "type": "object"
+  },
+  "policy_search": {
+    "additionalProperties": false,
+    "properties": {
+      "offset": {
+        "default": 0,
+        "minimum": 0,
+        "title": "Offset",
+        "type": "integer"
+      },
+      "limit": {
+        "default": 50,
+        "maximum": 50,
+        "minimum": 1,
+        "title": "Limit",
+        "type": "integer"
+      },
+      "check_id": {
+        "title": "Check Id",
+        "type": "string"
+      }
+    },
+    "required": [
+      "check_id"
+    ],
+    "title": "PolicySearchInput",
+    "type": "object"
+  },
+  "policy_propose": {
+    "additionalProperties": false,
+    "properties": {
+      "decision_id": {
+        "title": "Decision Id",
+        "type": "string"
+      },
+      "actor": {
+        "title": "Actor",
+        "type": "string"
+      }
+    },
+    "required": [
+      "decision_id",
+      "actor"
+    ],
+    "title": "PolicyProposeInput",
+    "type": "object"
+  },
+  "policy_activate": {
+    "additionalProperties": false,
+    "properties": {
+      "policy_id": {
+        "title": "Policy Id",
+        "type": "string"
+      },
+      "actor": {
+        "title": "Actor",
+        "type": "string"
+      }
+    },
+    "required": [
+      "policy_id",
+      "actor"
+    ],
+    "title": "PolicyActivateInput",
+    "type": "object"
+  },
+  "report_draft": {
+    "additionalProperties": false,
+    "properties": {
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      },
+      "actor": {
+        "title": "Actor",
+        "type": "string"
+      },
+      "summary": {
+        "maxLength": 600,
+        "title": "Summary",
+        "type": "string"
+      }
+    },
+    "required": [
+      "case_id",
+      "actor",
+      "summary"
+    ],
+    "title": "ReportDraftInput",
+    "type": "object"
+  },
+  "report_render": {
+    "additionalProperties": false,
+    "properties": {
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      },
+      "actor": {
+        "title": "Actor",
+        "type": "string"
+      }
+    },
+    "required": [
+      "case_id",
+      "actor"
+    ],
+    "title": "CaseActorInput",
+    "type": "object"
+  },
+  "report_finalize": {
+    "additionalProperties": false,
+    "properties": {
+      "case_id": {
+        "title": "Case Id",
+        "type": "string"
+      },
+      "actor": {
+        "title": "Actor",
+        "type": "string"
+      }
+    },
+    "required": [
+      "case_id",
+      "actor"
+    ],
+    "title": "CaseActorInput",
+    "type": "object"
+  }
+}

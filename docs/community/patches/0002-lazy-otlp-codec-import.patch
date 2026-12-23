@@ -1,0 +1,42 @@
+--- a/openjiuwen/extensions/observability/otlp_codec.py
++++ b/openjiuwen/extensions/observability/otlp_codec.py
+@@ -11,7 +11,6 @@
+ from typing import Any
+ 
+ from google.protobuf import json_format
+-from opentelemetry.exporter.otlp.proto.common._internal.trace_encoder import encode_spans
+ from opentelemetry.sdk.trace import ReadableSpan
+ 
+ from openjiuwen.core.common.logging import logger
+@@ -59,8 +58,21 @@
+             _fix_hex_ids(item)
+ 
+ 
++def _encode_spans(spans: list[ReadableSpan]) -> Any:
++    # The exporter is an optional dependency; importing agent_teams should not require it.
++    try:
++        from opentelemetry.exporter.otlp.proto.common._internal.trace_encoder import encode_spans
++    except ModuleNotFoundError as exc:
++        if exc.name and exc.name.startswith("opentelemetry.exporter"):
++            raise ModuleNotFoundError(
++                "OTLP encoding requires openjiuwen[observability]; install that extra before exporting spans"
++            ) from exc
++        raise
++    return encode_spans(spans)
++
++
+ def _encode_readable_span(span: ReadableSpan) -> bytes:
+-    request = encode_spans([span])
++    request = _encode_spans([span])
+     payload = json_format.MessageToDict(request, use_integers_for_enums=True)
+     _fix_hex_ids(payload)
+     _materialize_addressed_attributes(payload)
+@@ -129,7 +141,7 @@
+         The OTLP JSON carrying references, and every sequence it referenced.
+         A reader needs those sequences to rebuild the span.
+     """
+-    request = encode_spans([span])
++    request = _encode_spans([span])
+     payload = json_format.MessageToDict(request, use_integers_for_enums=True)
+     _fix_hex_ids(payload)
+     sequences: list[AddressedSequence] = []

@@ -1,0 +1,12 @@
+{
+  "command": "${READER_PYTHON}",
+  "args": [
+    "${READER_PACKAGE}/scripts/reader.py",
+    "--root",
+    "${READER_DOCUMENTS}",
+    "--cache-dir",
+    "${READER_CACHE}",
+    "--ocr",
+    "none"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": "0.1.0",
+  "package_type": "mcp",
+  "id": "loan-review-mcp",
+  "name": "放款审核 lr 连接器",
+  "description": "25工具，按固定角色裁剪；通用stdio无可信人审桥时ASK拒绝",
+  "integration": {
+    "type": "stdio-mcp",
+    "file": "mcp.json"
+  },
+  "credentials": {
+    "type": "token"
+  },
+  "category": "Finance",
+  "source": "local"
+}

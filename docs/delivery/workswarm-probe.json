@@ -1,0 +1,39 @@
+{
+  "status": "not_detected_in_checked_locations",
+  "applications": [],
+  "commands": {
+    "workswarm": false,
+    "jiuwenswarm": false
+  },
+  "configuration_locations": [
+    {
+      "directory": "~/.jiuwenswarm",
+      "exists": false,
+      "config_present": false
+    },
+    {
+      "directory": "~/.workswarm",
+      "exists": false,
+      "config_present": false
+    },
+    {
+      "directory": "~/.config/workswarm",
+      "exists": false,
+      "config_present": false
+    },
+    {
+      "directory": "~/Library/Application Support/WorkSwarm",
+      "exists": false,
+      "config_present": false
+    }
+  ],
+  "sdk_version": "0.1.19.post2",
+  "config_values_read": false,
+  "global_writes": false,
+  "native_confirmation_verified": false,
+  "limitations": [
+    "只检查已列应用目录、PATH命令和配置路径存在性，不等于全盘安装普查。",
+    "SDK权限结构可以核对，不能代替WorkSwarm宿主配置或真实确认侧信道验收。",
+    "通用stdio没有可信确认桥，decision_record/policy_activate/report_finalize继续拒绝。"
+  ]
+}

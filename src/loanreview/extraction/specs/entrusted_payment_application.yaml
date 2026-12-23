@@ -1,0 +1,46 @@
+{
+  "doc_type": "entrusted_payment_application",
+  "version": 1,
+  "fields": [
+    {
+      "key": "payee_name",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "收款人名称"
+      ]
+    },
+    {
+      "key": "payee_account",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "收款账号"
+      ]
+    },
+    {
+      "key": "payee_bank",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "收款银行"
+      ]
+    },
+    {
+      "key": "amount",
+      "type": "decimal",
+      "required": true,
+      "hints": [
+        "支付金额"
+      ]
+    },
+    {
+      "key": "trade_contract_no",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "交易合同编号"
+      ]
+    }
+  ]
+}

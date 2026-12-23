@@ -1,0 +1,38 @@
+{
+  "version": "0.1.0",
+  "package_type": "agent_template",
+  "name": "condition-analyst",
+  "description": "你是放款审核团队的批复条件解析员。",
+  "persona": {
+    "dir": "persona"
+  },
+  "skills": [
+    {
+      "dir": "skills/lr-condition",
+      "mode": "all"
+    }
+  ],
+  "metadata": {
+    "loanreview_role": "condition_analyst",
+    "capability_tags": [
+      "case_overview",
+      "conditions_candidates",
+      "doc_read",
+      "doc_search",
+      "conditions_submit",
+      "checks_list",
+      "checks_run",
+      "semantic_judge",
+      "findings_list",
+      "finding_detail",
+      "finding_annotate",
+      "finding_escalate",
+      "policy_search"
+    ]
+  },
+  "mcps": [
+    {
+      "dir": "connectors/lr"
+    }
+  ]
+}

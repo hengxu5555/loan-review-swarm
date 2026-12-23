@@ -1,0 +1,12 @@
+{
+  "format": "loanreview-source-inventory-v1",
+  "repository_code_roots": ["src", "datagen", "evals", "scripts", "tests", "flows", "web/src", "deploy"],
+  "generated": ["web/src/generated.ts"],
+  "declared_third_party": [],
+  "excluded": [".venv", "web/node_modules", "web/dist", "data", "var", "scratch"],
+  "limitations": [
+    "分类来自本地目录清单，不是作者身份、原创性或比赛有效代码认证。",
+    "依赖通过锁文件和包管理器引入，不把虚拟环境或node_modules计作项目源码。",
+    "没有登记的第三方源码不等于已审计确认零第三方代码。"
+  ]
+}

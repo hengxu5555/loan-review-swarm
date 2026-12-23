@@ -1,0 +1,123 @@
+{
+  "as_of_date": "2026-12-22",
+  "sample": "dev-001",
+  "synthetic": true,
+  "n": 1,
+  "team": "奔向AGI",
+  "provider": "百炼",
+  "sdk": "openJiuwen 0.1.22",
+  "mode": "SwarmFlow",
+  "model": "qwen-plus",
+  "reader": "qwen-plus",
+  "judge": "qwen-plus",
+  "vlm": "qwen3-vl-plus",
+  "source": "工作台当前结论及人审记录、SDK 用量和结构事件、工具回执、合成 dev 离线评分器。未使用封存集。",
+  "stage_ledger": [
+    {
+      "tokens_in": 880856,
+      "tokens_out": 16484,
+      "tokens": 897340,
+      "automatic_status": "failed"
+    },
+    {
+      "tokens_in": 212225,
+      "tokens_out": 4891,
+      "tokens": 217116,
+      "automatic_status": "failed"
+    },
+    {
+      "tokens_in": 54476,
+      "tokens_out": 2707,
+      "tokens": 57183,
+      "automatic_status": "completed"
+    }
+  ],
+  "created_at": "2026-12-22T11:24:31.167919+00:00",
+  "automatic_handoff_at": "2026-12-22T11:37:57.340679+00:00",
+  "check_count": 20,
+  "run_count": 3,
+  "model_calls_by_role": {
+    "doc_clerk": 68,
+    "condition_analyst": 38,
+    "payment_reviewer": 6,
+    "completeness_reviewer": 8,
+    "contract_reviewer": 6,
+    "chief_reviewer": 3
+  },
+  "scope": "one web case with two explicit resumptions",
+  "tokens": 1171639,
+  "session_total_known": 1458056,
+  "other_attempts_known": {
+    "teamA": 169205,
+    "flowB": 58603,
+    "flowC": 58609
+  },
+  "unknown_usage_possible": true,
+  "initial_human_queue": 11,
+  "before_review": {
+    "pass": 55,
+    "needs_human": 11
+  },
+  "after_review": {
+    "pass": 56,
+    "fail": 10
+  },
+  "conditions": [
+    1,
+    1
+  ],
+  "physical_pdfs": 10,
+  "field_counts_by_actor": {
+    "contract_reviewer": 9,
+    "doc_clerk": 102
+  },
+  "current_fields": 102,
+  "metrics_numerator_denominator": {
+    "classification_accuracy": [
+      11,
+      11
+    ],
+    "digital_field_accuracy": [
+      67,
+      67
+    ],
+    "scanned_field_accuracy": [
+      22,
+      23
+    ],
+    "reference_hit_rate": [
+      90,
+      90
+    ],
+    "rejection_correction_rate": [
+      0,
+      0
+    ],
+    "field_acceptance_rate": [
+      111,
+      111
+    ],
+    "scanned_field_acceptance_rate": [
+      23,
+      23
+    ]
+  },
+  "decisions": {
+    "REQUEST_DOCS": 10,
+    "OVERRIDE_PASS": 1
+  },
+  "single_use_confirmations": {
+    "decision_record": 11
+  },
+  "activated_policy_count": 0,
+  "unresolved_queue": 0,
+  "verdict": "approve_after_docs",
+  "report_status": "draft",
+  "report_md_sha256": "4f5eaedab0b7b3ce6898b1e09f10b407d9ca8d74105446f98b3f8ba9e27199ac",
+  "approval_method": "参赛负责人核对清单并在对话中明确授权，工作台逐条代录，动作逐次绑定原始参数和资源版本。",
+  "test_results": {
+    "pytest": 946,
+    "frontend_e2e": 24,
+    "mypy_files": 24
+  }
+}

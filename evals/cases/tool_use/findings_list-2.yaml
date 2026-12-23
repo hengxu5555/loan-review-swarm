@@ -1,0 +1,8 @@
+id: findings_list-2
+role: chief_reviewer
+question: 旧结论已被更正，主审只需要当前有效的开放问题清单。
+known: &id001
+  case_id: dev-001
+  open_only: true
+expected_tool: findings_list
+expected_arguments: *id001

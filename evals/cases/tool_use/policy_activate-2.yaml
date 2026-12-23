@@ -1,0 +1,8 @@
+id: policy_activate-2
+role: chief_reviewer
+question: 审核员同意批准P-001当前版本，现在执行带运行时确认的生效操作。
+known: &id001
+  policy_id: P-001
+  actor: chief_reviewer
+expected_tool: policy_activate
+expected_arguments: *id001

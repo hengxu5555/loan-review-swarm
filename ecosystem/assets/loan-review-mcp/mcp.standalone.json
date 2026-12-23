@@ -1,0 +1,25 @@
+{
+  "command": "${LR_PYTHON}",
+  "args": [
+    "-m",
+    "loanreview.mcp_server",
+    "--transport",
+    "stdio",
+    "--role",
+    "${LR_ROLE}",
+    "--case-path",
+    "${LR_CASE_PATH}"
+  ],
+  "env": {
+    "PYTHONPATH": "${LR_REPO_ROOT}/src",
+    "LR_HOME": "${LR_HOME}",
+    "LR_ALLOWED_ROOTS": "${LR_ALLOWED_ROOTS}",
+    "LR_MCP_EXPLICIT_CONFIG": "1",
+    "LLM_ENABLED": "false",
+    "OCR_BACKEND": "none",
+    "SKILL_EVOLUTION_ENABLED": "false",
+    "LR_MODEL_JUDGE__API_BASE": "${LR_JUDGE_API_BASE}",
+    "LR_MODEL_JUDGE__API_KEY": "${LR_JUDGE_API_KEY}",
+    "LR_MODEL_JUDGE__MODEL": "${LR_JUDGE_MODEL}"
+  }
+}

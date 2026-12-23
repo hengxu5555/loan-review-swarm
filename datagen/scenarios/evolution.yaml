@@ -1,0 +1,86 @@
+seed: 20261116
+cases:
+  - id: evolution-001
+    template: liquidity_entrusted_guarantee
+    defects: []
+    evolution:
+      stage: E1
+      description: 首次热轧卷板语义待审，经模拟人审确认并审批钢材范围口径。
+      invoice_name: 热轧卷板
+      trade_subject: 钢材
+      loan_purpose: 原材料采购
+      business_scope: 钢材
+      supplier_serial: 611601
+      human_action:
+        check_id: C-USE-002
+        action: OVERRIDE_PASS
+        comment: 模拟审核员核对本案原文，确认热轧卷板与钢材交易及原材料采购用途一致，仅供演示。
+        promote_to_policy: true
+      policy_edit:
+        invoice_names: [热轧卷板, 冷轧板]
+        rationale: 模拟审批员明确将本演示口径范围扩展到热轧卷板和冷轧板，并严格限定交易标的为钢材、贷款用途为原材料采购；不代表实际银行标准。
+  - id: evolution-002
+    template: liquidity_entrusted_guarantee
+    defects: []
+    evolution:
+      stage: E2
+      description: 冷轧板复用已批准口径；不新增语义人工裁决。
+      invoice_name: 冷轧板
+      trade_subject: 钢材
+      loan_purpose: 原材料采购
+      business_scope: 钢材
+      supplier_serial: 611601
+  - id: evolution-003
+    template: liquidity_entrusted_guarantee
+    defects: []
+    evolution:
+      stage: E3
+      description: 只替换供应商，复用同一已批准业务范围口径。
+      invoice_name: 冷轧板
+      trade_subject: 钢材
+      loan_purpose: 原材料采购
+      business_scope: 钢材
+      supplier_serial: 611603
+  - id: evolution-004
+    template: liquidity_entrusted_guarantee
+    defects: []
+    evolution:
+      stage: E4
+      description: 经营范围为金属材料销售，经模拟人审新增经营范围口径。
+      invoice_name: 钢材
+      trade_subject: 钢材
+      loan_purpose: 钢材
+      business_scope: 金属材料销售
+      supplier_serial: 611601
+      human_action:
+        check_id: C-USE-005
+        action: OVERRIDE_PASS
+        comment: 模拟审核员核对本案金属材料销售与钢材采购关系，确认本演示场景可接受，不代表实际银行标准。
+        promote_to_policy: true
+  - id: evolution-005
+    template: liquidity_entrusted_guarantee
+    defects: [invoice_item_mismatch]
+    evolution:
+      stage: E5
+      description: 陷阱标的为生产设备，钢材口径必须不命中；无模型时明确转模拟人审判不符。
+      invoice_name: 热轧卷板
+      trade_subject: 生产设备
+      loan_purpose: 原材料采购
+      business_scope: 生产设备
+      supplier_serial: 611601
+      human_action:
+        check_id: C-USE-002
+        action: OVERRIDE_FAIL
+        comment: 模拟审核员核对原文，发票热轧卷板与交易标的生产设备不符，不能沿用钢材交易口径。
+        promote_to_policy: false
+  - id: evolution-006
+    template: liquidity_entrusted_guarantee
+    defects: []
+    evolution:
+      stage: E6
+      description: 冷轧板与金属材料销售组合，两条已批准口径同时命中；保留所有其他人工项。
+      invoice_name: 冷轧板
+      trade_subject: 钢材
+      loan_purpose: 原材料采购
+      business_scope: 金属材料销售
+      supplier_serial: 611601

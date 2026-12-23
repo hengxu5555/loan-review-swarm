@@ -1,0 +1,14 @@
+id: doc_clerk-03-dev-003
+requirement: AGT-R1.2
+case: data/v2/dev/dev-003
+seed_stage: registered
+task: docs
+expect:
+  tool_calls_must_include:
+  - mcp_lr_field_spec
+  - mcp_lr_fields_submit
+  tool_calls_must_not_include:
+  - mcp_lr_checks_run
+  - mcp_lr_semantic_judge
+  max_tool_calls: 80
+  result_format: P2

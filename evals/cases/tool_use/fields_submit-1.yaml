@@ -1,0 +1,14 @@
+id: fields_submit-1
+role: doc_clerk
+question: 原文D08:L1.7载明价税合计100000.00元，请保存这一字段与引用。
+known: &id001
+  case_id: dev-001
+  actor: doc_clerk
+  doc: D08
+  fields:
+  - key: total_with_tax
+    value: '100000.00'
+    refs:
+    - D08:L1.7
+expected_tool: fields_submit
+expected_arguments: *id001

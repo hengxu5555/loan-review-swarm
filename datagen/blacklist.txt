@@ -1,0 +1,12 @@
+# Exclusion strings only; never rendered into synthetic material.
+中国银行
+工商银行
+建设银行
+农业银行
+腾讯
+阿里巴巴
+华为
+京东
+百度
+比亚迪
+茅台

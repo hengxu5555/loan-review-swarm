@@ -1,0 +1,46 @@
+{
+  "doc_type": "payee_license",
+  "version": 1,
+  "fields": [
+    {
+      "key": "name",
+      "label": "名称",
+      "type": "org",
+      "required": true,
+      "hints": [
+        "名称"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "uscc",
+      "label": "统一社会信用代码",
+      "type": "text",
+      "required": true,
+      "hints": [
+        "统一社会信用代码"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "business_scope",
+      "label": "经营范围",
+      "type": "text",
+      "required": true,
+      "hints": [
+        "经营范围"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "valid_to",
+      "label": "营业期限至",
+      "type": "date",
+      "required": true,
+      "hints": [
+        "营业期限至"
+      ],
+      "rule": "原文为长期时提交null并在note写明长期；不自行推造到期日"
+    }
+  ]
+}

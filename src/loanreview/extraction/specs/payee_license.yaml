@@ -1,0 +1,46 @@
+{
+  "doc_type": "payee_license",
+  "version": 1,
+  "fields": [
+    {
+      "key": "name",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "企业名称"
+      ]
+    },
+    {
+      "key": "uscc",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "统一社会信用代码"
+      ]
+    },
+    {
+      "key": "business_scope",
+      "type": "str",
+      "required": true,
+      "hints": [
+        "经营范围"
+      ]
+    },
+    {
+      "key": "valid_to",
+      "type": "date",
+      "required": true,
+      "hints": [
+        "有效期止日"
+      ]
+    },
+    {
+      "key": "valid_indefinitely",
+      "type": "bool",
+      "required": true,
+      "hints": [
+        "是否长期有效"
+      ]
+    }
+  ]
+}

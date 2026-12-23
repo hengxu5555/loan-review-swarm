@@ -1,0 +1,46 @@
+{
+  "doc_type": "board_resolution",
+  "version": 1,
+  "fields": [
+    {
+      "key": "resolution_date",
+      "label": "决议日期",
+      "type": "date",
+      "required": true,
+      "hints": [
+        "决议日期"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "matters",
+      "label": "决议事项",
+      "type": "text",
+      "required": true,
+      "hints": [
+        "决议事项"
+      ],
+      "rule": "逐项保留原文引用"
+    },
+    {
+      "key": "approves_borrowing",
+      "label": "是否同意借款",
+      "type": "bool",
+      "required": true,
+      "hints": [
+        "是否同意借款"
+      ],
+      "rule": "引用非空仅提供弱佐证，需保守复核"
+    },
+    {
+      "key": "approves_guarantee",
+      "label": "是否同意担保",
+      "type": "bool",
+      "required": false,
+      "hints": [
+        "是否同意担保"
+      ],
+      "rule": "引用非空仅提供弱佐证，需保守复核"
+    }
+  ]
+}

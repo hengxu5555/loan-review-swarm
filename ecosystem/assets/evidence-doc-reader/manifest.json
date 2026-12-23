@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "package_type": "mcp",
+  "id": "evidence-doc-reader",
+  "name": "通用证据文档读取器",
+  "description": "PDF/图片页码行号、字面检索、页图和引用校验；不含放款规则",
+  "integration": {
+    "type": "stdio-mcp",
+    "file": "mcp.json"
+  },
+  "credentials": {
+    "type": "token"
+  }
+}

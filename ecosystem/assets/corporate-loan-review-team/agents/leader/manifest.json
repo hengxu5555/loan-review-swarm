@@ -1,0 +1,38 @@
+{
+  "version": "0.1.0",
+  "package_type": "agent_template",
+  "name": "leader",
+  "description": "你是对公贷款放款审核团队的主审。",
+  "persona": {
+    "dir": "persona"
+  },
+  "skills": [
+    {
+      "dir": "skills/lr-chief",
+      "mode": "all"
+    }
+  ],
+  "metadata": {
+    "loanreview_role": "chief_reviewer",
+    "capability_tags": [
+      "case_open",
+      "case_overview",
+      "findings_list",
+      "finding_detail",
+      "finding_annotate",
+      "finding_escalate",
+      "decision_record",
+      "policy_search",
+      "policy_propose",
+      "policy_activate",
+      "report_draft",
+      "report_render",
+      "report_finalize"
+    ]
+  },
+  "mcps": [
+    {
+      "dir": "connectors/lr"
+    }
+  ]
+}

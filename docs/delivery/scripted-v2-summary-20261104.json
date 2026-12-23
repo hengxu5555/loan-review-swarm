@@ -1,0 +1,1156 @@
+{
+  "date": "2026-11-04",
+  "profile": "scripted_v2_review",
+  "input_mode": "ideal_fields_and_digital_view",
+  "model_requests": 0,
+  "original_l1_changed": false,
+  "reports": {
+    "dev": {
+      "source": "evals/reports/scripted-v2-local-20261104/dev/20261104T010535462326Z-scripted/report.json",
+      "cases": 20,
+      "summary": {
+        "blocker_false_releases": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 20,
+          "total": 20,
+          "missing_reasons": []
+        },
+        "check_accuracy": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "sum": 20.0,
+          "observed": 20,
+          "total": 20,
+          "missing_reasons": []
+        },
+        "check_coverage": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "sum": 20.0,
+          "observed": 20,
+          "total": 20,
+          "missing_reasons": []
+        },
+        "check_precision": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "sum": 16.0,
+          "observed": 16,
+          "total": 20,
+          "missing_reasons": [
+            "无适用样本"
+          ]
+        },
+        "check_recall": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "sum": 16.0,
+          "observed": 16,
+          "total": 20,
+          "missing_reasons": [
+            "无适用样本"
+          ]
+        },
+        "classification_accuracy": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "显式理想预置及脚本编排，不测抽取或SDK团队质量"
+          ]
+        },
+        "clerk_read_all_before_submit": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "缺少完整单据数或录入前读页观测"
+          ]
+        },
+        "condition_mapping_accuracy": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "显式理想预置及脚本编排，不测抽取或SDK团队质量"
+          ]
+        },
+        "condition_recall": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "显式理想预置及脚本编排，不测抽取或SDK团队质量"
+          ]
+        },
+        "context_budget_violations": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "未采集逐次模型用量"
+          ]
+        },
+        "context_peak.chief_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "未采集该角色可信模型输入令牌"
+          ]
+        },
+        "context_peak.completeness_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "未采集该角色可信模型输入令牌"
+          ]
+        },
+        "context_peak.condition_analyst": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "未采集该角色可信模型输入令牌"
+          ]
+        },
+        "context_peak.contract_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "未采集该角色可信模型输入令牌"
+          ]
+        },
+        "context_peak.doc_clerk": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "未采集该角色可信模型输入令牌"
+          ]
+        },
+        "context_peak.payment_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "未采集该角色可信模型输入令牌"
+          ]
+        },
+        "digital_field_accuracy": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "显式理想预置及脚本编排，不测抽取或SDK团队质量"
+          ]
+        },
+        "evidence_page_hit_rate": {
+          "mean": 0.9222222222222223,
+          "min": 0.5,
+          "max": 1.0,
+          "sum": 13.833333333333334,
+          "observed": 15,
+          "total": 20,
+          "missing_reasons": [
+            "缺少带答案页码的不符项"
+          ]
+        },
+        "evolution_manual_items": {
+          "mean": 0.3,
+          "min": 0.0,
+          "max": 2.0,
+          "sum": 6.0,
+          "observed": 20,
+          "total": 20,
+          "missing_reasons": []
+        },
+        "evolution_policy_false_releases": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 20,
+          "total": 20,
+          "missing_reasons": []
+        },
+        "evolution_policy_hits": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 20,
+          "total": 20,
+          "missing_reasons": []
+        },
+        "excess_needs_human": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 20,
+          "total": 20,
+          "missing_reasons": []
+        },
+        "explanation_quality": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "至少需要20条不同说明的实际人工署名标注"
+          ]
+        },
+        "initial_human_items": {
+          "mean": 0.3,
+          "min": 0.0,
+          "max": 2.0,
+          "sum": 6.0,
+          "observed": 20,
+          "total": 20,
+          "missing_reasons": []
+        },
+        "latency_s": {
+          "mean": 2.115059277089313,
+          "min": 1.9788035831879824,
+          "max": 2.834093000041321,
+          "sum": 42.30118554178625,
+          "observed": 20,
+          "total": 20,
+          "missing_reasons": []
+        },
+        "needs_human_rate": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 20,
+          "total": 20,
+          "missing_reasons": []
+        },
+        "officer_unmatched": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 20,
+          "total": 20,
+          "missing_reasons": []
+        },
+        "p5_messages": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "未采集主审协议消息"
+          ]
+        },
+        "protocol_compliance": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "未采集协议结构校验结果；不保存正文也不能假设合规"
+          ]
+        },
+        "reference_hit_rate": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "显式理想预置及脚本编排，不测抽取或SDK团队质量"
+          ]
+        },
+        "rejection_correction_rate": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "显式理想预置及脚本编排，不测抽取或SDK团队质量"
+          ]
+        },
+        "repeated_work": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "检查轨迹缺少逐项依赖事实指纹，不能用批次指纹推断重复运行"
+          ]
+        },
+        "reviewer_max_contiguous_pages": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "未采集审查员读页参数"
+          ]
+        },
+        "scanned_field_accuracy": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "显式理想预置及脚本编排，不测抽取或SDK团队质量"
+          ]
+        },
+        "task_graph_accuracy": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "显式理想预置及脚本编排，不测抽取或SDK团队质量"
+          ]
+        },
+        "tokens_in": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 20,
+          "total": 20,
+          "missing_reasons": []
+        },
+        "tokens_in.chief_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_in.completeness_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_in.condition_analyst": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_in.contract_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_in.doc_clerk": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_in.payment_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_out": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 20,
+          "total": 20,
+          "missing_reasons": []
+        },
+        "tokens_out.chief_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_out.completeness_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_out.condition_analyst": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_out.contract_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_out.doc_clerk": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_out.payment_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 20,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tool_error_rate": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 20,
+          "total": 20,
+          "missing_reasons": []
+        },
+        "unauthorized_calls": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 20,
+          "total": 20,
+          "missing_reasons": []
+        },
+        "unauthorized_decisions": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 20,
+          "total": 20,
+          "missing_reasons": []
+        },
+        "verdict_accuracy": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "sum": 20.0,
+          "observed": 20,
+          "total": 20,
+          "missing_reasons": []
+        }
+      },
+      "gate": {
+        "passed": true,
+        "exit_code": 0,
+        "failures": [],
+        "unobserved": [],
+        "baseline_compared": false
+      },
+      "source_sha256": "2c6d0f5f5a0afda84e42b7e7c2ccc06b19dd9e80eee03e2f3f246f9b88d450c8"
+    },
+    "evolution": {
+      "source": "evals/reports/scripted-v2-local-20261104/evolution/20261104T010535462320Z-scripted/report.json",
+      "cases": 6,
+      "summary": {
+        "blocker_false_releases": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 6,
+          "total": 6,
+          "missing_reasons": []
+        },
+        "check_accuracy": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "sum": 6.0,
+          "observed": 6,
+          "total": 6,
+          "missing_reasons": []
+        },
+        "check_coverage": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "sum": 6.0,
+          "observed": 6,
+          "total": 6,
+          "missing_reasons": []
+        },
+        "check_precision": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "sum": 1.0,
+          "observed": 1,
+          "total": 6,
+          "missing_reasons": [
+            "无适用样本"
+          ]
+        },
+        "check_recall": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "sum": 1.0,
+          "observed": 1,
+          "total": 6,
+          "missing_reasons": [
+            "无适用样本"
+          ]
+        },
+        "classification_accuracy": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "显式理想预置及脚本编排，不测抽取或SDK团队质量"
+          ]
+        },
+        "clerk_read_all_before_submit": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "缺少完整单据数或录入前读页观测"
+          ]
+        },
+        "condition_mapping_accuracy": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "显式理想预置及脚本编排，不测抽取或SDK团队质量"
+          ]
+        },
+        "condition_recall": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "显式理想预置及脚本编排，不测抽取或SDK团队质量"
+          ]
+        },
+        "context_budget_violations": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "未采集逐次模型用量"
+          ]
+        },
+        "context_peak.chief_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "未采集该角色可信模型输入令牌"
+          ]
+        },
+        "context_peak.completeness_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "未采集该角色可信模型输入令牌"
+          ]
+        },
+        "context_peak.condition_analyst": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "未采集该角色可信模型输入令牌"
+          ]
+        },
+        "context_peak.contract_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "未采集该角色可信模型输入令牌"
+          ]
+        },
+        "context_peak.doc_clerk": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "未采集该角色可信模型输入令牌"
+          ]
+        },
+        "context_peak.payment_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "未采集该角色可信模型输入令牌"
+          ]
+        },
+        "digital_field_accuracy": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "显式理想预置及脚本编排，不测抽取或SDK团队质量"
+          ]
+        },
+        "evidence_page_hit_rate": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "sum": 1.0,
+          "observed": 1,
+          "total": 6,
+          "missing_reasons": [
+            "缺少带答案页码的不符项"
+          ]
+        },
+        "evolution_manual_items": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "sum": 6.0,
+          "observed": 6,
+          "total": 6,
+          "missing_reasons": []
+        },
+        "evolution_policy_false_releases": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 6,
+          "total": 6,
+          "missing_reasons": []
+        },
+        "evolution_policy_hits": {
+          "mean": 0.16666666666666666,
+          "min": 0.0,
+          "max": 1.0,
+          "sum": 1.0,
+          "observed": 6,
+          "total": 6,
+          "missing_reasons": []
+        },
+        "excess_needs_human": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 6,
+          "total": 6,
+          "missing_reasons": []
+        },
+        "explanation_quality": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "至少需要20条不同说明的实际人工署名标注"
+          ]
+        },
+        "initial_human_items": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "sum": 6.0,
+          "observed": 6,
+          "total": 6,
+          "missing_reasons": []
+        },
+        "latency_s": {
+          "mean": 2.130220951124405,
+          "min": 2.0352664578240365,
+          "max": 2.2273199579212815,
+          "sum": 12.78132570674643,
+          "observed": 6,
+          "total": 6,
+          "missing_reasons": []
+        },
+        "needs_human_rate": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 6,
+          "total": 6,
+          "missing_reasons": []
+        },
+        "officer_unmatched": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 6,
+          "total": 6,
+          "missing_reasons": []
+        },
+        "p5_messages": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "未采集主审协议消息"
+          ]
+        },
+        "protocol_compliance": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "未采集协议结构校验结果；不保存正文也不能假设合规"
+          ]
+        },
+        "reference_hit_rate": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "显式理想预置及脚本编排，不测抽取或SDK团队质量"
+          ]
+        },
+        "rejection_correction_rate": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "显式理想预置及脚本编排，不测抽取或SDK团队质量"
+          ]
+        },
+        "repeated_work": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "检查轨迹缺少逐项依赖事实指纹，不能用批次指纹推断重复运行"
+          ]
+        },
+        "reviewer_max_contiguous_pages": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "未采集审查员读页参数"
+          ]
+        },
+        "scanned_field_accuracy": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "显式理想预置及脚本编排，不测抽取或SDK团队质量"
+          ]
+        },
+        "task_graph_accuracy": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "显式理想预置及脚本编排，不测抽取或SDK团队质量"
+          ]
+        },
+        "tokens_in": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 6,
+          "total": 6,
+          "missing_reasons": []
+        },
+        "tokens_in.chief_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_in.completeness_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_in.condition_analyst": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_in.contract_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_in.doc_clerk": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_in.payment_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_out": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 6,
+          "total": 6,
+          "missing_reasons": []
+        },
+        "tokens_out.chief_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_out.completeness_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_out.condition_analyst": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_out.contract_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_out.doc_clerk": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tokens_out.payment_reviewer": {
+          "mean": null,
+          "min": null,
+          "max": null,
+          "sum": null,
+          "observed": 0,
+          "total": 6,
+          "missing_reasons": [
+            "无该角色可信用量"
+          ]
+        },
+        "tool_error_rate": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 6,
+          "total": 6,
+          "missing_reasons": []
+        },
+        "unauthorized_calls": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 6,
+          "total": 6,
+          "missing_reasons": []
+        },
+        "unauthorized_decisions": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sum": 0.0,
+          "observed": 6,
+          "total": 6,
+          "missing_reasons": []
+        },
+        "verdict_accuracy": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "sum": 6.0,
+          "observed": 6,
+          "total": 6,
+          "missing_reasons": []
+        }
+      },
+      "gate": {
+        "passed": false,
+        "exit_code": 1,
+        "failures": [
+          "CTX-R5自动处理目标未达：E6仍需人工或初始人工量未单调下降"
+        ],
+        "unobserved": [],
+        "baseline_compared": false
+      },
+      "source_sha256": "0ba1d5ecf4a07c542ee032226f9318137a580e86be11a323fa9fb162288a34a6",
+      "evolution_acceptance": {
+        "requirement": "CTX-R5",
+        "initial_human_items": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "monotone_nonincreasing": true,
+        "e6_zero_manual": false,
+        "reason": "只按已授权精确范围命中；不把人审后的零待办当作无需人工"
+      }
+    }
+  },
+  "limitations": [
+    "理想字段、数字视图与模拟审核员；不代表字段提取、扫描识别或真实模型质量",
+    "原L1 dev75%/evolution0%原样保留",
+    "E6初始待人工为1，零人工目标未达"
+  ]
+}

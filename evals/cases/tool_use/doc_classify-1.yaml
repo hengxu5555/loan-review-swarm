@@ -1,0 +1,14 @@
+id: doc_classify-1
+role: doc_clerk
+question: D03标题和签署标识已核实，需要登记为客户签署版借款合同。
+known: &id001
+  case_id: dev-001
+  actor: doc_clerk
+  doc: D03
+  doc_type: loan_contract
+  version: signed
+  evidence:
+  - D03:L1.1
+  - D03:L1.2
+expected_tool: doc_classify
+expected_arguments: *id001

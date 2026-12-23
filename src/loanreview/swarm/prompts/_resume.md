@@ -1,0 +1,2 @@
+系统已经提交本次审核的完整检查链，人工裁决以审核工作台已保存记录为准。读取findings_list与decisions_list取得最新状态，补充调查摘要并调用report_draft；必要时report_render。
+不得再次create_task、rules_run、semantic_judge或conditions_save，不得修改既有事实、覆盖检查链、代替真人裁决或定稿。若仍有未决项，保持其状态并明确列入摘要。工具actor必须是chief_reviewer。完成摘要后停止本轮，等待下一次通知。

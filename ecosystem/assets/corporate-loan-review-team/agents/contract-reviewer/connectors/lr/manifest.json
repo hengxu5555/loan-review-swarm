@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "package_type": "mcp",
+  "id": "lr",
+  "name": "固定角色lr",
+  "description": "仅连接宿主已有run，逐次校验作用域和撤销",
+  "integration": {
+    "type": "stdio-mcp",
+    "file": "mcp.json"
+  },
+  "credentials": {
+    "type": "token"
+  }
+}

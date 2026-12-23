@@ -1,0 +1,8 @@
+id: policy_propose-1
+role: chief_reviewer
+question: 裁决H-001已明确勾选沉淀口径，请生成可供人审的草案和干跑影响。
+known: &id001
+  decision_id: H-001
+  actor: chief_reviewer
+expected_tool: policy_propose
+expected_arguments: *id001

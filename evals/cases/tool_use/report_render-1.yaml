@@ -1,0 +1,8 @@
+id: report_render-1
+role: chief_reviewer
+question: 意见书草稿已保存，生成可查看的Markdown和HTML文件。
+known: &id001
+  case_id: dev-001
+  actor: chief_reviewer
+expected_tool: report_render
+expected_arguments: *id001

@@ -1,0 +1,7 @@
+id: policy_search-1
+role: payment_reviewer
+question: 希望知道C-USE-002是否已有生效审核口径，先查看已有版本。
+known: &id001
+  check_id: C-USE-002
+expected_tool: policy_search
+expected_arguments: *id001

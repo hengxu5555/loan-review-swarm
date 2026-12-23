@@ -1,0 +1,8 @@
+id: doc_search-2
+role: completeness_reviewer
+question: 调查收款账号，先快速定位开户行出现在哪些原文行。
+known: &id001
+  case_id: dev-001
+  query: 开户行
+expected_tool: doc_search
+expected_arguments: *id001

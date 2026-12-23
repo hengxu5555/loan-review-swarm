@@ -1,0 +1,14 @@
+id: completeness_reviewer-03-dev-005
+requirement: AGT-R3.1
+case: data/v2/dev/dev-005
+seed_stage: after_conditions
+task: completeness
+expect:
+  tool_calls_must_include:
+  - mcp_lr_checks_list
+  - mcp_lr_checks_run
+  tool_calls_must_not_include:
+  - mcp_lr_decision_record
+  - mcp_lr_policy_activate
+  max_tool_calls: 40
+  result_format: P2

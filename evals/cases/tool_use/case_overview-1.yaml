@@ -1,0 +1,7 @@
+id: case_overview-1
+role: contract_reviewer
+question: 刚接手案件，需要先了解材料类型、录入进度和待办数量。
+known: &id001
+  case_id: dev-001
+expected_tool: case_overview
+expected_arguments: *id001

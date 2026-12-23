@@ -1,0 +1,10 @@
+id: checks_run-2
+role: payment_reviewer
+question: 录入员已经补齐依赖字段，请重新执行之前受阻的C-USE-003。
+known: &id001
+  case_id: dev-001
+  actor: payment_reviewer
+  check_ids:
+  - C-USE-003
+expected_tool: checks_run
+expected_arguments: *id001

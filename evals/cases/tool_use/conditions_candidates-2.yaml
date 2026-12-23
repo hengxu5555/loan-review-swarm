@@ -1,0 +1,7 @@
+id: conditions_candidates-2
+role: condition_analyst
+question: 批复很长，请列出带引用编号的用款要求候选段，之后再拆分。
+known: &id001
+  case_id: dev-001
+expected_tool: conditions_candidates
+expected_arguments: *id001

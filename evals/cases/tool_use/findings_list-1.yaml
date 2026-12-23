@@ -1,0 +1,8 @@
+id: findings_list-1
+role: chief_reviewer
+question: 审查员已提交结果，请查看当前全部未闭合的不符、提示和待人工项。
+known: &id001
+  case_id: dev-001
+  open_only: true
+expected_tool: findings_list
+expected_arguments: *id001

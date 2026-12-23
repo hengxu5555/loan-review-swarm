@@ -1,0 +1,38 @@
+{
+  "version": "0.1.0",
+  "package_type": "agent_template",
+  "name": "contract-reviewer",
+  "description": "你是放款审核团队的合同一致性审查员。",
+  "persona": {
+    "dir": "persona"
+  },
+  "skills": [
+    {
+      "dir": "skills/lr-contract",
+      "mode": "all"
+    }
+  ],
+  "metadata": {
+    "loanreview_role": "contract_reviewer",
+    "capability_tags": [
+      "case_overview",
+      "doc_read",
+      "doc_search",
+      "fields_get",
+      "seal_inspect",
+      "checks_list",
+      "checks_run",
+      "semantic_judge",
+      "findings_list",
+      "finding_detail",
+      "finding_annotate",
+      "finding_escalate",
+      "policy_search"
+    ]
+  },
+  "mcps": [
+    {
+      "dir": "connectors/lr"
+    }
+  ]
+}

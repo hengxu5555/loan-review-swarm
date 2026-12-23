@@ -1,0 +1,58 @@
+{
+  "case_id": "dev-001",
+  "files": [
+    {
+      "file": "01.pdf",
+      "pages": 1,
+      "sha256": "05eb7d655c0b42b96ae63738b8bf06f1f40d79466259f42a9dfabd1c57cb3c8e"
+    },
+    {
+      "file": "02.pdf",
+      "pages": 1,
+      "sha256": "e6090d6bf365b309d3982bf5b4d47dc3a648b54c30a6a53b28dae46f681e9428"
+    },
+    {
+      "file": "03.pdf",
+      "pages": 3,
+      "sha256": "41d81652d73085cfdb9a411aa1ea144887acb2be751eb4039510a9b99ed2030e"
+    },
+    {
+      "file": "04.pdf",
+      "pages": 1,
+      "sha256": "560a66417969ef683dffd1f73a3761471498bd31f987829b3cf5d7200d3677db"
+    },
+    {
+      "file": "05.pdf",
+      "pages": 1,
+      "sha256": "ec0cb83f606196195d8ce44ad6b2341ccc43ff2d98bf8802aee7a6e8ced6b39e"
+    },
+    {
+      "file": "06.pdf",
+      "pages": 1,
+      "sha256": "5efaff3d8f31789f051b1cc362ac4216b2cdc772a34e63c104906f83bc4749fd"
+    },
+    {
+      "file": "07.pdf",
+      "pages": 1,
+      "sha256": "63ccd286ac09995ecfe2589154edd417af11075d97fc7785373c77ff8972e302"
+    },
+    {
+      "file": "08.pdf",
+      "pages": 1,
+      "sha256": "70c0c1f16204fb177160f2dd6bf969cf14aed0f3cce1efc0d0c1da6e93216ea1"
+    },
+    {
+      "file": "09.pdf",
+      "pages": 1,
+      "sha256": "dd1319f3c98df8db6377d46d2abd1c6fa30affdb89a1f680662a5ade328a6c53"
+    },
+    {
+      "file": "10.pdf",
+      "pages": 1,
+      "sha256": "924c689c131744cba09d5b5584be421cb3e191528cdf47ea03525f2ca63ce5f7"
+    }
+  ],
+  "review_date": "2026-09-10",
+  "schema": "synthetic-web-sample-v1",
+  "synthetic": true
+}
